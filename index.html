@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>不內耗心理學知識庫｜個人與家庭團隊共學平台</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <!-- Google 帳號登入閘門（可見式容器，確保 GIS 按鈕穩定呈現） -->
+  <section id="authGate" class="auth-gate">
+    <div class="auth-card">
+      <div class="auth-kicker">ANTI-INNER-FRICTION KNOWLEDGE BASE</div>
+      <h1>不內耗心理學知識庫</h1>
+      <p class="auth-desc">個人與家庭團隊專屬共學平台。採用麥肯錫金字塔結構，將經典不內耗與心理成長書籍萃取為 10 分鐘高濃度簡報與客製 SVG 視覺圖表。</p>
+      <div class="auth-role-box">
+        <div><strong>權限架構（Supabase RLS 保護）：</strong></div>
+        <div>• <strong>管理者</strong>：davidyeh51@gmail.com（可管理成員角色與擴充未來書目）</div>
+        <div>• <strong>使用者</strong>：家庭與團隊成員以 Google 帳號登入即可閱讀、搜尋與紀錄共學筆記</div>
+      </div>
+      <div id="gis-button-wrap"></div>
+      <div class="auth-divider">或使用標準視窗登入</div>
+      <button type="button" id="googleOauthBtn" class="btn btn-outline" style="width:280px;">使用 Google 帳號登入 (OAuth)</button>
+      <div id="authLoading" class="auth-loading hidden">正在驗證 Google 身分並同步雲端知識庫…</div>
+      <div id="authError" class="auth-error hidden"></div>
+    </div>
+  </section>
+
+  <!-- 主應用程式介面（登入後顯示） -->
+  <div id="appShell" class="hidden">
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="index.html" class="brand">
+          <div class="brand-mark">靜</div>
+          <div>
+            <div class="brand-title">不內耗心理學知識庫</div>
+            <div class="brand-sub">個人・家庭團隊共學平台｜麥肯錫 10 分鐘結構化導讀</div>
+          </div>
+        </a>
+        <div id="auth-status-slot" class="auth-slot"></div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-inner">
+        <div>
+          <div class="hero-kicker">MCKINSEY PYRAMID BRIEFING · FAMILY LEARNING HUB</div>
+          <h1>把「想太多」的消耗，<br />轉化為清醒、鬆弛與安全感</h1>
+          <p>以每本書為一獨立會議單元，嚴格依循原書內容萃取金字塔結論、全書邏輯骨架、客製 SVG 視覺圖表與三段式講稿，並預留持續擴充的知識架構，陪伴自己與家人建立長期的心理韌性。</p>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-box">
+            <div class="metric-val" id="metric-books">2 / 4</div>
+            <div class="metric-lbl">已發布 / 規劃書目</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val" id="metric-slides">28 頁</div>
+            <div class="metric-lbl">麥肯錫結構化簡報</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-val" id="metric-svgs">12 張</div>
+            <div class="metric-lbl">重繪客製 SVG 圖表</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="container">
+      <!-- 全站關鍵字搜尋引擎 -->
+      <section class="search-panel" aria-label="全站關鍵字搜尋">
+        <div class="search-row">
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="global-search" class="search-input" type="search" placeholder="輸入關鍵字跨書檢索（例如：理障、風來疏竹、五分哲學、DOES、情緒ABC、親職化、情感吸血鬼…）" />
+          </div>
+          <button type="button" id="clear-search-btn" class="btn btn-outline">清除</button>
+        </div>
+        <div class="hot-tags">
+          <span>熱門關鍵字：</span>
+          <button type="button" class="tag-chip" data-hot="理障">理障</button>
+          <button type="button" class="tag-chip" data-hot="風來疏竹">風來疏竹</button>
+          <button type="button" class="tag-chip" data-hot="五分">五分哲學</button>
+          <button type="button" class="tag-chip" data-hot="DOES">DOES 模型</button>
+          <button type="button" class="tag-chip" data-hot="情緒ABC">情緒 ABC</button>
+          <button type="button" class="tag-chip" data-hot="親職化">親職化</button>
+          <button type="button" class="tag-chip" data-hot="情感吸血鬼">情感吸血鬼</button>
+          <button type="button" class="tag-chip" data-hot="冥想">5 分鐘冥想</button>
+        </div>
+        <div id="search-results" class="search-results hidden">
+          <div class="search-results-header">
+            <span id="search-count"></span>
+          </div>
+          <div id="search-result-list" class="result-list"></div>
+        </div>
+      </section>
+
+      <!-- 各次會議簡報目錄（以書為單位，預留擴充框架） -->
+      <section>
+        <div class="section-header">
+          <div>
+            <h2>讀書會簡報總覽（以書為單位）</h2>
+            <p>每份簡報皆為 16:9 麥肯錫顧問風格 10 分鐘導讀，含逐頁三段式講稿與雲端共學筆記</p>
+          </div>
+          <div id="category-tabs" class="filter-tabs"></div>
+        </div>
+        <div id="book-grid" class="book-grid"></div>
+      </section>
+
+      <!-- 家庭團隊最新共學筆記（Supabase 同步） -->
+      <section class="panel-card">
+        <h3>家庭團隊最新共學筆記（Supabase 雲端同步）</h3>
+        <div id="recent-notes-list"></div>
+      </section>
+
+      <!-- 管理者專屬後台（僅 davidyeh51@gmail.com 可見） -->
+      <section id="admin-panel-section" class="panel-card hidden">
+        <h3>管理者控制中心（僅管理者可見）</h3>
+        <div class="admin-grid">
+          <div>
+            <h4 style="font-size:15px;margin-bottom:10px;color:var(--navy-800);">家庭與團隊成員權限列表</h4>
+            <div class="table-wrap">
+              <table class="clean-table">
+                <thead>
+                  <tr><th>成員</th><th>角色</th><th>狀態</th><th>操作</th></tr>
+                </thead>
+                <tbody id="admin-members-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <h4 style="font-size:15px;margin-bottom:10px;color:var(--navy-800);">新增預留書目（快速擴充讀書會框架）</h4>
+            <form id="admin-add-book-form" class="form-grid">
+              <input name="code" placeholder="編號（例：BK05）" required />
+              <input name="category" placeholder="分類（例：正念減壓）" required />
+              <input name="title" class="full" placeholder="書名（例：《當下的力量》）" required />
+              <input name="author" class="full" placeholder="作者" />
+              <textarea name="summary" class="full" rows="3" placeholder="一句話簡介或會議目標…"></textarea>
+              <button type="submit" class="btn btn-accent full">加入預留擴充書目</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="assets/js/config.js"></script>
+  <script src="data/catalog.js"></script>
+  <script src="assets/js/auth.js"></script>
+  <script src="assets/js/portal.js"></script>
+</body>
+</html>
