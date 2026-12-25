@@ -51,7 +51,7 @@
             <div>
               <div class="book-top">
                 <span class="book-code">${esc(b.code)} · ${esc(b.category)}</span>
-                <span class="status-pill ${isPub ? "published" : "planned"}">${isPub ? "已發布 10 分鐘簡報" : "預留擴充書目"}</span>
+                <span class="status-pill ${isPub ? "published" : "planned"}">${isPub ? "已發布 15 分鐘視覺簡報" : "預留擴充書目"}</span>
               </div>
               <h3 class="book-title">${esc(b.title)}</h3>
               <div class="book-author">作者：${esc(b.author || "待補")}${b.meeting_date ? ` ｜ 會議日期：${esc(b.meeting_date)}` : ""}</div>
@@ -69,7 +69,7 @@
               <div>
                 ${
                   isPub
-                    ? `<a class="btn btn-primary" style="width:100%" href="${esc(b.deck_url)}">進入麥肯錫 10 分鐘簡報 →</a>`
+                    ? `<a class="btn btn-primary" style="width:100%" href="${esc(b.deck_url)}">進入麥肯錫 15 分鐘 SVG 簡報 →</a>`
                     : `<button type="button" class="btn btn-outline" style="width:100%" disabled>架構已預留・待後續讀書會匯入</button>`
                 }
               </div>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BK01《人間鬆弛課：菜根譚的不內耗哲學》｜10 分鐘麥肯錫導讀</title>
+  <title>BK01《人間鬆弛課：菜根譚的不內耗哲學》｜15 分鐘麥肯錫 SVG 導讀</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -12,12 +12,11 @@
   <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 <body class="deck-body" data-book-id="bk01">
-  <!-- Google 帳號登入閘門 -->
   <section id="authGate" class="auth-gate">
     <div class="auth-card">
-      <div class="auth-kicker">BK01 · MCKINSEY 10-MIN BRIEFING</div>
+      <div class="auth-kicker">BK01 · MCKINSEY 15-MIN VISUAL BRIEFING</div>
       <h1>《人間鬆弛課》簡報</h1>
-      <p class="auth-desc">請使用 Google 帳號登入不內耗心理學知識庫，即可瀏覽完整 14 頁簡報、講稿備忘錄與雲端共學筆記。</p>
+      <p class="auth-desc">請使用 Google 帳號登入不內耗心理學知識庫，瀏覽完整 18 頁 SVG 視覺導讀簡報、講稿與雲端共學筆記。</p>
       <div id="gis-button-wrap"></div>
       <div class="auth-divider">或使用標準視窗登入</div>
       <button type="button" id="googleOauthBtn" class="btn btn-outline" style="width:280px;">使用 Google 帳號登入 (OAuth)</button>
@@ -26,15 +25,14 @@
     </div>
   </section>
 
-  <!-- 簡報主視窗 -->
   <div id="appShell" class="hidden">
     <header class="deck-toolbar">
       <div class="deck-toolbar-left">
         <a href="../index.html" class="btn btn-ghost-light btn-sm">← 返回知識庫首頁</a>
-        <span class="deck-title-bar">BK01｜《人間鬆弛課：菜根譚的不內耗哲學》李奕迅</span>
+        <span class="deck-title-bar">BK01｜《人間鬆弛課：菜根譚的不內耗哲學》李奕迅（15 分鐘 SVG 視覺版）</span>
       </div>
       <div class="deck-toolbar-right">
-        <span id="deck-timer" class="timer-pill" title="點擊開始/暫停 10 分鐘導讀計時">⏱ 10:00</span>
+        <span id="deck-timer" class="timer-pill" title="點擊開始/暫停 15 分鐘導讀計時">⏱ 15:00</span>
         <button type="button" id="btn-bookmark" class="btn btn-ghost-light btn-sm">☆ 收藏本頁</button>
         <button type="button" id="btn-print" class="btn btn-ghost-light btn-sm">列印 / PDF</button>
         <div id="auth-status-slot" class="auth-slot"></div>
@@ -45,654 +43,861 @@
       <!-- SLIDE 1: 封面 -->
       <section class="slide slide-cover active"
         data-conclusion="本書將 400 年前洪應明《菜根譚》重譯為當代人的「反內耗作業系統」，以儒釋道精神榫卯在不確定時代重建內心秩序。"
-        data-detail="作者李奕迅在序言《給二十歲的你的生存清醒書》寫給兒子孝文：面對演算法與快節奏焦慮，《菜根譚》不是心靈雞湯，而是用道家骨架、儒家衣衫、佛家智慧打造的「懸空寺式精神榫卯」，幫人破解「想太多」與關係緊繃。"
-        data-transition="接下來我們先用一頁全書架構圖，鳥瞰 100 則心法如何串成五重反內耗修煉階梯。">
+        data-detail="作者李奕迅在序言《給二十歲的你的生存清醒書》寫給兒子孝文：面對演算法與快節奏焦慮，《菜根譚》是用道家骨架、儒家衣衫、佛家智慧打造的「懸空寺式精神榫卯」。本版為 15 分鐘視覺導讀，以 16 張 SVG 圖解為主、精簡文字為輔。"
+        data-transition="先透過全書 5 重階梯架構圖，鳥瞰 100 則心法如何串成完整的反內耗閉環。">
         <div style="display:flex;justify-content:space-between;align-items:center;">
           <span style="font-size:12px;font-weight:800;letter-spacing:0.14em;color:#5EEAD4;">ANTI-INNER-FRICTION KB · MEETING BK01</span>
-          <span style="font-size:12px;color:rgba(255,255,255,0.7);">麥肯錫 10 分鐘導讀｜14 頁・6 張客製 SVG</span>
+          <span style="font-size:12px;color:rgba(255,255,255,0.75);">麥肯錫 15 分鐘視覺導讀｜18 頁・16 張客製 SVG</span>
         </div>
         <div style="margin:auto 0;">
-          <div style="font-size:14px;color:#FCD34D;font-weight:700;margin-bottom:10px;">東方心學 × 現代反內耗指南</div>
+          <div style="font-size:14px;color:#FCD34D;font-weight:700;margin-bottom:10px;">東方心學 × 現代反內耗視覺地圖</div>
           <h1 style="font-family:var(--font-serif);font-size:42px;line-height:1.22;margin-bottom:18px;">人間鬆弛課：<br />菜根譚的不內耗哲學</h1>
-          <p style="font-size:18px;color:rgba(255,255,255,0.88);max-width:780px;line-height:1.6;margin-bottom:28px;">核心主張：把 400 年前洪應明的處世清醒書，轉化為當代個人與家庭破解「想太多、心太滿、太較真」的五重反內耗系統。</p>
+          <p style="font-size:18px;color:rgba(255,255,255,0.88);max-width:780px;line-height:1.6;margin-bottom:28px;">核心主張：把 400 年前洪應明的處世清醒書，轉化為當代個人與家庭破解「想太多、心太滿、太較真」的五重反內耗視覺指南。</p>
           <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:13px;">
             <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">作者：李奕迅（2026）</span>
-            <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">原典：明・洪應明《菜根譚》100 則精解</span>
-            <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">對象：自己與家庭團隊共學</span>
+            <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">原典：《菜根譚》100 則精解</span>
+            <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">節奏：15 分鐘（每頁約 50 秒）</span>
           </div>
         </div>
-        <div class="slide-footer">
-          <span>不內耗心理學知識庫｜BK01</span>
-          <span>Slide 1 / 14</span>
-        </div>
+        <div class="slide-footer"><span>不內耗心理學知識庫｜BK01</span><span>Slide 1 / 18</span></div>
       </section>
 
-      <!-- SLIDE 2: 全書架構圖 (SVG #1) -->
+      <!-- SLIDE 2: 全書架構圖 (SVG 1) -->
       <section class="slide"
         data-conclusion="全書 100 則心法依「由內而外、由覺察到實踐」收斂為五重階梯，形成完整的反內耗閉環。"
-        data-detail="第 1 章先看清內耗根源（識內耗）；第 2 章練情緒與念頭清零（斷雜念）；第 3 章將定力延伸至職場與家庭關係（通人我）；第 4 章落回日常實幹與預演（接地氣）；第 5 章以五分哲學與幻跡真境達成長期鬆弛（得自在）。"
-        data-transition="讓我們從第一章「識內耗・見自己」切入，揭開最隱蔽的心理汙染來源。">
+        data-detail="Ch1 診斷內耗根源（識內耗）→ Ch2 練情緒與念頭清零（斷雜念）→ Ch3 延伸至職場家庭關係（通人我）→ Ch4 落回日常實幹與預演（接地氣）→ Ch5 以五分哲學與虛實視角達成長期鬆弛（得自在）。"
+        data-transition="讓我們從第一章「識內耗・見自己」開始，先看清最隱蔽的心靈汙染源。">
         <div class="slide-header">
-          <div class="slide-kicker">BOOK ARCHITECTURE · 全書邏輯骨架</div>
+          <div class="slide-kicker">BOOK ARCHITECTURE · 全書邏輯骨架（SVG 1/16）</div>
           <h2 class="slide-action-title">全書以「識內耗 → 斷雜念 → 通人我 → 接地氣 → 得自在」五重階梯構成反內耗閉環</h2>
         </div>
         <div class="slide-body">
-          <div class="svg-box">
-            <svg viewBox="0 0 980 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="人間鬆弛課五章架構圖">
+          <div class="svg-hero">
+            <svg viewBox="0 0 980 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="人間鬆弛課五章架構圖">
               <defs>
-                <linearGradient id="g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0F2027"/><stop offset="100%" stop-color="#1E425E"/></linearGradient>
-                <marker id="arr1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#0D9488"/></marker>
+                <linearGradient id="b1g1" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#0F2027"/><stop offset="100%" stop-color="#1E425E"/></linearGradient>
+                <marker id="b1arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#0D9488"/></marker>
               </defs>
-              <!-- Stage Boxes -->
-              <rect x="16" y="42" width="170" height="190" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
-              <rect x="16" y="42" width="170" height="42" rx="10" fill="url(#g1)"/>
-              <text x="101" y="68" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch1 識內耗·見自己</text>
-              <text x="101" y="108" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">第 1–20 則｜診斷根源</text>
-              <text x="101" y="136" text-anchor="middle" fill="#334155" font-size="12">• 破「情識理障」</text>
-              <text x="101" y="158" text-anchor="middle" fill="#334155" font-size="12">• 慾望體檢與心富</text>
-              <text x="101" y="180" text-anchor="middle" fill="#334155" font-size="12">• 朦朧美與竹空松瘦</text>
-              <text x="101" y="212" text-anchor="middle" fill="#64748B" font-size="11">核心：看見內心戲</text>
+              <rect x="14" y="32" width="172" height="202" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <rect x="14" y="32" width="172" height="44" rx="10" fill="url(#b1g1)"/>
+              <text x="100" y="59" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch1 識內耗·見自己</text>
+              <text x="100" y="100" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">第 1–20 則｜診斷根源</text>
+              <text x="100" y="130" text-anchor="middle" fill="#334155" font-size="12">• 情識理障金銀包裝</text>
+              <text x="100" y="154" text-anchor="middle" fill="#334155" font-size="12">• 慾望體檢與心富</text>
+              <text x="100" y="178" text-anchor="middle" fill="#334155" font-size="12">• 朦朧美與竹空松瘦</text>
+              <text x="100" y="214" text-anchor="middle" fill="#64748B" font-size="11">核心：看見內心戲</text>
+              <line x1="186" y1="133" x2="210" y2="133" stroke="#0D9488" stroke-width="2.5" marker-end="url(#b1arr)"/>
 
-              <line x1="186" y1="137" x2="210" y2="137" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arr1)"/>
+              <rect x="212" y="32" width="172" height="202" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <rect x="212" y="32" width="172" height="44" rx="10" fill="url(#b1g1)"/>
+              <text x="298" y="59" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch2 斷雜念·養心神</text>
+              <text x="298" y="100" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">第 21–40 則｜情緒清零</text>
+              <text x="298" y="130" text-anchor="middle" fill="#334155" font-size="12">• 渡海浮囊守底線</text>
+              <text x="298" y="154" text-anchor="middle" fill="#334155" font-size="12">• 軀殼我 vs 性命我</text>
+              <text x="298" y="178" text-anchor="middle" fill="#334155" font-size="12">• 風來疏竹／雁渡寒潭</text>
+              <text x="298" y="214" text-anchor="middle" fill="#64748B" font-size="11">核心：事去心隨空</text>
+              <line x1="384" y1="133" x2="408" y2="133" stroke="#0D9488" stroke-width="2.5" marker-end="url(#b1arr)"/>
 
-              <rect x="212" y="42" width="170" height="190" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
-              <rect x="212" y="42" width="170" height="42" rx="10" fill="url(#g1)"/>
-              <text x="297" y="68" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch2 斷雜念·養心神</text>
-              <text x="297" y="108" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">第 21–40 則｜情緒清零</text>
-              <text x="297" y="136" text-anchor="middle" fill="#334155" font-size="12">• 軀殼我 vs 性命我</text>
-              <text x="297" y="158" text-anchor="middle" fill="#334155" font-size="12">• 渡海浮囊守底線</text>
-              <text x="297" y="180" text-anchor="middle" fill="#334155" font-size="12">• 風來疏竹／雁渡寒潭</text>
-              <text x="297" y="212" text-anchor="middle" fill="#64748B" font-size="11">核心：事去心隨空</text>
+              <rect x="410" y="32" width="172" height="202" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <rect x="410" y="32" width="172" height="44" rx="10" fill="url(#b1g1)"/>
+              <text x="496" y="59" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch3 通人我·穩關係</text>
+              <text x="496" y="100" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">第 41–60 則｜關係減震</text>
+              <text x="496" y="130" text-anchor="middle" fill="#334155" font-size="12">• 釋一怨勝邀千歡</text>
+              <text x="496" y="154" text-anchor="middle" fill="#334155" font-size="12">• 內精明而外渾厚</text>
+              <text x="496" y="178" text-anchor="middle" fill="#334155" font-size="12">• 家人春風解凍</text>
+              <text x="496" y="214" text-anchor="middle" fill="#64748B" font-size="11">核心：留餘地不較真</text>
+              <line x1="582" y1="133" x2="606" y2="133" stroke="#0D9488" stroke-width="2.5" marker-end="url(#b1arr)"/>
 
-              <line x1="382" y1="137" x2="406" y2="137" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arr1)"/>
+              <rect x="608" y="32" width="172" height="202" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <rect x="608" y="32" width="172" height="44" rx="10" fill="url(#b1g1)"/>
+              <text x="694" y="59" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch4 接地氣·做實功</text>
+              <text x="694" y="100" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">第 61–80 則｜行動落地</text>
+              <text x="694" y="130" text-anchor="middle" fill="#334155" font-size="12">• 閒中檢點／靜裡操持</text>
+              <text x="694" y="154" text-anchor="middle" fill="#334155" font-size="12">• 戒撲紙蠅與競巢鵲</text>
+              <text x="694" y="178" text-anchor="middle" fill="#334155" font-size="12">• 細節獨處驗真功</text>
+              <text x="694" y="214" text-anchor="middle" fill="#64748B" font-size="11">核心：實地著腳不飄</text>
+              <line x1="780" y1="133" x2="804" y2="133" stroke="#0D9488" stroke-width="2.5" marker-end="url(#b1arr)"/>
 
-              <rect x="408" y="42" width="170" height="190" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
-              <rect x="408" y="42" width="170" height="42" rx="10" fill="url(#g1)"/>
-              <text x="493" y="68" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch3 通人我·穩關係</text>
-              <text x="493" y="108" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">第 41–60 則｜關係減震</text>
-              <text x="493" y="136" text-anchor="middle" fill="#334155" font-size="12">• 釋一怨勝邀千歡</text>
-              <text x="493" y="158" text-anchor="middle" fill="#334155" font-size="12">• 內精明而外渾厚</text>
-              <text x="493" y="180" text-anchor="middle" fill="#334155" font-size="12">• 家人春風解凍</text>
-              <text x="493" y="212" text-anchor="middle" fill="#64748B" font-size="11">核心：留餘地不較真</text>
+              <rect x="806" y="32" width="160" height="202" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
+              <rect x="806" y="32" width="160" height="44" rx="10" fill="#D97706"/>
+              <text x="886" y="59" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch5 得自在·享鬆弛</text>
+              <text x="886" y="100" text-anchor="middle" fill="#B45309" font-size="12" font-weight="700">第 81–100 則｜終極境界</text>
+              <text x="886" y="130" text-anchor="middle" fill="#334155" font-size="12">• 帆揚五分安全線</text>
+              <text x="886" y="154" text-anchor="middle" fill="#334155" font-size="12">• 把人生看大把事看小</text>
+              <text x="886" y="178" text-anchor="middle" fill="#334155" font-size="12">• 幻跡放下／真境承擔</text>
+              <text x="886" y="214" text-anchor="middle" fill="#B45309" font-size="11" font-weight="700">核心：風清月明</text>
 
-              <line x1="578" y1="137" x2="602" y2="137" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arr1)"/>
-
-              <rect x="604" y="42" width="170" height="190" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
-              <rect x="604" y="42" width="170" height="42" rx="10" fill="url(#g1)"/>
-              <text x="689" y="68" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch4 接地氣·做實功</text>
-              <text x="689" y="108" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">第 61–80 則｜行動落地</text>
-              <text x="689" y="136" text-anchor="middle" fill="#334155" font-size="12">• 閒中檢點／靜裡操持</text>
-              <text x="689" y="158" text-anchor="middle" fill="#334155" font-size="12">• 戒撲紙蠅與競巢鵲</text>
-              <text x="689" y="180" text-anchor="middle" fill="#334155" font-size="12">• 忙閒循環與獨處自律</text>
-              <text x="689" y="212" text-anchor="middle" fill="#64748B" font-size="11">核心：實地著腳不飄</text>
-
-              <line x1="774" y1="137" x2="798" y2="137" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arr1)"/>
-
-              <rect x="800" y="42" width="166" height="190" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
-              <rect x="800" y="42" width="166" height="42" rx="10" fill="#D97706"/>
-              <text x="883" y="68" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">Ch5 得自在·享鬆弛</text>
-              <text x="883" y="108" text-anchor="middle" fill="#B45309" font-size="12" font-weight="700">第 81–100 則｜終極境界</text>
-              <text x="883" y="136" text-anchor="middle" fill="#334155" font-size="12">• 帆揚五分安全邊界</text>
-              <text x="883" y="158" text-anchor="middle" fill="#334155" font-size="12">• 把人生看大把事看小</text>
-              <text x="883" y="180" text-anchor="middle" fill="#334155" font-size="12">• 幻跡放下／真境承擔</text>
-              <text x="883" y="212" text-anchor="middle" fill="#B45309" font-size="11" font-weight="700">核心：風清月明</text>
-
-              <!-- Bottom Foundation Bar -->
-              <rect x="16" y="252" width="950" height="34" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
-              <text x="491" y="274" text-anchor="middle" fill="#0F2027" font-size="13" font-weight="700">底層邏輯：內在覺察（Ch1–2）決定情緒能耗 → 外部邊界與行動（Ch3–4）決定現實阻力 → 終極格局（Ch5）實現長期鬆弛</text>
+              <rect x="14" y="254" width="952" height="38" rx="8" fill="#0F2027"/>
+              <text x="490" y="278" text-anchor="middle" fill="#5EEAD4" font-size="13" font-weight="700">底層結構：內在覺察（Ch1–2）降低情緒能耗 → 外部邊界與實幹（Ch3–4）減少現實阻力 → 終極格局（Ch5）實現長期鬆弛</text>
             </svg>
           </div>
         </div>
-        <div class="slide-footer"><span>來源：《人間鬆弛課》目錄與全書 100 則結構整理</span><span>Slide 2 / 14</span></div>
+        <div class="slide-footer"><span>來源：《人間鬆弛課》全書 100 則結構</span><span>Slide 2 / 18</span></div>
       </section>
 
-      <!-- SLIDE 3: Ch1 上 (SVG #2) -->
+      <!-- SLIDE 3: Ch1 明珠雙重汙染 (SVG 2) -->
       <section class="slide"
-        data-conclusion="比起顯性的物質貪念（泥沙汙染），用道德、原則包裝起來的「情識理障」（金銀包裝）才是更隱蔽、更致命的內耗根源。"
-        data-detail="第 1 則引《菜根譚》：「心是一顆明珠。以物慾障蔽之，猶明珠而混以泥沙，其洗滌猶易；以情識襯貼之，猶明珠而飾以銀黃，其洗滌最難。」例如用「原則性強」包裝固執、用「不道德」包裝私怨，導致難以自省。"
-        data-transition="看穿理障後，下一頁進一步拆解焦慮如何來自「活得太高清」與心裡裝太多是非。">
+        data-conclusion="比起顯性的物質貪念（泥沙汙染），用道德與原則包裝的「情識理障」（金銀包裝）才是更隱蔽的內耗根源。"
+        data-detail="第 1 則：「心是一顆明珠。以物慾障蔽之，猶明珠而混以泥沙，其洗滌猶易；以情識襯貼之，猶明珠而飾以銀黃，其洗滌最難。」例如用「原則性強」包裝固執、用「不道德」包裝私怨。"
+        data-transition="識破理障之後，下一頁用雙天平檢視慾望與所謂的「成功」如何暗中製造內耗。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 01 · 識內耗·見自己（上）</div>
+          <div class="slide-kicker">CHAPTER 01 · 識內耗（一）｜明珠雙重汙染圖（SVG 2/16）</div>
           <h2 class="slide-action-title">最危險的內耗不是外在物慾，而是用「正確道理」包裝起來的情識理障</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-visual">
-            <div class="svg-box">
-              <svg viewBox="0 0 540 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="明珠雙重汙染比較圖">
-                <rect x="12" y="14" width="248" height="190" rx="10" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
-                <text x="136" y="42" text-anchor="middle" fill="#334155" font-size="15" font-weight="800">外敵：物慾障蔽（泥沙汙染）</text>
-                <circle cx="136" cy="96" r="32" fill="#E2E8F0" stroke="#64748B" stroke-width="2" stroke-dasharray="4 3"/>
-                <text x="136" y="101" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">顯性貪念</text>
-                <text x="136" y="150" text-anchor="middle" fill="#475569" font-size="12">特徵：與本心界限分明，自知不對</text>
-                <text x="136" y="172" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">洗滌難度：較易（理性克制即可）</text>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="明珠雙重汙染與破理障三步圖">
+              <rect x="16" y="14" width="435" height="176" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+              <text x="233" y="42" text-anchor="middle" fill="#334155" font-size="15" font-weight="800">外敵：物慾障蔽（泥沙汙染）</text>
+              <circle cx="110" cy="116" r="44" fill="#E2E8F0" stroke="#64748B" stroke-width="2.5" stroke-dasharray="5 3"/>
+              <text x="110" y="112" text-anchor="middle" fill="#334155" font-size="14" font-weight="800">泥沙</text>
+              <text x="110" y="132" text-anchor="middle" fill="#64748B" font-size="11">顯性貪念</text>
+              <text x="180" y="88" fill="#334155" font-size="13">• 對金錢、頭銜、享樂的過度渴望</text>
+              <text x="180" y="114" fill="#334155" font-size="13">• 與本心界限分明，自己知道不對</text>
+              <text x="180" y="142" fill="#0D9488" font-size="13" font-weight="700">✓ 洗滌較易：理性消費與克制即可</text>
 
-                <rect x="280" y="14" width="248" height="190" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
-                <text x="404" y="42" text-anchor="middle" fill="#B45309" font-size="15" font-weight="800">內鬼：情識襯貼（金銀包裝）</text>
-                <circle cx="404" cy="96" r="32" fill="#FDE68A" stroke="#D97706" stroke-width="2.5"/>
-                <text x="404" y="101" text-anchor="middle" fill="#92400E" font-size="13" font-weight="700">自以為對</text>
-                <text x="404" y="150" text-anchor="middle" fill="#475569" font-size="12">特徵：用原則、道德包裝偏見與固執</text>
-                <text x="404" y="172" text-anchor="middle" fill="#DC2626" font-size="12" font-weight="700">洗滌難度：極難（不畏事障畏理障）</text>
+              <rect x="498" y="14" width="446" height="176" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
+              <text x="721" y="42" text-anchor="middle" fill="#B45309" font-size="15" font-weight="800">內鬼：情識襯貼（金銀包裝＝理障）</text>
+              <circle cx="592" cy="116" r="44" fill="#FDE68A" stroke="#D97706" stroke-width="3"/>
+              <text x="592" y="112" text-anchor="middle" fill="#92400E" font-size="14" font-weight="800">金銀殼</text>
+              <text x="592" y="132" text-anchor="middle" fill="#B45309" font-size="11">自以為對</text>
+              <text x="660" y="84" fill="#334155" font-size="12.5">• 用「不道德」包裝私怨與小氣</text>
+              <text x="660" y="108" fill="#334155" font-size="12.5">• 用「原則性強」包裝固執己見</text>
+              <text x="660" y="132" fill="#334155" font-size="12.5">• 用「看透體制」包裝逃避懈怠</text>
+              <text x="660" y="160" fill="#DC2626" font-size="13" font-weight="700">✕ 洗滌極難：不畏事障，畏理障</text>
 
-                <rect x="12" y="222" width="516" height="74" rx="10" fill="#0F2027"/>
-                <text x="270" y="248" text-anchor="middle" fill="#5EEAD4" font-size="13" font-weight="700">破除「理障」三步行動法</text>
-                <text x="270" y="274" text-anchor="middle" fill="#FFFFFF" font-size="12.5">① 動機溯源（問自己真為了公義還是面子）→ ② 找認知相反鏡 → ③ 培養旁觀者「觀照」</text>
-              </svg>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:14px;">
-              <div class="mck-card accent-amber">
-                <h4>金銀包裝的 3 種日常偽裝</h4>
-                <ul>
-                  <li>用「對方不道德」包裝自己的小氣與厭惡</li>
-                  <li>用「原則性強」包裝不願妥協的固執</li>
-                  <li>用「看透體制」包裝逃避努力的懈怠</li>
-                </ul>
-              </div>
-              <div class="mck-card accent-teal">
-                <h4>欲念與成功的雙重檢視（第 3–4 則）</h4>
-                <ul>
-                  <li><strong>慾望體檢</strong>：區分「真需要」與被比較的「假想要」，擺脫「如馬如牛」的異化。</li>
-                  <li><strong>避免身富心貧</strong>：外在財富與頭銜若換來「形逸神勞」，本質仍是高成本內耗。</li>
-                </ul>
-              </div>
-            </div>
+              <rect x="16" y="206" width="928" height="62" rx="10" fill="#0F2027"/>
+              <text x="480" y="232" text-anchor="middle" fill="#5EEAD4" font-size="13" font-weight="800">破除「理障」三步處方</text>
+              <text x="480" y="255" text-anchor="middle" fill="#FFFFFF" font-size="13">① 動機溯源（問真實動機是公義還是面子）  →  ② 找認知相反鏡（聽逆耳觀點）  →  ③ 練習抽離「觀照」</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>不患垢病：</strong>承認自己有貪念並不難治。</div>
+            <div class="takeaway-item amber"><strong>患潔病難治：</strong>自以為站在道德高點最易內耗。</div>
+            <div class="takeaway-item"><strong>日常自問：</strong>「我是真的講道理，還是想贏？」</div>
           </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch1 第 1、3、4 則</span><span>Slide 3 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch1 第 1 則</span><span>Slide 3 / 18</span></div>
       </section>
 
-      <!-- SLIDE 4: Ch1 下 -->
+      <!-- SLIDE 4: Ch1 慾望與成功雙天平 (SVG 3) -->
       <section class="slide"
-        data-conclusion="現代人焦慮往往來自活得太「高清」與緊抓過去未來；透過「朦朧留白」與「竹空松瘦」建立情緒防火牆。"
-        data-detail="第 7 則指出執著「昨日之非」源自完美主義、執著「今日之是」源自脆弱認同；第 8 則提倡「若有若無、半真半幻」的認知彈性；第 9 則以竹子空心拒是非、松樹清瘦御憂喜，教人做觀察者而非沉浸者。"
-        data-transition="看見內耗源頭後，第二章進一步教我們如何「斷雜念、養心神」，建立日常定力。">
+        data-conclusion="痛苦的根源在於心裡裝滿「假想要」，讓外在財富與地位反噬內心，陷入「身富心貧、形逸神勞」的成功內耗。"
+        data-detail="第 3 則對比「慾望的奴隸（如馬如牛，為鷹為犬）」與「生命的主人（一念清明，淡然無慾）」；第 4 則拆解財富與心境、地位與心神兩組矛盾，提醒建立「身心能量帳戶」與內在價值軸心。"
+        data-transition="看清慾望與成功的陷阱後，下一頁看「過去、未來與過度清晰」如何聯手偷走我們的當下。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 01 · 識內耗·見自己（下）</div>
-          <h2 class="slide-action-title">焦慮源於活得太「高清」與執著過去未來；「竹空松瘦」是心靈防線</h2>
+          <div class="slide-kicker">CHAPTER 01 · 識內耗（二）｜慾望與成功雙天平（SVG 3/16）</div>
+          <h2 class="slide-action-title">心裡裝滿「假想要」會讓人淪為慾望奴隸，外在成功若換來形逸神勞仍是內耗</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-3">
-            <div class="mck-card">
-              <h4>1. 奪回當下（第 7 則）</h4>
-              <p>過去與未來正聯手偷走現在：</p>
-              <ul>
-                <li><strong>昨日之非</strong>：建立「錯誤→覆盤→清零」快處機制，拒絕反覆鞭屍。</li>
-                <li><strong>今日之是</strong>：培養「成功→感恩→歸零」空杯心態，不靠舊光環維生。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-teal">
-              <h4>2. 朦朧留白（第 8 則）</h4>
-              <p>別把人生畫成死板的施工藍圖：</p>
-              <ul>
-                <li><strong>問題懸置法</strong>：對一時無解的糾結刻意放一放，給大腦柔焦空間。</li>
-                <li><strong>過程導向</strong>：欣賞「若有若無」的變化，保留認知彈性。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>3. 竹空松瘦（第 9 則）</h4>
-              <p>減少心靈記憶體佔用：</p>
-              <ul>
-                <li><strong>竹空拒是非</strong>：定期格式化八卦與無效比較，讓是非無家可歸。</li>
-                <li><strong>松瘦御憂喜</strong>：在情緒與自我之間築起緩衝帶，做觀察者而非沉浸者。</li>
-              </ul>
-            </div>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="慾望奴隸與生命主人雙天平圖">
+              <!-- Left: Alienation -->
+              <rect x="18" y="18" width="430" height="244" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+              <text x="233" y="48" text-anchor="middle" fill="#B91C1C" font-size="15" font-weight="800">異化狀態：慾望的奴隸（第 3–4 則）</text>
+              <line x1="88" y1="132" x2="378" y2="96" stroke="#991B1B" stroke-width="4"/>
+              <polygon points="233,114 218,144 248,144" fill="#991B1B"/>
+              <rect x="52" y="138" width="136" height="44" rx="8" fill="#FEE2E2" stroke="#DC2626"/>
+              <text x="120" y="165" text-anchor="middle" fill="#991B1B" font-size="12.5" font-weight="700">身富 / 地位高</text>
+              <rect x="282" y="64" width="136" height="44" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-dasharray="4 3"/>
+              <text x="350" y="91" text-anchor="middle" fill="#B91C1C" font-size="12.5" font-weight="700">心貧 / 神勞</text>
+              <text x="233" y="212" text-anchor="middle" fill="#7F1D1D" font-size="12.5">如馬如牛、為鷹為犬：被比較與頭銜綁架</text>
+              <text x="233" y="238" text-anchor="middle" fill="#991B1B" font-size="12" font-weight="700">結果：越忙越空虛，餵養內心黑洞（第 13 則）</text>
+
+              <!-- Right: Mastery -->
+              <rect x="512" y="18" width="430" height="244" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <text x="727" y="48" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">主體狀態：生命的主人（內在豐盛）</text>
+              <line x1="582" y1="114" x2="872" y2="114" stroke="#0D9488" stroke-width="4"/>
+              <polygon points="727,114 712,144 742,144" fill="#0D9488"/>
+              <rect x="546" y="76" width="136" height="44" rx="8" fill="#CCFBF1" stroke="#0D9488"/>
+              <text x="614" y="103" text-anchor="middle" fill="#115E59" font-size="12.5" font-weight="700">物質真需要</text>
+              <rect x="776" y="76" width="136" height="44" rx="8" fill="#CCFBF1" stroke="#0D9488"/>
+              <text x="844" y="103" text-anchor="middle" fill="#115E59" font-size="12.5" font-weight="700">內心真富足</text>
+              <text x="727" y="182" text-anchor="middle" fill="#115E59" font-size="12.5">一念清明，淡然無慾：建立身心能量帳戶</text>
+              <text x="727" y="212" text-anchor="middle" fill="#0F766E" font-size="12.5">善念與轉念（第 5–6 則）：心量越大、阻力越小</text>
+              <text x="727" y="238" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">結果：以內在感受重新定義成功</text>
+            </svg>
           </div>
-          <div class="quote-strip">一句話總結：心隨境轉必生苦；每日做「情緒除塵」，把注意力從別人的劇本收回到自己的內心軸心（第 2、19、20 則）。</div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>慾望體檢：</strong>消費或目標前先問「真需要還是假想要？」</div>
+            <div class="takeaway-item amber"><strong>價值排序：</strong>拿回主體性，不照他人指標過活。</div>
+            <div class="takeaway-item"><strong>一念慈祥：</strong>善念與退讓（挹損）能消融對立。</div>
+          </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch1 第 2、7、8、9、19、20 則</span><span>Slide 4 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch1 第 3、4、5、6、13 則</span><span>Slide 4 / 18</span></div>
       </section>
 
-      <!-- SLIDE 5: Ch2 上 -->
+      <!-- SLIDE 5: Ch1 時間漏斗與朦朧美 (SVG 4) -->
+      <section class="slide"
+        data-conclusion="過去與未來正聯手偷走當下，而活得太「高清」會榨乾認知彈性；善用清零機制與「朦朧留白」才能減壓。"
+        data-detail="第 7 則拆解兩種執著：執著「昨日之非」源自完美主義幻覺，執著「今日之是」源自脆弱身分認同；第 8 則提出「若有若無、半真半幻」的朦朧美，主張做人生的山水畫家而非施工藍圖員。"
+        data-transition="當我們不再被時間和完美綁架，下一頁用「竹空松瘦」替內心裝上常駐防火牆。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 01 · 識內耗（三）｜時間奪回與柔焦彈性圖（SVG 4/16）</div>
+          <h2 class="slide-action-title">過去與未來正偷走當下，活得太「高清」必生焦慮；以清零與朦朧留白找回彈性</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="時間漏斗與朦朧美焦距圖">
+              <!-- Top Timeline -->
+              <rect x="24" y="20" width="250" height="106" rx="12" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="2"/>
+              <text x="149" y="48" text-anchor="middle" fill="#B91C1C" font-size="14" font-weight="800">執著「昨日之非」</text>
+              <text x="149" y="74" text-anchor="middle" fill="#7F1D1D" font-size="12">完美主義幻覺・反覆自責</text>
+              <text x="149" y="102" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">解：錯誤 → 覆盤 → 清零</text>
+
+              <rect x="348" y="12" width="264" height="122" rx="14" fill="#0F2027" stroke="#0D9488" stroke-width="3"/>
+              <text x="480" y="48" text-anchor="middle" fill="#5EEAD4" font-size="16" font-weight="800">此刻・當下專注力</text>
+              <text x="480" y="78" text-anchor="middle" fill="#FFFFFF" font-size="13">唯一真實可控的能量場</text>
+              <text x="480" y="106" text-anchor="middle" fill="#FCD34D" font-size="12" font-weight="700">不被過去拖曳・不被未來恐嚇</text>
+
+              <rect x="686" y="20" width="250" height="106" rx="12" fill="#FFFBEB" stroke="#F59E0B" stroke-width="2"/>
+              <text x="811" y="48" text-anchor="middle" fill="#B45309" font-size="14" font-weight="800">執著「今日之是」</text>
+              <text x="811" y="74" text-anchor="middle" fill="#92400E" font-size="12">身分認同脆弱・怕失去光環</text>
+              <text x="811" y="102" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">解：成功 → 感恩 → 歸零</text>
+
+              <!-- Bottom Focus Comparison -->
+              <rect x="24" y="156" width="440" height="106" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
+              <text x="244" y="186" text-anchor="middle" fill="#334155" font-size="14" font-weight="800">施工藍圖思維（過度高清）</text>
+              <text x="244" y="214" text-anchor="middle" fill="#64748B" font-size="12.5">每件事都要標準答案、零誤差、立即見效</text>
+              <text x="244" y="240" text-anchor="middle" fill="#DC2626" font-size="12" font-weight="700">→ 稍有變數就崩潰焦慮</text>
+
+              <rect x="496" y="156" width="440" height="106" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <text x="716" y="186" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="800">山水畫家思維（朦朧柔焦・第 8 則）</text>
+              <text x="716" y="214" text-anchor="middle" fill="#115E59" font-size="12.5">允許「若有若無、半真半幻」，練習問題懸置法</text>
+              <text x="716" y="240" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">→ 享受過程漣漪，保持心靈彈性</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>快處機制：</strong>犯錯覆盤完就清零，不替過去蓋紀念館。</div>
+            <div class="takeaway-item amber"><strong>問題懸置法：</strong>一時無解的糾結先放一放，給大腦柔焦。</div>
+            <div class="takeaway-item"><strong>90% 幻覺：</strong>多數煩惱都是自己腦補出來的（第 20 則）。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch1 第 7、8、16、20 則</span><span>Slide 5 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 6: Ch1 竹空松瘦防火牆 (SVG 5) -->
+      <section class="slide"
+        data-conclusion="煩惱太多是因為心裡塞滿是非與情緒波動；以「竹空拒是非」清空記憶體、以「松瘦御憂喜」築起情緒緩衝帶。"
+        data-detail="第 9 則運用自然隱喻：竹子中空，所以是非無處安放（心智空間優化）；松樹清瘦，所以大喜大憂無機可乘（情緒邊界構建）。終極心法是做情緒的觀察者而非沉浸者。"
+        data-transition="完成第一章「識內耗」後，第二章「斷雜念・養心神」教你如何防崩盤、穩內核。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 01 · 識內耗（四）｜竹空松瘦心靈防火牆（SVG 5/16）</div>
+          <h2 class="slide-action-title">以「竹空」定期格式化是非、以「松瘦」築起情緒防火牆，做觀察者而非沉浸者</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="竹空松瘦心靈防火牆圖">
+              <!-- Left: Bamboo -->
+              <rect x="20" y="18" width="440" height="244" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+              <text x="240" y="48" text-anchor="middle" fill="#0F766E" font-size="16" font-weight="800">機制一：竹子的「空」→ 拒是非</text>
+              <rect x="64" y="74" width="56" height="160" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="3"/>
+              <line x1="64" y1="124" x2="120" y2="124" stroke="#0D9488" stroke-width="3"/>
+              <line x1="64" y1="178" x2="120" y2="178" stroke="#0D9488" stroke-width="3"/>
+              <text x="92" y="156" text-anchor="middle" fill="#0D9488" font-size="13" font-weight="800">空心</text>
+              <text x="148" y="102" fill="#334155" font-size="13" font-weight="700">心智空間格式化</text>
+              <text x="148" y="130" fill="#475569" font-size="12.5">• 不儲存八卦、攀比與無效評斷</text>
+              <text x="148" y="156" fill="#475569" font-size="12.5">• 讓外界是非在心裡「無家可歸」</text>
+              <text x="148" y="186" fill="#0F766E" font-size="12.5" font-weight="700">每日「情緒除塵」（第 2 則）</text>
+              <text x="148" y="212" fill="#475569" font-size="12.5">• 掃除世上塵氛，創造月到風來時刻</text>
+
+              <!-- Right: Pine -->
+              <rect x="500" y="18" width="440" height="244" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <text x="720" y="48" text-anchor="middle" fill="#B45309" font-size="16" font-weight="800">機制二：松樹的「瘦」→ 御憂喜</text>
+              <polygon points="572,76 538,142 606,142" fill="#D97706" opacity="0.2" stroke="#D97706" stroke-width="2"/>
+              <polygon points="572,112 532,178 612,178" fill="#D97706" opacity="0.28" stroke="#D97706" stroke-width="2"/>
+              <rect x="564" y="178" width="16" height="54" fill="#92400E"/>
+              <text x="634" y="102" fill="#334155" font-size="13" font-weight="700">情緒邊界緩衝帶</text>
+              <text x="634" y="130" fill="#475569" font-size="12.5">• 精神塑形：減去多餘執念與脆點</text>
+              <text x="634" y="156" fill="#475569" font-size="12.5">• 在「刺激」與「反應」間加防火牆</text>
+              <text x="634" y="186" fill="#B45309" font-size="12.5" font-weight="700">終極心法：切換為觀察者</text>
+              <text x="634" y="212" fill="#475569" font-size="12.5">• 看見焦慮升起，卻不跳進劇本沉溺</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>心隨境轉：</strong>絕大多數痛苦源於把心交給外界擺布。</div>
+            <div class="takeaway-item amber"><strong>心量擴容：</strong>人際緊張多源於心中鄙吝與計較。</div>
+            <div class="takeaway-item"><strong>旁觀視角：</strong>給情緒 3 秒緩衝，內耗立減大半。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch1 第 2、9、18 則</span><span>Slide 6 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 7: Ch2 渡海浮囊與凌雲寶樹 (SVG 6) -->
+      <section class="slide"
+        data-conclusion="防止人生崩盤要像守護「渡海浮囊」不容一針漏氣；實現長遠成就則要像「凌雲寶樹」善借眾木撐持。"
+        data-detail="第 21 則拆解防風險與促增長兩大命題：「一念錯」如美化數據、搶功擺爛，會讓信譽救生圈慢慢漏氣；「萬善全」的口碑不是孤狼硬撐，而是靠家人、同事、夥伴與導師共同支撐。"
+        data-transition="守住底線與支持系統後，下一頁啟動對付複雜世界最強大的內在雙開關：「兩個我」。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 02 · 斷雜念（一）｜防崩盤 × 促增長雙結構（SVG 6/16）</div>
+          <h2 class="slide-action-title">守底線如「渡海浮囊」不容一針漏氣，成大事如「凌雲寶樹」須借眾木撐持</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="渡海浮囊與凌雲寶樹圖">
+              <rect x="20" y="18" width="440" height="244" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+              <text x="240" y="48" text-anchor="middle" fill="#B91C1C" font-size="15.5" font-weight="800">防崩盤：渡海浮囊（信譽底線）</text>
+              <circle cx="130" cy="148" r="56" fill="none" stroke="#DC2626" stroke-width="18" opacity="0.22"/>
+              <circle cx="130" cy="148" r="56" fill="none" stroke="#DC2626" stroke-width="3"/>
+              <text x="130" y="144" text-anchor="middle" fill="#991B1B" font-size="13" font-weight="800">人品信譽</text>
+              <text x="130" y="164" text-anchor="middle" fill="#DC2626" font-size="11">不容一針罅漏</text>
+              <line x1="192" y1="108" x2="170" y2="122" stroke="#DC2626" stroke-width="2.5"/>
+              <text x="210" y="106" fill="#7F1D1D" font-size="12.5" font-weight="700">致命小念頭（一念錯）</text>
+              <text x="210" y="134" fill="#475569" font-size="12">• 數據稍微美化沒人知道</text>
+              <text x="210" y="158" fill="#475569" font-size="12">• 佔點小便宜、今天先糊弄</text>
+              <text x="210" y="186" fill="#B91C1C" font-size="12" font-weight="700">→ 一旦漏氣，長期信任全毀</text>
+
+              <rect x="500" y="18" width="440" height="244" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <text x="720" y="48" text-anchor="middle" fill="#0F766E" font-size="15.5" font-weight="800">促增長：凌雲寶樹（團隊森林）</text>
+              <rect x="598" y="114" width="20" height="114" fill="#0F766E"/>
+              <circle cx="608" cy="100" r="34" fill="#0D9488" opacity="0.85"/>
+              <text x="608" y="105" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">大樹</text>
+              <rect x="556" y="160" width="12" height="68" fill="#64748B"/>
+              <circle cx="562" cy="152" r="18" fill="#99F6E4" stroke="#0D9488"/>
+              <rect x="648" y="160" width="12" height="68" fill="#64748B"/>
+              <circle cx="654" cy="152" r="18" fill="#99F6E4" stroke="#0D9488"/>
+              <text x="700" y="110" fill="#0F766E" font-size="13" font-weight="700">須假眾木以撐持</text>
+              <text x="700" y="138" fill="#334155" font-size="12">• 專業能力 ＋ 守時守信</text>
+              <text x="700" y="162" fill="#334155" font-size="12">• 家人支持 ＋ 夥伴協作</text>
+              <text x="700" y="190" fill="#0D9488" font-size="12" font-weight="700">✓ 拒絕獨狼硬撐，共榮成林</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item amber"><strong>品牌定律：</strong>人生品牌建立難、毀掉極快（第 14 則）。</div>
+            <div class="takeaway-item"><strong>防微杜漸：</strong>在念頭剛冒出時就踩煞車，最省力。</div>
+            <div class="takeaway-item"><strong>家庭森林：</strong>彼此托舉是抗風險的最強後盾。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch2 第 21 則與 Ch1 第 14 則</span><span>Slide 7 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 8: Ch2 雙「我」切換儀表板 (SVG 7) -->
       <section class="slide"
         data-conclusion="對付複雜世界需要同時啟動「兩個我」：看破外在得失的「軀殼的我」，守住原則底線的「性命的我」。"
-        data-detail="第 21 則以「渡海浮囊」提醒一個壞念頭足以漏氣崩盤，以「凌雲寶樹」提醒口碑需眾木撐持；第 22 則提出雙我切換策略，虛其心以納義理、實其心以拒物慾；第 23、29 則強調管理而非暴力壓抑情緒，且敢於「不證明」。"
-        data-transition="建立雙我定海神針後，下一頁看全書最核心的反內耗心法：「風來疏竹、雁渡寒潭」。">
+        data-detail="第 22 則：「軀殼的我要看得破，則萬有皆空而其心常虛，虛則義理來居；性命的我要認得真，則萬理皆備而其心常實，實則物慾不入。」搭配第 23、29 則：不暴力消滅情緒而順勢管理，且敢於不向外界證明。"
+        data-transition="建立雙我定海神針後，下一頁進入全書最高級的反內耗心法：「風來疏竹、雁渡寒潭」。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 02 · 斷雜念·養心神（上）</div>
-          <h2 class="slide-action-title">在「軀殼的我」看破得失、在「性命的我」守住底線，建立內心定海神針</h2>
+          <div class="slide-kicker">CHAPTER 02 · 斷雜念（二）｜雙「我」內在切換儀表板（SVG 7/16）</div>
+          <h2 class="slide-action-title">在「軀殼的我」看破得失以騰出智慧空間，在「性命的我」守住原則以隔絕誘惑</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-2">
-            <div class="mck-card accent-teal">
-              <h4>雙「我」內在切換鍵（第 22 則）</h4>
-              <ul>
-                <li><strong>「軀殼的我」要看得破（心常虛）</strong>：身體、頭銜、面子、房車皆為暫時硬體；看破得失，心裡才有空間容納智慧與規律（虛則義理來居）。</li>
-                <li><strong>「性命的我」要認得真（心常實）</strong>：守住核心價值、誠信與內在尊嚴；內心充實，外在誘惑便無法侵入（實則物慾不入）。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>防崩盤與養定力（第 21、23、29 則）</h4>
-              <ul>
-                <li><strong>渡海浮囊（防底線失守）</strong>：信譽如救生圈，容不得「一念錯」的針尖漏洞。</li>
-                <li><strong>凌雲寶樹（靠團隊支撐）</strong>：真正的成就需眾木撐持，不當孤狼。</li>
-                <li><strong>敢於不證明</strong>：停止討好與裝腔作勢，情緒不硬壓而順勢疏導。</li>
-              </ul>
-            </div>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="軀殼的我與性命的我雙核切換圖">
+              <rect x="20" y="20" width="380" height="236" rx="14" fill="#F8FAFC" stroke="#1E425E" stroke-width="2.2"/>
+              <rect x="20" y="20" width="380" height="46" rx="12" fill="#1E425E"/>
+              <text x="210" y="49" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">模式 A：軀殼的我（外在硬體）</text>
+              <text x="210" y="96" text-anchor="middle" fill="#0D9488" font-size="14" font-weight="800">策略：看得破 → 心常虛</text>
+              <text x="48" y="130" fill="#334155" font-size="12.5">• 涵蓋：職位、面子、房車、外界評價</text>
+              <text x="48" y="156" fill="#334155" font-size="12.5">• 心法：視作暫時借用，清空雜物房</text>
+              <rect x="48" y="184" width="324" height="48" rx="8" fill="#E0F2FE"/>
+              <text x="210" y="213" text-anchor="middle" fill="#0369A1" font-size="13" font-weight="800">效益：虛則義理來居（洞察規律）</text>
+
+              <!-- Center Switch -->
+              <circle cx="480" cy="138" r="54" fill="#0F2027" stroke="#D97706" stroke-width="3.5"/>
+              <text x="480" y="132" text-anchor="middle" fill="#FCD34D" font-size="13.5" font-weight="800">內在定海</text>
+              <text x="480" y="154" text-anchor="middle" fill="#FFFFFF" font-size="12">自由切換</text>
+              <line x1="400" y1="138" x2="426" y2="138" stroke="#D97706" stroke-width="3"/>
+              <line x1="534" y1="138" x2="560" y2="138" stroke="#D97706" stroke-width="3"/>
+
+              <rect x="560" y="20" width="380" height="236" rx="14" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+              <rect x="560" y="20" width="380" height="46" rx="12" fill="#D97706"/>
+              <text x="750" y="49" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">模式 B：性命的我（內在靈魂）</text>
+              <text x="750" y="96" text-anchor="middle" fill="#B45309" font-size="14" font-weight="800">策略：認得真 → 心常實</text>
+              <text x="588" y="130" fill="#334155" font-size="12.5">• 涵蓋：核心價值、誠信、內在尊嚴</text>
+              <text x="588" y="156" fill="#334155" font-size="12.5">• 心法：不為討好而偽裝，敢於不證明</text>
+              <rect x="588" y="184" width="324" height="48" rx="8" fill="#FEF3C7"/>
+              <text x="750" y="213" text-anchor="middle" fill="#92400E" font-size="13" font-weight="800">效益：實則物慾不入（穩如泰山）</text>
+            </svg>
           </div>
-          <div class="quote-strip">原文金句：「軀殼的我要看得破，則萬有皆空而其心常虛；性命的我要認得真，則萬理皆備而其心常實。」</div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>順勢管理：</strong>別想「幹掉」情緒，要學會引導它（第 23、33 則）。</div>
+            <div class="takeaway-item amber"><strong>敢於不證明：</strong>卸下裝出來的樣子，最省心力（第 29–30 則）。</div>
+            <div class="takeaway-item"><strong>管好內心：</strong>心穩了，外界便很難傷你（第 31 則）。</div>
+          </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch2 第 21、22、23、29 則</span><span>Slide 5 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch2 第 22、23、29、30、31、33 則</span><span>Slide 8 / 18</span></div>
       </section>
 
-      <!-- SLIDE 6: Ch2 下 (SVG #3) -->
+      <!-- SLIDE 9: Ch2 風來疏竹能量圖 (SVG 8) -->
       <section class="slide"
-        data-conclusion="最高級的反內耗是「事來心現、事去心空」：做事時全力投入，事過後徹底清零不留回放。"
-        data-detail="第 40 則「風來疏竹，風過而竹不留聲；雁渡寒潭，雁去而潭不留影」是全書精神核心：竹子不錄播、潭水不截圖。搭配第 36 則「念頭昏散要知提醒，念頭吃緊要知放下」，讓大腦在喚醒與關機間自由切換。"
-        data-transition="當內心能做到事過清零後，第三章將這份穩定度帶入最容易消耗人的「人際與家庭關係」。">
+        data-conclusion="最高級的反內耗是「事來心現、事去心空」：做事全心投入，事過不錄播、不截圖，並善用大腦雙鍵開關。"
+        data-detail="第 40 則「風來疏竹，風過而竹不留聲；雁渡寒潭，雁去而潭不留影」是全書精神核心；第 36 則「念頭昏散要知提醒，念頭吃緊要知放下」提供大腦喚醒與強制關機開關。"
+        data-transition="內心能做到事過清零後，第三章進入人際與家庭場域，看如何穩關係而不耗能。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 02 · 斷雜念·養心神（下）</div>
+          <div class="slide-kicker">CHAPTER 02 · 斷雜念（三）｜風來疏竹與大腦雙鍵開關（SVG 8/16）</div>
           <h2 class="slide-action-title">最高級的反內耗是「事來心現、事去心空」，配合大腦一鍵重啟與強制關機</h2>
         </div>
         <div class="slide-body">
-          <div class="svg-box">
-            <svg viewBox="0 0 960 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="風來疏竹反內耗能量循環圖">
-              <rect x="20" y="30" width="275" height="210" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
-              <text x="157" y="60" text-anchor="middle" fill="#B91C1C" font-size="15" font-weight="800">內耗模式：反覆錄播與截圖</text>
-              <text x="157" y="96" text-anchor="middle" fill="#334155" font-size="12.5">• 事前焦慮：過度推演未發生災難</text>
-              <text x="157" y="124" text-anchor="middle" fill="#334155" font-size="12.5">• 事中分心：念頭昏散、能量分散</text>
-              <text x="157" y="152" text-anchor="middle" fill="#334155" font-size="12.5">• 事後反芻：在空劇場重演悲劇</text>
-              <rect x="48" y="182" width="218" height="38" rx="8" fill="#FEE2E2"/>
-              <text x="157" y="206" text-anchor="middle" fill="#991B1B" font-size="12.5" font-weight="700">結果：電量耗盡、心神俱疲</text>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="風來疏竹反內耗能量循環圖">
+              <rect x="18" y="24" width="278" height="232" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+              <text x="157" y="56" text-anchor="middle" fill="#B91C1C" font-size="15" font-weight="800">高耗能模式：反覆錄播</text>
+              <text x="157" y="96" text-anchor="middle" fill="#334155" font-size="12.5">• 事前焦慮：無限推演未發生災難</text>
+              <text x="157" y="128" text-anchor="middle" fill="#334155" font-size="12.5">• 事中分心：念頭昏散、能量分散</text>
+              <text x="157" y="160" text-anchor="middle" fill="#334155" font-size="12.5">• 事後反芻：在空劇場重演悲劇</text>
+              <rect x="44" y="196" width="226" height="42" rx="8" fill="#FEE2E2"/>
+              <text x="157" y="222" text-anchor="middle" fill="#991B1B" font-size="13" font-weight="700">結果：電量耗盡・心神俱疲</text>
 
-              <rect x="330" y="30" width="300" height="210" rx="12" fill="#0F2027"/>
-              <text x="480" y="62" text-anchor="middle" fill="#5EEAD4" font-size="15" font-weight="800">大腦雙鍵開關（第 36 則）</text>
-              <rect x="354" y="84" width="252" height="58" rx="8" fill="#163042" stroke="#0D9488"/>
-              <text x="480" y="108" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">念頭昏散 → 一鍵重啟（提醒）</text>
-              <text x="480" y="129" text-anchor="middle" fill="#CBD5E1" font-size="11.5">走神拖延時，主動拉回專注當下</text>
-              <rect x="354" y="158" width="252" height="58" rx="8" fill="#163042" stroke="#D97706"/>
-              <text x="480" y="182" text-anchor="middle" fill="#FCD34D" font-size="13" font-weight="700">念頭吃緊 → 強制關機（放下）</text>
-              <text x="480" y="203" text-anchor="middle" fill="#CBD5E1" font-size="11.5">鑽牛角尖時，立刻中斷思維死機</text>
+              <rect x="328" y="24" width="304" height="232" rx="12" fill="#0F2027"/>
+              <text x="480" y="58" text-anchor="middle" fill="#5EEAD4" font-size="15" font-weight="800">大腦雙鍵開關（第 36 則）</text>
+              <rect x="352" y="82" width="256" height="66" rx="10" fill="#163042" stroke="#0D9488" stroke-width="1.8"/>
+              <text x="480" y="110" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="700">念頭昏散 → 一鍵重啟（提醒）</text>
+              <text x="480" y="133" text-anchor="middle" fill="#CBD5E1" font-size="11.5">走神拖延時，強制拉回當下專注</text>
+              <rect x="352" y="166" width="256" height="66" rx="10" fill="#163042" stroke="#D97706" stroke-width="1.8"/>
+              <text x="480" y="194" text-anchor="middle" fill="#FCD34D" font-size="13.5" font-weight="700">念頭吃緊 → 強制關機（放下）</text>
+              <text x="480" y="217" text-anchor="middle" fill="#CBD5E1" font-size="11.5">鑽牛角尖時，主動鬆手終止死機</text>
 
-              <rect x="665" y="30" width="275" height="210" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
-              <text x="802" y="60" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">不內耗模式：風來疏竹（第 40 則）</text>
-              <text x="802" y="96" text-anchor="middle" fill="#334155" font-size="12.5">• 事來心始現：全神貫注解決眼前事</text>
-              <text x="802" y="124" text-anchor="middle" fill="#334155" font-size="12.5">• 事去心隨空：竹不留聲、潭不留影</text>
-              <text x="802" y="152" text-anchor="middle" fill="#334155" font-size="12.5">• 睡前覆盤（第 34 則）：結案清零</text>
-              <rect x="693" y="182" width="218" height="38" rx="8" fill="#CCFBF1"/>
-              <text x="802" y="206" text-anchor="middle" fill="#115E59" font-size="12.5" font-weight="700">結果：高效節能、隨時滿電</text>
+              <rect x="664" y="24" width="278" height="232" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <text x="803" y="56" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">節能模式：風來疏竹（第 40 則）</text>
+              <text x="803" y="96" text-anchor="middle" fill="#334155" font-size="12.5">• 事來心始現：全神貫注解決眼前事</text>
+              <text x="803" y="128" text-anchor="middle" fill="#334155" font-size="12.5">• 事去心隨空：竹不留聲・潭不留影</text>
+              <text x="803" y="160" text-anchor="middle" fill="#334155" font-size="12.5">• 睡前覆盤（第 34 則）：結案清零</text>
+              <rect x="690" y="196" width="226" height="42" rx="8" fill="#CCFBF1"/>
+              <text x="803" y="222" text-anchor="middle" fill="#115E59" font-size="13" font-weight="700">結果：高效節能・隨時滿電</text>
             </svg>
           </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>竹不錄播：</strong>挫折穿身而過，不在心裡建紀念館。</div>
+            <div class="takeaway-item amber"><strong>衝動煞車：</strong>想發火時先想事後有多後悔（第 35 則）。</div>
+            <div class="takeaway-item"><strong>一念轉身：</strong>你和心魔之間往往只差一個轉身（第 39 則）。</div>
+          </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch2 第 34、36、40 則與序言</span><span>Slide 6 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch2 第 34、35、36、39、40 則</span><span>Slide 9 / 18</span></div>
       </section>
 
-      <!-- SLIDE 7: Ch3 上 -->
+      <!-- SLIDE 10: Ch3 社交風險槓桿 (SVG 9) -->
       <section class="slide"
-        data-conclusion="高情商防內耗的社交準則：風險控制優先於廣結善緣，對人對事保持「內精明而外渾厚」。"
-        data-detail="第 41 則警惕才華傲慢招致「射影之蟲」；第 43 則點出「邀千百人之歡，不如釋一人之怨」的高性價比；第 46 則指出眼裡容不得沙子必致「物不契、人不親」；第 50 則提醒對付小人要「放一條去路」，免得塞鼠穴反咬破好物。"
-        data-transition="從外部職場社交回到最親近的家庭，下一頁整理《菜根譚》最具溫度的家庭相處心法。">
+        data-conclusion="高性價比的人際策略是「風險防控優先」：化解一個關鍵矛盾，勝過耗力討好一千個泛泛之交。"
+        data-detail="第 41 則警惕「倚高才而玩世」招來暗處射影之蟲、「飾厚貌以欺人」難逃照膽之鏡；第 43 則算清精力帳：邀千百人之歡廉價脆弱，釋一人之怨、免一事之醜才是最高回報投資。"
+        data-transition="算清人際風險帳後，下一頁看日常處事的防護盾：「內精明外渾厚」與給對手留去路。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 03 · 通人我·穩關係（上）</div>
-          <h2 class="slide-action-title">社交防內耗靠「內精明外渾厚」與風險優先：釋一人之怨勝過邀千百人之歡</h2>
+          <div class="slide-kicker">CHAPTER 03 · 通人我（一）｜社交風險投資槓桿圖（SVG 9/16）</div>
+          <h2 class="slide-action-title">社交防內耗須以風險防控為先：釋一人之怨，勝過耗神討好千百個泛泛之交</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-3">
-            <div class="mck-card">
-              <h4>1. 風險防控優先（第 43 則）</h4>
-              <p><strong>釋一人之怨 &gt; 邀千百人之歡</strong></p>
-              <ul>
-                <li>泛泛飯局好感廉價且耗能。</li>
-                <li>主動化解一個關鍵矛盾，比討好一百個熟人更能避免背後暗箭。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-teal">
-              <h4>2. 內精明外渾厚（第 46 則）</h4>
-              <p><strong>太較真的人，沒朋友</strong></p>
-              <ul>
-                <li>「好醜心太明」則事事不合意；「賢愚心太明」則人人不敢親近。</li>
-                <li>心裡看透規則，面上保留包容與鈍感。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>3. 留退路防反撲（第 41、50 則）</h4>
-              <p><strong>鋤奸杜幸，放他一條去路</strong></p>
-              <ul>
-                <li>忌「倚高才而玩世」招致暗算。</li>
-                <li>處理衝突別把對方逼到絕路，避免「塞鼠穴」導致玉石俱焚。</li>
-              </ul>
-            </div>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="社交風險槓桿對比圖">
+              <!-- Low ROI Bar -->
+              <rect x="24" y="26" width="430" height="228" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+              <text x="239" y="58" text-anchor="middle" fill="#475569" font-size="15" font-weight="800">低性價比消耗：邀千百人之歡</text>
+              <rect x="54" y="84" width="370" height="28" rx="6" fill="#E2E8F0"/>
+              <rect x="54" y="84" width="330" height="28" rx="6" fill="#94A3B8"/>
+              <text x="220" y="103" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">精力投入：極高（無效飯局・到處討好）</text>
+              <rect x="54" y="126" width="370" height="28" rx="6" fill="#E2E8F0"/>
+              <rect x="54" y="126" width="90" height="28" rx="6" fill="#DC2626"/>
+              <text x="235" y="145" fill="#7F1D1D" font-size="12" font-weight="700">安全回報：極低且脆弱</text>
+              <text x="54" y="186" fill="#334155" font-size="12.5">• 兩大作死地雷（第 41 則）：</text>
+              <text x="54" y="210" fill="#B91C1C" font-size="12">  ① 倚高才玩世 → 招「射影之蟲」暗箭</text>
+              <text x="54" y="232" fill="#B91C1C" font-size="12">  ② 飾厚貌欺人 → 遇「照膽之鏡」拆穿</text>
+
+              <!-- High ROI Bar -->
+              <rect x="506" y="26" width="430" height="228" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5"/>
+              <text x="721" y="58" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">高回報策略：釋一人之怨・免一事之醜</text>
+              <rect x="536" y="84" width="370" height="28" rx="6" fill="#CCFBF1"/>
+              <rect x="536" y="84" width="140" height="28" rx="6" fill="#0D9488"/>
+              <text x="690" y="103" fill="#0F766E" font-size="12" font-weight="700">精力投入：精準可控</text>
+              <rect x="536" y="126" width="370" height="28" rx="6" fill="#CCFBF1"/>
+              <rect x="536" y="126" width="340" height="28" rx="6" fill="#0F766E"/>
+              <text x="706" y="145" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">防禦回報：極高（消除核心隱患）</text>
+              <text x="536" y="186" fill="#115E59" font-size="12.5">• 交友核心（第 42、44、45 則）：</text>
+              <text x="536" y="210" fill="#0F766E" font-size="12">  ✓ 質量重於數量，追求「久處不厭」</text>
+              <text x="536" y="232" fill="#0F766E" font-size="12">  ✓ 真誠是最硬底牌，預防勝於補救</text>
+            </svg>
           </div>
-          <div class="quote-strip">實戰口訣：不求所有人都喜歡自己，但求減少不必要的敵意與情緒對立；留一線餘地，就是替自己省下長期內耗。</div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>預防優先：</strong>免掉一件醜事，比爭千百份虛榮更值。</div>
+            <div class="takeaway-item amber"><strong>遠離兩類人：</strong>識別身邊危險人物並保持邊界（第 60 則）。</div>
+            <div class="takeaway-item"><strong>朋友圈即命運：</strong>主動精簡低品質社交圈（第 56 則）。</div>
+          </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch3 第 41、43、46、50 則</span><span>Slide 7 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch3 第 41–45、56、60 則</span><span>Slide 10 / 18</span></div>
       </section>
 
-      <!-- SLIDE 8: Ch3 下 -->
+      <!-- SLIDE 11: Ch3 內精明外渾厚與留去路 (SVG 10) -->
       <section class="slide"
-        data-conclusion="家庭與長期關係的零內耗秘訣：對自己「記過忘功」、對他人「記恩忘怨」，對家人犯錯用「春風解凍」。"
-        data-detail="第 52 則提出人際記憶體清理法：幫助別人別老惦記（免成情感綁架），別人幫你務必銘記。第 57 則專門談家庭：「家人有過不宜暴揚，不宜輕棄」，應借他事隱諷、耐心引導，如春風解凍。序言亦強調「父慈子孝，合當如此」，去除親情債務感。"
-        data-transition="穩定內心與關係之後，第四章轉向現實世界的執行力：如何「接地氣、做實功」而不陷入假努力內耗。">
+        data-conclusion="太較真會讓人處處碰壁；高手保持「內精明而外渾厚」，並在處理衝突與小人時「放一條去路」避免反撲。"
+        data-detail="第 46 則：「好醜心太明，則物不契；賢愚心太明，則人不親。」第 50 則：「鋤奸杜幸，要放他一條去路」，否則如「塞鼠穴者」把老鼠逼急，反而把家裡所有好東西都咬破。"
+        data-transition="掌握職場與外部社交的留餘地智慧後，下一頁聚焦最核心的「家庭關係零內耗心法」。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 03 · 通人我·穩關係（下）｜家庭團隊重點</div>
-          <h2 class="slide-action-title">家庭與親密關係的長久心法：記過忘功、記恩忘怨，對家人用「春風解凍」</h2>
+          <div class="slide-kicker">CHAPTER 03 · 通人我（二）｜內精明外渾厚雙層護盾（SVG 10/16）</div>
+          <h2 class="slide-action-title">對事不苛求完美、對人不分三六九等：保持「內精明外渾厚」且衝突必留去路</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-2">
-            <div class="mck-card accent-teal">
-              <h4>人際記憶體清理術（第 52 則）</h4>
-              <ul>
-                <li><strong>對自己：忘功記過</strong> — 幫過別人的事不掛嘴邊（一念即成交易）；得罪人的過錯要反思補救。</li>
-                <li><strong>對他人：記恩忘怨</strong> — 牢記家人的付出與善意，定期清空陳年舊帳與瑣碎埋怨。</li>
-                <li><strong>去債務化親情（序言）</strong> — 「父慈子孝，俱是合當如此」，像兩棵樹各自生長、根系相連。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>家庭矛盾修復三不與一法（第 57 則）</h4>
-              <ul>
-                <li><strong>忌「暴揚」</strong>：不當眾指責、不向外人宣揚家人醜事，保住彼此尊嚴。</li>
-                <li><strong>忌「輕棄」</strong>：不冷戰擺爛、不輕易放棄溝通。</li>
-                <li><strong>用「春風解凍」</strong>：難言之事「借他事而隱諷之」，今日不悟則「俟來日再警之」，以和氣化堅冰。</li>
-              </ul>
-            </div>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="內精明外渾厚同心圓與留去路圖">
+              <!-- Left Concentric Shield -->
+              <rect x="20" y="18" width="440" height="244" rx="12" fill="#F8FAFC" stroke="#163042" stroke-width="2"/>
+              <text x="240" y="46" text-anchor="middle" fill="#0F2027" font-size="15" font-weight="800">處世雙層護盾（第 46 則）</text>
+              <circle cx="156" cy="154" r="82" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+              <text x="156" y="96" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="800">外渾厚（包容不較真）</text>
+              <circle cx="156" cy="162" r="46" fill="#0F2027"/>
+              <text x="156" y="158" text-anchor="middle" fill="#FCD34D" font-size="13" font-weight="800">內精明</text>
+              <text x="156" y="176" text-anchor="middle" fill="#FFFFFF" font-size="10.5">心裡有數</text>
+              <text x="256" y="114" fill="#334155" font-size="12.5" font-weight="700">為何太較真沒朋友？</text>
+              <text x="256" y="140" fill="#475569" font-size="12">• 好醜心太明 → 事事看不順眼</text>
+              <text x="256" y="164" fill="#475569" font-size="12">• 賢愚心太明 → 旁人不敢親近</text>
+              <text x="256" y="196" fill="#0D9488" font-size="12" font-weight="700">✓ 看破不說破，讓賢愚共受益</text>
+
+              <!-- Right Exit Route -->
+              <rect x="500" y="18" width="440" height="244" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <text x="720" y="46" text-anchor="middle" fill="#B45309" font-size="15" font-weight="800">衝突管理：放一條去路（第 50 則）</text>
+              <rect x="526" y="74" width="388" height="72" rx="10" fill="#FEF2F2" stroke="#FCA5A5"/>
+              <text x="720" y="102" text-anchor="middle" fill="#B91C1C" font-size="13" font-weight="800">✕ 塞鼠穴模式（逼到絕路）</text>
+              <text x="720" y="126" text-anchor="middle" fill="#7F1D1D" font-size="12">把所有退路堵死 → 老鼠把家裡所有好物全咬破</text>
+              <rect x="526" y="164" width="388" height="76" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+              <text x="720" y="192" text-anchor="middle" fill="#0F766E" font-size="13" font-weight="800">✓ 留臺階模式（止損且安全）</text>
+              <text x="720" y="218" text-anchor="middle" fill="#115E59" font-size="12">調離、體面退場、不動聲色拉開距離（第 54 則）</text>
+            </svg>
           </div>
-          <div class="quote-strip">家庭共學提醒：對家人「出事要冷靜」（第 58 則）、他人露短時「補臺不拆臺」（第 59 則），家才是能量補給站而非消耗場。</div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>關係節奏：</strong>關係別熟太快，做事別耍小聰明（第 48 則）。</div>
+            <div class="takeaway-item amber"><strong>不動聲色：</strong>面對討厭的人，不翻臉而控距最省力（第 54 則）。</div>
+            <div class="takeaway-item"><strong>補臺不拆臺：</strong>別人露短時給個臺階（第 59 則）。</div>
+          </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch3 第 52、57、58、59 則與序言</span><span>Slide 8 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch3 第 46、48、50、54、59 則</span><span>Slide 11 / 18</span></div>
       </section>
 
-      <!-- SLIDE 9: Ch4 上 (SVG #4) -->
+      <!-- SLIDE 12: Ch3 家庭關係記憶體與春風解凍 (SVG 11) -->
       <section class="slide"
-        data-conclusion="高手少犯錯靠的是「閒中檢點、靜裡操持」的事前預演，並徹底避開「撲紙蠅」與「競巢鵲」兩種無效努力。"
-        data-detail="第 61 則指出忙亂與衝動源於平時未預演 B 方案與紅線；第 62 則借蒼蠅撞窗紙（錯誤目標死磕）與喜鵲爭巢（低層次內卷）點破戰術勤奮掩蓋戰略懶惰；第 64 則劃出座標：做實事要實地著腳，修內心不可計較功利。"
-        data-transition="看清無效努力的陷阱後，下一頁整理實幹家在日常如何保持忙閒平衡與深厚底功。">
+        data-conclusion="家庭零內耗的兩把鑰匙：對自己「忘功記過」、對家人「記恩忘怨」，遇到家人犯錯用「春風解凍」取代暴揚與冷戰。"
+        data-detail="第 52 則提供人際記憶體清理法，避免把付出變成情感綁架；第 57 則專門寫治家之道：「家人有過不宜暴揚，不宜輕棄。借他事而隱諷之，今日不悟，俟來日再警之，如春風之解凍。」"
+        data-transition="內心與家庭都安穩後，第四章進入「接地氣・做實功」，拆解如何做實事而不空忙。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 04 · 接地氣·做實功（上）</div>
+          <div class="slide-kicker">CHAPTER 03 · 通人我（三）｜家庭關係修復與記憶體矩陣（SVG 11/16）</div>
+          <h2 class="slide-action-title">家庭關係長久心法：忘功記過、記恩忘怨，家人犯錯以「春風解凍」取代暴揚冷棄</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="人際記憶體清理矩陣與家庭春風解凍圖">
+              <!-- Left 2x2 Matrix -->
+              <rect x="20" y="16" width="440" height="248" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <text x="240" y="44" text-anchor="middle" fill="#0F2027" font-size="14.5" font-weight="800">人際記憶體清理矩陣（第 52 則）</text>
+              <rect x="38" y="60" width="194" height="90" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+              <text x="135" y="88" text-anchor="middle" fill="#B91C1C" font-size="13.5" font-weight="800">對自己之功 → 忘</text>
+              <text x="135" y="114" text-anchor="middle" fill="#7F1D1D" font-size="11.5">幫過別人的事不掛嘴邊</text>
+              <text x="135" y="134" text-anchor="middle" fill="#7F1D1D" font-size="11.5">避免好心變成情感交易</text>
+
+              <rect x="248" y="60" width="194" height="90" rx="8" fill="#F0FDFA" stroke="#0D9488"/>
+              <text x="345" y="88" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="800">對自己之過 → 記</text>
+              <text x="345" y="114" text-anchor="middle" fill="#115E59" font-size="11.5">得罪家人要主動反省</text>
+              <text x="345" y="134" text-anchor="middle" fill="#115E59" font-size="11.5">及時修補不重複踩雷</text>
+
+              <rect x="38" y="162" width="194" height="90" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+              <text x="135" y="190" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="800">對他人之恩 → 記</text>
+              <text x="135" y="216" text-anchor="middle" fill="#115E59" font-size="11.5">銘記家人的日常付出</text>
+              <text x="135" y="236" text-anchor="middle" fill="#115E59" font-size="11.5">累積感恩與家庭暖度</text>
+
+              <rect x="248" y="162" width="194" height="90" rx="8" fill="#FFFBEB" stroke="#F59E0B"/>
+              <text x="345" y="190" text-anchor="middle" fill="#B45309" font-size="13.5" font-weight="800">對他人之怨 → 忘</text>
+              <text x="345" y="216" text-anchor="middle" fill="#92400E" font-size="11.5">定期清空陳年舊帳</text>
+              <text x="345" y="236" text-anchor="middle" fill="#92400E" font-size="11.5">不翻舊錯消耗當下</text>
+
+              <!-- Right Family Spring Breeze -->
+              <rect x="500" y="16" width="440" height="248" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <text x="720" y="44" text-anchor="middle" fill="#0F766E" font-size="14.5" font-weight="800">治家「春風解凍」三步（第 57 則）</text>
+              <rect x="526" y="62" width="186" height="58" rx="8" fill="#FEE2E2"/>
+              <text x="619" y="88" text-anchor="middle" fill="#B91C1C" font-size="12.5" font-weight="800">✕ 忌「暴揚」</text>
+              <text x="619" y="108" text-anchor="middle" fill="#7F1D1D" font-size="11">當眾指責・到處說醜事</text>
+              <rect x="728" y="62" width="186" height="58" rx="8" fill="#FEE2E2"/>
+              <text x="821" y="88" text-anchor="middle" fill="#B91C1C" font-size="12.5" font-weight="800">✕ 忌「輕棄」</text>
+              <text x="821" y="108" text-anchor="middle" fill="#7F1D1D" font-size="11">冷漠擺爛・放棄溝通</text>
+
+              <rect x="526" y="136" width="388" height="110" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+              <text x="720" y="164" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="800">✓ 正解：如春風解凍、和氣消冰</text>
+              <text x="548" y="190" fill="#334155" font-size="12">① 借他事而隱諷之（保住自尊，給臺階下）</text>
+              <text x="548" y="212" fill="#334155" font-size="12">② 今日不悟，俟來日再警之（留時間消化）</text>
+              <text x="548" y="234" fill="#0D9488" font-size="12" font-weight="700">③ 去債務親情：父慈子孝俱是合當如此（序言）</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>家人出事：</strong>第一時間冷靜兜底，而非先責備（第 58 則）。</div>
+            <div class="takeaway-item amber"><strong>兩棵樹親情：</strong>各自獨立生長，又在根系深處相連。</div>
+            <div class="takeaway-item"><strong>家庭補給站：</strong>少算舊帳，家就能真正消除內耗。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch3 第 52、57、58 則與序言</span><span>Slide 12 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 13: Ch4 實功四象限 (SVG 12) -->
+      <section class="slide"
+        data-conclusion="高手少慌亂靠「閒中檢點、靜裡操持」事前預演，並徹底避開「撲紙蠅」與「競巢鵲」兩種無效努力。"
+        data-detail="第 61 則揭示高手錯題本：不忙時先想好 B 方案、冷靜時先設好情緒紅線；第 62 則借蒼蠅撞窗紙（錯誤目標死磕）與喜鵲爭巢（狹窄戰場內卷）警醒世人別用戰術勤奮掩蓋戰略懶惰。"
+        data-transition="避開無效內卷後，下一頁看實幹家如何建立「做事向下扎根 × 忙閒完美循環」的穩健節奏。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 04 · 接地氣（一）｜實功與無效努力四象限（SVG 12/16）</div>
           <h2 class="slide-action-title">用「閒中檢點、靜裡操持」預演危機，警惕撲紙蠅與競巢鵲兩類無效努力</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-visual">
-            <div class="svg-box">
-              <svg viewBox="0 0 540 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="實功與無效努力四象限圖">
-                <line x1="70" y1="260" x2="515" y2="260" stroke="#334155" stroke-width="2"/>
-                <line x1="70" y1="260" x2="70" y2="22" stroke="#334155" stroke-width="2"/>
-                <text x="295" y="290" text-anchor="middle" fill="#0F2027" font-size="12.5" font-weight="700">執行腳踏實地度（實地著腳）→</text>
-                <text x="26" y="140" text-anchor="middle" fill="#0F2027" font-size="12.5" font-weight="700" transform="rotate(-90 26 140)">方向清醒度（認知格局）→</text>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高手實功與無效努力四象限矩陣">
+              <line x1="90" y1="242" x2="540" y2="242" stroke="#334155" stroke-width="2"/>
+              <line x1="90" y1="242" x2="90" y2="18" stroke="#334155" stroke-width="2"/>
+              <text x="315" y="268" text-anchor="middle" fill="#0F2027" font-size="12" font-weight="700">執行腳踏實地度（實地著腳）→</text>
+              <text x="42" y="130" text-anchor="middle" fill="#0F2027" font-size="12" font-weight="700" transform="rotate(-90 42 130)">方向清醒度 →</text>
 
-                <!-- Quadrants -->
-                <rect x="82" y="30" width="205" height="106" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
-                <text x="184" y="64" text-anchor="middle" fill="#64748B" font-size="13" font-weight="700">空想清談區</text>
-                <text x="184" y="90" text-anchor="middle" fill="#64748B" font-size="11.5">想得透卻不落地</text>
-                <text x="184" y="110" text-anchor="middle" fill="#64748B" font-size="11.5">欠缺「實地著腳」</text>
+              <rect x="102" y="24" width="208" height="100" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+              <text x="206" y="60" text-anchor="middle" fill="#64748B" font-size="13.5" font-weight="700">空想清談區</text>
+              <text x="206" y="88" text-anchor="middle" fill="#64748B" font-size="12">看懂方向卻欠缺落地實功</text>
 
-                <rect x="298" y="30" width="208" height="106" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
-                <text x="402" y="60" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="800">高手實功區（目標）</text>
-                <text x="402" y="86" text-anchor="middle" fill="#115E59" font-size="11.5">• 閒中先檢點（預演 B 方案）</text>
-                <text x="402" y="106" text-anchor="middle" fill="#115E59" font-size="11.5">• 靜裡密操持（預設紅線）</text>
-                <text x="402" y="124" text-anchor="middle" fill="#0D9488" font-size="11.5" font-weight="700">不慕聲聞・實幹成真果</text>
+              <rect x="322" y="24" width="210" height="100" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5"/>
+              <text x="427" y="54" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="800">高手實功區（目標）</text>
+              <text x="427" y="78" text-anchor="middle" fill="#115E59" font-size="11.5">閒中先檢點・靜裡密操持</text>
+              <text x="427" y="102" text-anchor="middle" fill="#0D9488" font-size="11.5" font-weight="700">方向對 ＋ 動作穩</text>
 
-                <rect x="82" y="146" width="205" height="104" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
-                <text x="184" y="176" text-anchor="middle" fill="#B91C1C" font-size="13.5" font-weight="800">撲紙蠅（自生障礙）</text>
-                <text x="184" y="200" text-anchor="middle" fill="#7F1D1D" font-size="11.5">認錯出口死磕不回頭</text>
-                <text x="184" y="220" text-anchor="middle" fill="#7F1D1D" font-size="11.5">執念即最大障礙</text>
+              <rect x="102" y="134" width="208" height="98" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+              <text x="206" y="166" text-anchor="middle" fill="#B91C1C" font-size="13.5" font-weight="800">撲紙蠅（自生障礙）</text>
+              <text x="206" y="192" text-anchor="middle" fill="#7F1D1D" font-size="11.5">認錯出口死磕・執念成障</text>
 
-                <rect x="298" y="146" width="208" height="104" rx="8" fill="#FFFBEB" stroke="#F59E0B"/>
-                <text x="402" y="176" text-anchor="middle" fill="#B45309" font-size="13.5" font-weight="800">競巢鵲（空逞英雄）</text>
-                <text x="402" y="200" text-anchor="middle" fill="#92400E" font-size="11.5">戰術極度勤奮卻格局狹窄</text>
-                <text x="402" y="220" text-anchor="middle" fill="#92400E" font-size="11.5">在錯誤戰場白費力氣</text>
-              </svg>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:14px;">
-              <div class="mck-card">
-                <h4>高手錯題本：平時防慌亂（第 61 則）</h4>
-                <p><strong>忙處事為，常向閒中先檢點</strong>：不忙時先備好危機預案；<strong>動時念想，預從靜裡密操持</strong>：冷靜時先寫好情緒紅線。</p>
-              </div>
-              <div class="mck-card accent-amber">
-                <h4>兩條反方向座標線（第 64 則）</h4>
-                <ul>
-                  <li><strong>做事向下扎根</strong>：一磚一瓦幹實事，一慕聲聞便成「偽果」。</li>
-                  <li><strong>修心向上留白</strong>：不拿功利算盤衡量善良與修養。</li>
-                </ul>
-              </div>
-            </div>
+              <rect x="322" y="134" width="210" height="98" rx="8" fill="#FFFBEB" stroke="#F59E0B"/>
+              <text x="427" y="166" text-anchor="middle" fill="#B45309" font-size="13.5" font-weight="800">競巢鵲（空逞英雄）</text>
+              <text x="427" y="192" text-anchor="middle" fill="#92400E" font-size="11.5">戰術極勤奮・戰略卻懶惰</text>
+
+              <!-- Right Box: Playbook -->
+              <rect x="568" y="24" width="372" height="218" rx="12" fill="#0F2027"/>
+              <text x="754" y="58" text-anchor="middle" fill="#5EEAD4" font-size="15" font-weight="800">高手防慌亂雙預演（第 61 則）</text>
+              <rect x="592" y="80" width="324" height="66" rx="8" fill="#163042" stroke="#0D9488"/>
+              <text x="754" y="106" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">① 忙處事為 → 向閒中先檢點</text>
+              <text x="754" y="130" text-anchor="middle" fill="#CBD5E1" font-size="11.5">平時清醒先備 B 方案，忙時過舉自稀</text>
+              <rect x="592" y="160" width="324" height="66" rx="8" fill="#163042" stroke="#D97706"/>
+              <text x="754" y="186" text-anchor="middle" fill="#FCD34D" font-size="13" font-weight="700">② 動時念想 → 從靜裡密操持</text>
+              <text x="754" y="210" text-anchor="middle" fill="#CBD5E1" font-size="11.5">情緒平穩先定紅線，上頭時非心自息</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>起居見真功：</strong>真本事藏在起床與吃飯的規律裡（第 63 則）。</div>
+            <div class="takeaway-item amber"><strong>戒假努力：</strong>別用表演型加班感動自己（第 67 則）。</div>
+            <div class="takeaway-item"><strong>快動手：</strong>看準的好事立刻執行（第 66 則）。</div>
           </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch4 第 61、62、64 則</span><span>Slide 9 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch4 第 61、62、63、66、67 則</span><span>Slide 13 / 18</span></div>
       </section>
 
-      <!-- SLIDE 10: Ch4 下 -->
+      <!-- SLIDE 14: Ch4 雙軌座標與忙閒波浪 (SVG 13) -->
       <section class="slide"
-        data-conclusion="真正的長期主義實幹家，靠的是忙閒循環、小事不內耗，以及在細節、獨處與低谷中練出的深厚底功。"
-        data-detail="第 65、67、68 則強調停止用「假裝努力」感動自己，過好平凡日常並建立忙閒節奏；第 71 則主張「小事裝糊塗」保留心力；第 77–80 則指出真正的自律藏在沒人看見時，磨難是老天開的強化訓練營。"
-        data-transition="站穩腳跟做好實功之後，第五章將帶我們進入全書最高境界：「得自在・享鬆弛」。">
+        data-conclusion="做實事必須向下扎根不慕虛名，修內心則要向上留白不計功利，並透過「忙閒循環」維持持久續航力。"
+        data-detail="第 64 則劃出兩條反方向規則：立業建功若少慕聲聞便成偽果，講道修德若稍計功效便落塵情；第 65、70、71 則指出最佳狀態是忙閒交替、抓準時機且在小事上裝糊塗。"
+        data-transition="穩住日常節奏後，下一頁看檢驗一個人真正實力的三面鏡子與磨難訓練營。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 04 · 接地氣·做實功（下）</div>
-          <h2 class="slide-action-title">實幹家的穩健節奏：忙閒循環、小事裝糊塗、獨處不糊弄，把磨難當訓練營</h2>
+          <div class="slide-kicker">CHAPTER 04 · 接地氣（二）｜實幹雙軌與忙閒循環波（SVG 13/16）</div>
+          <h2 class="slide-action-title">做實事別飄、修內心別算；用「忙與閒的循環」與小事糊塗守住長期續航</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-3">
-            <div class="mck-card">
-              <h4>1. 節奏管理（第 65、70 則）</h4>
-              <ul>
-                <li><strong>忙與閒的完美循環</strong>：拒絕長期過載，也不陷入虛無躺平。</li>
-                <li><strong>別在錯誤時間做無用功</strong>：看準時機再發力，避免無謂消耗。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-teal">
-              <h4>2. 精力聚焦（第 71、73 則）</h4>
-              <ul>
-                <li><strong>小事上裝糊塗</strong>：不把有限認知浪費在雞毛蒜皮的輸贏上。</li>
-                <li><strong>把手頭活幹漂亮</strong>：不整天想著幹票大的，先把手邊小事做到極致。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>3. 驗人三面鏡（第 77–80 則）</h4>
-              <ul>
-                <li><strong>細節・獨處・倒黴時</strong>：無人監督時絕不糊弄，才是真自律。</li>
-                <li><strong>磨難即訓練營</strong>：所有看似的好運，都是背地裡熬出來的深功夫。</li>
-              </ul>
-            </div>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="做實事修內心雙軌與忙閒循環圖">
+              <rect x="20" y="16" width="440" height="114" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+              <text x="240" y="46" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">做事模式：向下扎根（第 64 則）</text>
+              <text x="240" y="76" text-anchor="middle" fill="#334155" font-size="12.5">事事從實地著腳：一磚一瓦把手頭活幹漂亮（第 73 則）</text>
+              <text x="240" y="102" text-anchor="middle" fill="#DC2626" font-size="12" font-weight="700">警訊：一慕聲聞掌聲 → 動作變形，成「偽果」</text>
+
+              <rect x="500" y="16" width="440" height="114" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <text x="720" y="46" text-anchor="middle" fill="#B45309" font-size="15" font-weight="800">修心模式：向上留白（第 64 則）</text>
+              <text x="720" y="76" text-anchor="middle" fill="#334155" font-size="12.5">念念從虛處立基：善良與修養不拿算盤計較即時回報</text>
+              <text x="720" y="102" text-anchor="middle" fill="#B45309" font-size="12" font-weight="700">警訊：稍計功效 → 淪為交易，落「塵情」</text>
+
+              <!-- Bottom Sine Wave: Busy & Idle Rhythm -->
+              <rect x="20" y="148" width="920" height="118" rx="12" fill="#0F2027"/>
+              <text x="480" y="176" text-anchor="middle" fill="#5EEAD4" font-size="14" font-weight="800">生命最佳續航波形：忙與閒的完美循環（第 65、71、72 則）</text>
+              <path d="M 60 226 Q 165 176 270 226 T 480 226 T 690 226 T 900 226" fill="none" stroke="#F59E0B" stroke-width="4"/>
+              <circle cx="165" cy="201" r="6" fill="#5EEAD4"/>
+              <text x="165" y="192" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700">全心實幹（不著急）</text>
+              <circle cx="375" cy="251" r="6" fill="#5EEAD4"/>
+              <text x="375" y="242" text-anchor="middle" fill="#CBD5E1" font-size="11.5">主動留閒（復盤充電）</text>
+              <circle cx="585" cy="201" r="6" fill="#5EEAD4"/>
+              <text x="585" y="192" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700">看準時機發力</text>
+              <circle cx="795" cy="251" r="6" fill="#5EEAD4"/>
+              <text x="795" y="242" text-anchor="middle" fill="#CBD5E1" font-size="11.5">小事裝糊塗省電</text>
+            </svg>
           </div>
-          <div class="quote-strip">一句話總結：戒掉表演型努力，把 80% 精力留給當下最核心的實事，心不慌、步自然穩。</div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>過好平凡日：</strong>最高級活法藏在每天的踏實日常（第 68 則）。</div>
+            <div class="takeaway-item amber"><strong>最忌過頭：</strong>做事留有餘韻，不把心力一次透支（第 74 則）。</div>
+            <div class="takeaway-item"><strong>高手不著急：</strong>節奏穩，失誤少，反而走得最快（第 72 則）。</div>
+          </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch4 第 65、67、70、71、73、77–80 則</span><span>Slide 10 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch4 第 64、65、68、70–74 則</span><span>Slide 14 / 18</span></div>
       </section>
 
-      <!-- SLIDE 11: Ch5 上 (SVG #5) -->
+      <!-- SLIDE 15: Ch4 驗人三面鏡與磨難訓練營 (SVG 14) -->
       <section class="slide"
-        data-conclusion="「帆只揚五分、水只注五分」是穿越人生風浪的安全邊界；追求十分極致往往帶來翻船反噬。"
-        data-detail="第 89 則引韓信（勇震主）、陸機（才冠世）、霍光（權逼君）、石崇（財敵國）四個歷史血案，說明「皆以十分取敗者也」；第 88 則引杜甫與邵雍的宏大參照系，教人把人生看大、把眼前的事兒看小。"
-        data-transition="掌握「五分留白」的分寸感後，下一頁進入全書收官心法：看透「幻跡」與「真境」，破除榮辱枷鎖。">
+        data-conclusion="真正的硬實力看三點——細節、獨處與倒黴的時候；把逆境當強化訓練營，背地裡的深功夫終將轉化為好運。"
+        data-detail="第 76–80 則串起長期主義者的抗壓模型：對待錯誤的態度決定走勢；無人看見時絕不糊弄才是真自律；所有看似的好運，背後都是看不見的累積。"
+        data-transition="打牢接地氣的實功後，我們進入全書最高篇章第五章：「得自在・享鬆弛」。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 05 · 得自在·享鬆弛（上）</div>
+          <div class="slide-kicker">CHAPTER 04 · 接地氣（三）｜驗人三面鏡與逆境轉化漏斗（SVG 14/16）</div>
+          <h2 class="slide-action-title">真牛人看細節、獨處與倒黴時；把今天磨難當強化訓練營，功夫深處自來好運</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="驗人三面鏡與逆境強化訓練營圖">
+              <rect x="24" y="24" width="276" height="162" rx="12" fill="#F8FAFC" stroke="#163042" stroke-width="2"/>
+              <circle cx="162" cy="70" r="24" fill="#163042"/>
+              <text x="162" y="76" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">鏡①</text>
+              <text x="162" y="118" text-anchor="middle" fill="#0F2027" font-size="15" font-weight="800">看細節（專業度）</text>
+              <text x="162" y="146" text-anchor="middle" fill="#475569" font-size="12">大事靠運氣，小處見真章</text>
+              <text x="162" y="168" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">臉上有溫度・運氣自然來</text>
+
+              <rect x="342" y="24" width="276" height="162" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+              <circle cx="480" cy="70" r="24" fill="#0D9488"/>
+              <text x="480" y="76" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">鏡②</text>
+              <text x="480" y="118" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">看獨處（真自律）</text>
+              <text x="480" y="146" text-anchor="middle" fill="#334155" font-size="12">沒人監督時仍絕不糊弄（第 77 則）</text>
+              <text x="480" y="168" text-anchor="middle" fill="#0F766E" font-size="12" font-weight="700">慎獨功夫＝底層安全感</text>
+
+              <rect x="660" y="24" width="276" height="162" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <circle cx="798" cy="70" r="24" fill="#D97706"/>
+              <text x="798" y="76" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">鏡③</text>
+              <text x="798" y="118" text-anchor="middle" fill="#B45309" font-size="15" font-weight="800">看倒黴時（抗壓度）</text>
+              <text x="798" y="146" text-anchor="middle" fill="#334155" font-size="12">把磨難視為強化訓練營（第 78 則）</text>
+              <text x="798" y="168" text-anchor="middle" fill="#B45309" font-size="12" font-weight="700">低谷依然活得體面（第 92 則）</text>
+
+              <rect x="24" y="204" width="912" height="58" rx="10" fill="#0F2027"/>
+              <text x="480" y="238" text-anchor="middle" fill="#FCD34D" font-size="14" font-weight="800">終極公式（第 80 則）：所有看起來的「運氣好」 ＝ 背地裡的「深功夫」 × 對錯誤的正確態度</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>錯題態度：</strong>認錯改進就向上走，推責遮掩就向下滑。</div>
+            <div class="takeaway-item amber"><strong>臉上溫度：</strong>溫和從容的表情能吸引貴人（第 75 則）。</div>
+            <div class="takeaway-item"><strong>靜待花開：</strong>把焦慮換成每日一點一滴的積累。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch4 第 75–80 則與 Ch5 第 92 則</span><span>Slide 15 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 16: Ch5 五分哲學安全邊界曲線 (SVG 15) -->
+      <section class="slide"
+        data-conclusion="「帆只揚五分、水只注五分」是穿越週期的黃金安全帶；拉到十分極致必然帶來翻船反噬，而把人生看大就能把眼前的事看小。"
+        data-detail="第 89 則引韓信、陸機、霍光、石崇四史例警示「皆以十分取敗者也」，並引康節名言「飲酒莫教成酩酊，看花慎勿至離披」；第 88 則借杜甫與邵雍的宏大時間與空間參照系稀釋焦慮。"
+        data-transition="守住五分安全邊界後，下一頁進入收官心法：用「幻跡與真境」雙鏡破除榮辱枷鎖。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 05 · 得自在（一）｜五分哲學安全邊界曲線（SVG 15/16）</div>
           <h2 class="slide-action-title">「帆揚五分、水注五分」是穿越週期的安全邊界，把人生看大就能把事兒看小</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-visual">
-            <div class="svg-box">
-              <svg viewBox="0 0 540 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五分哲學安全邊界曲線圖">
-                <line x1="60" y1="245" x2="500" y2="245" stroke="#334155" stroke-width="2"/>
-                <line x1="60" y1="245" x2="60" y2="28" stroke="#334155" stroke-width="2"/>
-                <text x="280" y="278" text-anchor="middle" fill="#0F2027" font-size="12" font-weight="700">用力／展現／佔有程度（0 分 → 10 分滿載）</text>
-                <text x="22" y="138" text-anchor="middle" fill="#0F2027" font-size="12" font-weight="700" transform="rotate(-90 22 138)">安全穩健與幸福度</text>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五分哲學安全邊界曲線圖">
+              <line x1="70" y1="236" x2="540" y2="236" stroke="#334155" stroke-width="2"/>
+              <line x1="70" y1="236" x2="70" y2="24" stroke="#334155" stroke-width="2"/>
+              <text x="305" y="266" text-anchor="middle" fill="#0F2027" font-size="12" font-weight="700">用力／展現／佔有程度（0 分躺平 → 5 分適度 → 10 分滿載）</text>
+              <text x="26" y="130" text-anchor="middle" fill="#0F2027" font-size="12" font-weight="700" transform="rotate(-90 26 130)">穩健與鬆弛度</text>
 
-                <!-- Optimal Zone Highlight -->
-                <rect x="210" y="34" width="130" height="210" fill="#CCFBF1" opacity="0.55"/>
-                <text x="275" y="54" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="800">五分黃金安全帶</text>
+              <rect x="235" y="28" width="140" height="208" fill="#CCFBF1" opacity="0.55"/>
+              <text x="305" y="48" text-anchor="middle" fill="#0F766E" font-size="13" font-weight="800">五分黃金安全帶</text>
+              <path d="M 85 206 Q 305 20 520 218" fill="none" stroke="#163042" stroke-width="4"/>
+              <circle cx="305" cy="116" r="8" fill="#0D9488"/>
+              <text x="305" y="98" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="800">帆揚五分・水注五分</text>
+              <text x="305" y="142" text-anchor="middle" fill="#115E59" font-size="11.5">船安器穩・留有底牌</text>
+              <circle cx="502" cy="204" r="8" fill="#DC2626"/>
+              <text x="466" y="176" text-anchor="middle" fill="#B91C1C" font-size="12.5" font-weight="800">十分取敗區</text>
+              <text x="466" y="194" text-anchor="middle" fill="#991B1B" font-size="11">弓滿必斷・船滿必翻</text>
 
-                <!-- Curve -->
-                <path d="M 75 215 Q 275 30 480 225" fill="none" stroke="#163042" stroke-width="3.5"/>
-                <circle cx="275" cy="122" r="7" fill="#0D9488"/>
-                <text x="275" y="106" text-anchor="middle" fill="#0F766E" font-size="12" font-weight="800">帆揚五分・水注五分</text>
-                <text x="275" y="150" text-anchor="middle" fill="#115E59" font-size="11">船安器穩・留有餘力</text>
-
-                <circle cx="465" cy="212" r="7" fill="#DC2626"/>
-                <text x="435" y="182" text-anchor="middle" fill="#B91C1C" font-size="12" font-weight="800">十分取敗區</text>
-                <text x="435" y="198" text-anchor="middle" fill="#991B1B" font-size="10.5">弓拉滿必斷・船滿必翻</text>
-
-                <text x="120" y="192" text-anchor="middle" fill="#64748B" font-size="11">過度躺平</text>
-              </svg>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:14px;">
-              <div class="mck-card accent-amber">
-                <h4>四個「十分取敗」歷史警示（第 89 則）</h4>
-                <ul>
-                  <li>韓信（勇震主）、陸機（才冠世）、霍光（權逼君）、石崇（財敵國）。</li>
-                  <li>康節名言：「飲酒莫教成酩酊，看花慎勿至離披。」凡事留五分餘地。</li>
-                </ul>
-              </div>
-              <div class="mck-card accent-teal">
-                <h4>拉大參照系（第 87、88 則）</h4>
-                <ul>
-                  <li>借杜甫、邵雍的宏觀視角，把眼前煩惱放進歷史長河，焦慮瞬間縮小。</li>
-                  <li><strong>穩如泰山、輕如流水</strong>：原則堅定，姿態柔軟。</li>
-                </ul>
-              </div>
-            </div>
+              <!-- Right Box -->
+              <rect x="574" y="24" width="366" height="226" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <text x="757" y="54" text-anchor="middle" fill="#B45309" font-size="14.5" font-weight="800">四個「十分取敗」歷史血案（第 89 則）</text>
+              <text x="600" y="88" fill="#334155" font-size="12.5">• 韓信：勇略震主被擒（能力不藏鋒）</text>
+              <text x="600" y="114" fill="#334155" font-size="12.5">• 陸機：才名冠世見殺（鋒芒太露）</text>
+              <text x="600" y="140" fill="#334155" font-size="12.5">• 霍光：權勢逼君敗亡（權力滿載）</text>
+              <text x="600" y="166" fill="#334155" font-size="12.5">• 石崇：財賦敵國招禍（炫富無度）</text>
+              <rect x="596" y="186" width="322" height="46" rx="8" fill="#FEF3C7"/>
+              <text x="757" y="214" text-anchor="middle" fill="#92400E" font-size="12.5" font-weight="700">大格局法（第 88 則）：拉長時間維度看小煩惱</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>躺與卷之間：</strong>找到屬於自己的可持續節奏（第 81 則）。</div>
+            <div class="takeaway-item amber"><strong>順其自然：</strong>是盡力後不執著的高級主動（第 82 則）。</div>
+            <div class="takeaway-item"><strong>穩與輕：</strong>原則穩如泰山，身段輕如流水（第 87 則）。</div>
           </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch5 第 81、87、88、89 則</span><span>Slide 11 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch5 第 81、82、87、88、89 則</span><span>Slide 16 / 18</span></div>
       </section>
 
-      <!-- SLIDE 12: Ch5 下 -->
+      <!-- SLIDE 17: Ch5 幻跡與真境雙鏡透視 (SVG 16) -->
       <section class="slide"
-        data-conclusion="唯有同時具備「幻跡視角（看得破以放下）」與「真境視角（認得真以承擔）」，才能在入世打拚中活出風清月明。"
-        data-detail="第 93 則破除「獵奇優秀」迷思：文章極處只是恰好，人品極處只是本然；第 94 則提出幻跡（功名肢體如租房委形）與真境（萬物與家人皆一體）雙重透視；第 100 則點破「榮與辱共蒂，生與死同根」，停止在他人評價裡自我判刑。"
-        data-transition="走完五章百則心法，下一頁我們串連全書論證脈絡並提煉家庭團隊立刻可落地的行動。">
+        data-conclusion="唯有同時具備「幻跡視角（看得破以放下）」與「真境視角（認得真以承擔）」，才能破除榮辱共蒂，活出風清月明。"
+        data-detail="第 93 則指出大師境界只是「恰好」與「本然」；第 94 則提出幻跡（功名肢體如租房委形）與真境（父母兄弟與萬物一體）雙重透視；第 100 則點破榮辱共蒂、生死同根，退出別人的評判遊戲即得自由。"
+        data-transition="最後一頁匯總全書五章因果鏈、今天立刻落地的 1 件事，以及家庭共學討論題。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 05 · 得自在·享鬆弛（下）</div>
+          <div class="slide-kicker">CHAPTER 05 · 得自在（二）｜幻跡與真境雙鏡透視圖（SVG 16/16）</div>
           <h2 class="slide-action-title">看透「幻跡」以放下、認準「真境」以承擔，破除榮辱共蒂的精神枷鎖</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-3">
-            <div class="mck-card">
-              <h4>1. 返璞歸真（第 93 則）</h4>
-              <p><strong>最高級的活法是「正常」</strong></p>
-              <ul>
-                <li>文章做到極處，無有他奇，只是<strong>恰好</strong>。</li>
-                <li>人品做到極處，無有他異，只是<strong>本然</strong>。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-teal">
-              <h4>2. 虛實雙重視角（第 94 則）</h4>
-              <p><strong>看得破 ＋ 認得真</strong></p>
-              <ul>
-                <li><strong>幻跡視角</strong>：功名富貴乃至肢體皆為暫時「委形」，輸得起就不怕。</li>
-                <li><strong>真境視角</strong>：父母兄弟與萬物皆一體，有愛就能扛起責任。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>3. 終結面子焦慮（第 100 則）</h4>
-              <p><strong>榮與辱共蒂，厭辱何須求榮</strong></p>
-              <ul>
-                <li>榮耀與羞辱是連體嬰；拼命求虛榮，必然終日怕丟臉。</li>
-                <li>退出別人的評判遊戲，內心本是一片風清月明。</li>
-              </ul>
-            </div>
-          </div>
-          <div class="quote-strip">收官金句：「人能看得破，認得真，才可以任天下之負擔，亦可脫世間之韁鎖。」</div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch5 第 93、94、95、100 則</span><span>Slide 12 / 14</span></div>
-      </section>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="幻跡與真境雙鏡透視圖">
+              <ellipse cx="320" cy="138" rx="220" ry="104" fill="#E0F2FE" opacity="0.65" stroke="#1E425E" stroke-width="2.5"/>
+              <text x="230" y="88" text-anchor="middle" fill="#1E425E" font-size="16" font-weight="800">幻跡視角（看得破）</text>
+              <text x="230" y="118" text-anchor="middle" fill="#334155" font-size="12.5">功名富貴、乃至肢體</text>
+              <text x="230" y="140" text-anchor="middle" fill="#334155" font-size="12.5">皆屬暫時「委形」</text>
+              <text x="230" y="172" text-anchor="middle" fill="#0369A1" font-size="13" font-weight="800">→ 脫世間之韁鎖（輸得起）</text>
 
-      <!-- SLIDE 13: 章節脈絡與總結 (SVG #6) -->
-      <section class="slide"
-        data-conclusion="全書從「破理障」起手，歷經清零、穩關係、做實功，最終以五分哲學與虛實視角抵達鬆弛；讀完立刻可做一件事：建立每晚 3 分鐘「事去心空」清零儀式。"
-        data-detail="五章邏輯環環相扣：不先「識內耗」（Ch1），就無法「斷雜念」（Ch2）；內心不穩，就無法在職場家庭做到「內精明外渾厚」（Ch3）；關係內耗不止，便無餘力「做實功」（Ch4）；唯有腳踏實地又懂「五分留白」，才配得上真正的「得自在」（Ch5）。"
-        data-transition="最後一頁附錄為您整理核心名詞速查表與家庭讀書會討論問題，方便隨時複習。">
-        <div class="slide-header">
-          <div class="slide-kicker">LOGIC CHAIN & EXECUTIVE SUMMARY · 章節脈絡與總結</div>
-          <h2 class="slide-action-title">五章因果層層遞進，讀完本書今天立刻落地的 1 件事：建立「事去心空」清零習慣</h2>
-        </div>
-        <div class="slide-body">
-          <div class="svg-box" style="margin-bottom:4px;">
-            <svg viewBox="0 0 960 118" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五章因果論證脈絡圖">
-              <rect x="10" y="24" width="166" height="68" rx="8" fill="#163042"/>
-              <text x="93" y="52" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">前提① 識內耗</text>
-              <text x="93" y="74" text-anchor="middle" fill="#FFFFFF" font-size="11.5">戳破理障與假想要</text>
-              <text x="190" y="64" text-anchor="middle" fill="#D97706" font-size="18" font-weight="800">→</text>
+              <ellipse cx="640" cy="138" rx="220" ry="104" fill="#FEF3C7" opacity="0.68" stroke="#D97706" stroke-width="2.5"/>
+              <text x="730" y="88" text-anchor="middle" fill="#B45309" font-size="16" font-weight="800">真境視角（認得真）</text>
+              <text x="730" y="118" text-anchor="middle" fill="#334155" font-size="12.5">父母兄弟、萬物皆吾一體</text>
+              <text x="730" y="140" text-anchor="middle" fill="#334155" font-size="12.5">真誠去愛、踏實去扛</text>
+              <text x="730" y="172" text-anchor="middle" fill="#92400E" font-size="13" font-weight="800">→ 任天下之負擔（有溫度）</text>
 
-              <rect x="204" y="24" width="166" height="68" rx="8" fill="#163042"/>
-              <text x="287" y="52" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">核心② 斷雜念</text>
-              <text x="287" y="74" text-anchor="middle" fill="#FFFFFF" font-size="11.5">雙我切換・風來疏竹</text>
-              <text x="384" y="64" text-anchor="middle" fill="#D97706" font-size="18" font-weight="800">→</text>
+              <circle cx="480" cy="138" r="66" fill="#0F2027" stroke="#0D9488" stroke-width="3.5"/>
+              <text x="480" y="128" text-anchor="middle" fill="#5EEAD4" font-size="14" font-weight="800">終極鬆弛</text>
+              <text x="480" y="150" text-anchor="middle" fill="#FFFFFF" font-size="12">風清月明</text>
+              <text x="480" y="168" text-anchor="middle" fill="#FCD34D" font-size="10.5">恰好・本然</text>
 
-              <rect x="398" y="24" width="166" height="68" rx="8" fill="#163042"/>
-              <text x="481" y="52" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">外延③ 通人我</text>
-              <text x="481" y="74" text-anchor="middle" fill="#FFFFFF" font-size="11.5">外渾厚・家庭春風</text>
-              <text x="578" y="64" text-anchor="middle" fill="#D97706" font-size="18" font-weight="800">→</text>
-
-              <rect x="592" y="24" width="166" height="68" rx="8" fill="#163042"/>
-              <text x="675" y="52" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">驗證④ 接地氣</text>
-              <text x="675" y="74" text-anchor="middle" fill="#FFFFFF" font-size="11.5">閒中檢點・戒無效卷</text>
-              <text x="772" y="64" text-anchor="middle" fill="#D97706" font-size="18" font-weight="800">→</text>
-
-              <rect x="786" y="24" width="164" height="68" rx="8" fill="#D97706"/>
-              <text x="868" y="52" text-anchor="middle" fill="#FFFBEB" font-size="12" font-weight="800">境界⑤ 得自在</text>
-              <text x="868" y="74" text-anchor="middle" fill="#FFFFFF" font-size="11.5">五分留白・風清月明</text>
+              <rect x="80" y="246" width="800" height="28" rx="6" fill="#F1F5F9"/>
+              <text x="480" y="265" text-anchor="middle" fill="#0F2027" font-size="12.5" font-weight="700">第 100 則收官：榮與辱共蒂，厭辱何須求榮；不參與虛榮遊戲，別人的評價就傷不到你</text>
             </svg>
           </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>最高活法是正常：</strong>文章極處只是恰好，人品極處只是本然（第 93 則）。</div>
+            <div class="takeaway-item amber"><strong>抬頭看月亮：</strong>偶爾抽離 KPI，找回生活詩意（第 95 則）。</div>
+            <div class="takeaway-item"><strong>不被收買：</strong>擁有獨立價值觀，才算真自由（第 85 則）。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch5 第 85、93、94、95、100 則</span><span>Slide 17 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 18: 總結與家庭共學行動卡 -->
+      <section class="slide"
+        data-conclusion="全書五章環環相扣，讀完今天立刻可做的 1 件事：建立每晚 3 分鐘「事去心空」清零儀式，並善用三道家庭共學題交流。"
+        data-detail="先破理障（Ch1）→ 練事去心空（Ch2）→ 家庭春風解凍（Ch3）→ 閒中預演實幹（Ch4）→ 守五分留白（Ch5）。歡迎在下方留下家庭雲端共學筆記！"
+        data-transition="本份 15 分鐘視覺導讀簡報到此結束，建議接著閱讀 BK02《高敏感人群自救手冊》形成東西雙軌合參。">
+        <div class="slide-header">
+          <div class="slide-kicker">EXECUTIVE SUMMARY & FAMILY ACTION · 全書總結與家庭共學卡</div>
+          <h2 class="slide-action-title">今天立刻落地的 1 件事：每晚 3 分鐘「事去心空」清零儀式 ＋ 家庭共學 3 問</h2>
+        </div>
+        <div class="slide-body">
           <div class="slide-grid-2">
-            <div class="mck-card accent-teal">
-              <h4>全書 4 大核心精華濃縮</h4>
-              <ul>
-                <li><strong>反內耗起點</strong>：先拆掉自以為正確的「情識理障」。</li>
-                <li><strong>情緒節能法</strong>：事來全心投入，事去不錄播、不截圖。</li>
-                <li><strong>關係防震墊</strong>：記恩忘怨，對家人用春風解凍而非暴揚。</li>
-                <li><strong>長期安全線</strong>：凡事帆揚五分，看得破虛名、認得真責任。</li>
-              </ul>
-            </div>
             <div class="mck-card accent-amber">
               <h4>今天立刻可做的 1 件事（Action Now）</h4>
               <p style="margin-bottom:8px;"><strong>啟動「睡前 3 分鐘事去心空清零法」（第 34、40 則）：</strong></p>
               <ul>
-                <li>① 寫下今天一件已結束卻仍在回放的事，標註「已結案」。</li>
-                <li>② 確認明天只需預演 1 個關鍵風險（閒中先檢點），其餘懸置。</li>
-                <li>③ 說一句對家人的感謝（記恩忘怨），關機入睡。</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div class="slide-footer"><span>來源：全書五章脈絡綜整</span><span>Slide 13 / 14</span></div>
-      </section>
-
-      <!-- SLIDE 14: 附錄 -->
-      <section class="slide"
-        data-conclusion="附錄收錄本書高頻核心概念與家庭團隊共學提問卡，供讀書會後 10 分鐘交流使用。"
-        data-detail="建議家庭成員在讀書會結束後，從右側三道提問任選一題分享，並直接在下方「家庭雲端筆記」留下心得，自動同步至 Supabase 知識庫。"
-        data-transition="本份 10 分鐘導讀簡報到此結束，歡迎返回首頁繼續閱讀《高敏感人群自救手冊》或留下共學筆記！">
-        <div class="slide-header">
-          <div class="slide-kicker">APPENDIX · 附錄：名詞速查與家庭共學對話卡</div>
-          <h2 class="slide-action-title">《人間鬆弛課》高頻核心概念速查與家庭團隊實踐檢核</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-2">
-            <div class="mck-card">
-              <h4>高頻核心概念速查</h4>
-              <ul>
-                <li><strong>情識襯貼／理障（第 1 則）</strong>：用道德與道理包裝的偏見，比貪念更難察覺。</li>
-                <li><strong>竹空松瘦（第 9 則）</strong>：定期清空是非、建立情緒防火牆。</li>
-                <li><strong>風來疏竹（第 40 則）</strong>：事來心現、事去心空的最高節能狀態。</li>
-                <li><strong>內精明外渾厚（第 46 則）</strong>：心裡懂規則、面上不苛責。</li>
-                <li><strong>五分哲學（第 89 則）</strong>：帆揚五分、水注五分，遠離十分取敗。</li>
-                <li><strong>幻跡與真境（第 94 則）</strong>：看破外在得失，認準親情與責任。</li>
+                <li>① 寫下今天一件已結束卻仍在腦中回放的事，標註<strong>「已結案、不錄播」</strong>。</li>
+                <li>② 確認明天只需預演 <strong>1 個關鍵風險</strong>（閒中先檢點），其餘問題懸置。</li>
+                <li>③ 向家人表達 1 句具體感謝（記恩忘怨），強制關機入睡。</li>
               </ul>
             </div>
             <div class="mck-card accent-teal">
               <h4>家庭團隊 3 道共學討論題</h4>
               <ul>
-                <li><strong>自我覺察</strong>：最近哪一件讓我反覆內耗的事，其實藏著「金銀包裝的理障」？</li>
-                <li><strong>家庭默契</strong>：當家人犯錯或意見不同時，我們如何用「春風解凍」取代「暴揚或冷戰」？</li>
-                <li><strong>五分留白</strong>：本週在工作或生活上，哪件事我可以刻意從「逼到十分」調整回「穩健五分」？</li>
+                <li><strong>拆理障</strong>：最近哪件讓我內耗的事，其實藏著「自以為對的金銀包裝」？</li>
+                <li><strong>春風解凍</strong>：家人犯錯或意見不同時，我們如何給臺階而不暴揚、不冷戰？</li>
+                <li><strong>五分留白</strong>：本週哪件事我可以從「逼到十分」調整回「穩健五分」？</li>
               </ul>
             </div>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:6px;">
-            <span style="font-size:13px;color:var(--slate-600);">延伸對照：建議搭配 <strong>BK02《高敏感人群自救手冊》</strong>，將東方心學與現代神經心理學雙軌合參。</span>
+            <span style="font-size:13px;color:var(--slate-600);">延伸合參：搭配 <strong>BK02《高敏感人群自救手冊》</strong>（15 分鐘書圖重繪 SVG 版），兼顧東方心學與現代神經心理學。</span>
             <a href="bk02-hsp-handbook.html" class="btn btn-primary btn-sm">前往下一本：BK02《高敏感人群自救手冊》→</a>
           </div>
         </div>
-        <div class="slide-footer"><span>來源：BK01 全書附錄與延伸對照</span><span>Slide 14 / 14</span></div>
+        <div class="slide-footer"><span>來源：BK01 全書總結與家庭共學</span><span>Slide 18 / 18</span></div>
       </section>
 
-      <!-- 導覽控制列 -->
       <nav class="deck-nav" aria-label="簡報換頁控制">
         <button type="button" id="btn-prev" class="btn btn-ghost-light">← 上一頁</button>
         <div class="deck-progress"><div id="deck-progress-bar" class="deck-progress-bar"></div></div>
-        <span id="slide-counter" style="font-size:13px;font-weight:700;min-width:68px;text-align:center;">1 / 14</span>
+        <span id="slide-counter" style="font-size:13px;font-weight:700;min-width:68px;text-align:center;">1 / 18</span>
         <button type="button" id="btn-next" class="btn btn-accent">下一頁 →</button>
       </nav>
     </main>
 
-    <!-- 麥肯錫三段式講稿 & Supabase 家庭共學筆記抽屜 -->
     <section class="deck-drawer">
       <div class="drawer-tabs">
         <button type="button" class="drawer-tab active" data-tab="speaker">麥肯錫三段式講稿備忘錄</button>

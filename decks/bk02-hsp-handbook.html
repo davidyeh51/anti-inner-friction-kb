@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BK02《高敏感人群自救手冊》｜10 分鐘麥肯錫導讀</title>
+  <title>BK02《高敏感人群自救手冊》｜15 分鐘麥肯錫書圖重繪 SVG 導讀</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Serif+TC:wght@600;700;800&display=swap" rel="stylesheet" />
@@ -12,12 +12,11 @@
   <script src="https://accounts.google.com/gsi/client" async defer></script>
 </head>
 <body class="deck-body" data-book-id="bk02">
-  <!-- Google 帳號登入閘門 -->
   <section id="authGate" class="auth-gate">
     <div class="auth-card">
-      <div class="auth-kicker">BK02 · MCKINSEY 10-MIN BRIEFING</div>
+      <div class="auth-kicker">BK02 · MCKINSEY 15-MIN VISUAL BRIEFING</div>
       <h1>《高敏感人群自救手冊》簡報</h1>
-      <p class="auth-desc">請使用 Google 帳號登入不內耗心理學知識庫，即可瀏覽完整 14 頁簡報、講稿備忘錄與雲端共學筆記。</p>
+      <p class="auth-desc">請使用 Google 帳號登入不內耗心理學知識庫，瀏覽完整 18 頁原書圖表重繪 SVG 簡報、講稿與雲端共學筆記。</p>
       <div id="gis-button-wrap"></div>
       <div class="auth-divider">或使用標準視窗登入</div>
       <button type="button" id="googleOauthBtn" class="btn btn-outline" style="width:280px;">使用 Google 帳號登入 (OAuth)</button>
@@ -26,15 +25,14 @@
     </div>
   </section>
 
-  <!-- 簡報主視窗 -->
   <div id="appShell" class="hidden">
     <header class="deck-toolbar">
       <div class="deck-toolbar-left">
         <a href="../index.html" class="btn btn-ghost-light btn-sm">← 返回知識庫首頁</a>
-        <span class="deck-title-bar">BK02｜《高敏感人群自救手冊：如何擺脫精神內耗，建立安全感》韓雅男</span>
+        <span class="deck-title-bar">BK02｜《高敏感人群自救手冊》韓雅男（15 分鐘書圖重繪 SVG 版）</span>
       </div>
       <div class="deck-toolbar-right">
-        <span id="deck-timer" class="timer-pill" title="點擊開始/暫停 10 分鐘導讀計時">⏱ 10:00</span>
+        <span id="deck-timer" class="timer-pill" title="點擊開始/暫停 15 分鐘導讀計時">⏱ 15:00</span>
         <button type="button" id="btn-bookmark" class="btn btn-ghost-light btn-sm">☆ 收藏本頁</button>
         <button type="button" id="btn-print" class="btn btn-ghost-light btn-sm">列印 / PDF</button>
         <div id="auth-status-slot" class="auth-slot"></div>
@@ -44,643 +42,1001 @@
     <main class="deck-stage">
       <!-- SLIDE 1: 封面 -->
       <section class="slide slide-cover active"
-        data-conclusion="高敏感不是脆弱、矯情或缺陷，而是全球 1/5 人口與生俱來的神經系統特質；正確理解與自我照顧能將它從枷鎖轉化為天賦。"
-        data-detail="作者韓雅男結合神經科學與心理學指出，高敏感人群（HSP）常被貼上「玻璃心、想太多」標籤而強迫自己變鈍感。如同電影《阿凡達：水之道》的奇莉，超強感受力其實是一份溫柔且強大的禮物。"
-        data-transition="接下來透過全書架構圖，一次看懂 8 個章節如何從認知解縛一步步走到邊界重建。">
+        data-conclusion="高敏感不是脆弱、矯情或缺陷，而是全球 1/5 人口與生俱來的神經系統特質；正確理解與自我照顧能將它化為天賦。"
+        data-detail="作者韓雅男結合神經科學與心理學指出，高敏感人群（HSP）並非玻璃心。本 15 分鐘視覺版完整照書上原圖（圖1-1～圖7-1）以高解析度 SVG 重新繪製，以圖為主、文字為輔。"
+        data-transition="先透過全書四階自救架構圖，鳥瞰 8 個章節如何環環相扣。">
         <div style="display:flex;justify-content:space-between;align-items:center;">
           <span style="font-size:12px;font-weight:800;letter-spacing:0.14em;color:#5EEAD4;">ANTI-INNER-FRICTION KB · MEETING BK02</span>
-          <span style="font-size:12px;color:rgba(255,255,255,0.7);">麥肯錫 10 分鐘導讀｜14 頁・6 張重繪 SVG</span>
+          <span style="font-size:12px;color:rgba(255,255,255,0.75);">麥肯錫 15 分鐘視覺導讀｜18 頁・16 張原書重繪 SVG</span>
         </div>
         <div style="margin:auto 0;">
-          <div style="font-size:14px;color:#FCD34D;font-weight:700;margin-bottom:10px;">神經科學 × 心理學實戰指南</div>
+          <div style="font-size:14px;color:#FCD34D;font-weight:700;margin-bottom:10px;">神經科學 × 心理學原書圖解重繪版</div>
           <h1 style="font-family:var(--font-serif);font-size:40px;line-height:1.22;margin-bottom:18px;">高敏感人群自救手冊：<br />如何擺脫精神內耗，建立安全感</h1>
-          <p style="font-size:18px;color:rgba(255,255,255,0.88);max-width:790px;line-height:1.6;margin-bottom:28px;">核心主張：停止強迫自己變得「鈍感」，用 8 階系統化工具替高敏感神經系統降噪、立界限，把「想太多」的消耗轉化為深度洞察與安全感。</p>
+          <p style="font-size:18px;color:rgba(255,255,255,0.88);max-width:790px;line-height:1.6;margin-bottom:28px;">核心主張：停止強迫自己變得「鈍感」，用 8 階系統化視覺工具替高敏感神經系統降噪、立界限，建立穩固的內在安全感。</p>
           <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:13px;">
             <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">作者：韓雅男（2024）</span>
-            <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">全書 8 章｜涵蓋 DOES・情緒 ABC・課題分離</span>
-            <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">對象：自己與家庭團隊共學</span>
+            <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">原書圖表重繪：圖 1-1 至圖 7-1 全收錄</span>
+            <span style="background:rgba(255,255,255,0.12);padding:6px 14px;border-radius:999px;">節奏：15 分鐘（每頁約 50 秒）</span>
           </div>
         </div>
-        <div class="slide-footer">
-          <span>不內耗心理學知識庫｜BK02</span>
-          <span>Slide 1 / 14</span>
-        </div>
+        <div class="slide-footer"><span>不內耗心理學知識庫｜BK02</span><span>Slide 1 / 18</span></div>
       </section>
 
-      <!-- SLIDE 2: 全書架構圖 (SVG #1) -->
+      <!-- SLIDE 2: 全書四階架構圖 (SVG 1) -->
       <section class="slide"
-        data-conclusion="全書 8 章收斂為「認知重構 → 感官減載 → 情緒與社交調適 → 邊界與真實自我」四階自救系統。"
-        data-detail="Ch1–2 破除偏見並發掘高敏感天賦；Ch3–4 先切斷外部資訊過載與內部自我否定；Ch5–6 用認知工具化解強烈情緒與社交焦慮；Ch7–8 處理最深層的親密關係界限、親職化與自我照顧。"
-        data-transition="我們先進入第一章，從大腦生理機制與 DOES 模型認識高敏感的真相。">
+        data-conclusion="全書 8 章收斂為「認知解縛 → 節能止損 → 情緒社交調適 → 邊界與真我」四階自救系統。"
+        data-detail="Ch1–2 破除標籤並轉化天賦；Ch3–4 切斷感官過載與完美主義內耗；Ch5–6 用魚骨圖、情緒 ABC 與放棄安全行為調適情緒社交；Ch7–8 建立共情界限、遠離情感吸血鬼並每日 5 分鐘冥想。"
+        data-transition="接著從第一章原書「圖 1-1」出發，看見高敏感者身上最常被貼的 15 個偏見標籤。">
         <div class="slide-header">
-          <div class="slide-kicker">BOOK ARCHITECTURE · 全書 8 章四階邏輯骨架</div>
-          <h2 class="slide-action-title">全書 8 章構成「認知重構 → 感官減載 → 情緒社交調適 → 邊界與真實自我」四階自救系統</h2>
+          <div class="slide-kicker">BOOK ARCHITECTURE · 全書 8 章四階邏輯骨架（SVG 1/16）</div>
+          <h2 class="slide-action-title">全書 8 章構成「認知解縛 → 節能止損 → 情緒社交調適 → 邊界與真實自我」四階系統</h2>
         </div>
         <div class="slide-body">
-          <div class="svg-box">
-            <svg viewBox="0 0 960 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高敏感人群自救手冊四階架構圖">
-              <defs>
-                <marker id="arr2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#0D9488"/></marker>
-              </defs>
-              <rect x="16" y="34" width="212" height="196" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
-              <rect x="16" y="34" width="212" height="44" rx="10" fill="#163042"/>
-              <text x="122" y="61" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">階段一：認知解縛</text>
-              <text x="122" y="102" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">Ch1–Ch2 認識與接納</text>
-              <text x="122" y="130" text-anchor="middle" fill="#334155" font-size="12">• 15%~20% 先天神經特質</text>
-              <text x="122" y="152" text-anchor="middle" fill="#334155" font-size="12">• DOES 模型與 5 種風格</text>
-              <text x="122" y="174" text-anchor="middle" fill="#334155" font-size="12">• 共情、深度思考與直覺天賦</text>
-              <text x="122" y="210" text-anchor="middle" fill="#64748B" font-size="11">目標：撕掉「玻璃心」標籤</text>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高敏感人群自救手冊四階架構圖">
+              <defs><marker id="b2arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#0D9488"/></marker></defs>
+              <rect x="16" y="28" width="212" height="202" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <rect x="16" y="28" width="212" height="44" rx="10" fill="#163042"/>
+              <text x="122" y="55" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">階段一：認知解縛</text>
+              <text x="122" y="96" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">Ch1–Ch2 認識與天賦</text>
+              <text x="122" y="124" text-anchor="middle" fill="#334155" font-size="12">• 圖1-1 標籤｜圖1-2 中轉站</text>
+              <text x="122" y="148" text-anchor="middle" fill="#334155" font-size="12">• 圖1-3 DOES｜圖1-4 五型</text>
+              <text x="122" y="172" text-anchor="middle" fill="#334155" font-size="12">• 圖2-1 洞察力三樹冠</text>
+              <text x="122" y="210" text-anchor="middle" fill="#64748B" font-size="11">撕掉偏見・接納先天 20%</text>
+              <line x1="228" y1="129" x2="252" y2="129" stroke="#0D9488" stroke-width="2.5" marker-end="url(#b2arr)"/>
 
-              <line x1="228" y1="132" x2="252" y2="132" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arr2)"/>
+              <rect x="254" y="28" width="212" height="202" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <rect x="254" y="28" width="212" height="44" rx="10" fill="#163042"/>
+              <text x="360" y="55" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">階段二：節能止損</text>
+              <text x="360" y="96" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">Ch3–Ch4 感官與內耗</text>
+              <text x="360" y="124" text-anchor="middle" fill="#334155" font-size="12">• 圖3-1~3-5 五感減載</text>
+              <text x="360" y="148" text-anchor="middle" fill="#334155" font-size="12">• 輕斷網・降噪耳機抽離</text>
+              <text x="360" y="172" text-anchor="middle" fill="#334155" font-size="12">• 圖4-1 3P 調適法戒完美</text>
+              <text x="360" y="210" text-anchor="middle" fill="#64748B" font-size="11">替大腦中轉站降載減壓</text>
+              <line x1="466" y1="129" x2="490" y2="129" stroke="#0D9488" stroke-width="2.5" marker-end="url(#b2arr)"/>
 
-              <rect x="254" y="34" width="212" height="196" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
-              <rect x="254" y="34" width="212" height="44" rx="10" fill="#163042"/>
-              <text x="360" y="61" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">階段二：節能止損</text>
-              <text x="360" y="102" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">Ch3–Ch4 感官與內耗減載</text>
-              <text x="360" y="130" text-anchor="middle" fill="#334155" font-size="12">• 輕斷網、降噪耳機、抽離</text>
-              <text x="360" y="152" text-anchor="middle" fill="#334155" font-size="12">• 停止排斥與完美主義</text>
-              <text x="360" y="174" text-anchor="middle" fill="#334155" font-size="12">• 允許放空、中斷災難化</text>
-              <text x="360" y="210" text-anchor="middle" fill="#64748B" font-size="11">目標：替大腦中轉站減壓</text>
+              <rect x="492" y="28" width="212" height="202" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <rect x="492" y="28" width="212" height="44" rx="10" fill="#163042"/>
+              <text x="598" y="55" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">階段三：情緒社交</text>
+              <text x="598" y="96" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">Ch5–Ch6 認知行為</text>
+              <text x="598" y="124" text-anchor="middle" fill="#334155" font-size="12">• 圖5-1 情緒強烈魚骨圖</text>
+              <text x="598" y="148" text-anchor="middle" fill="#334155" font-size="12">• 圖5-4/5-5 情緒 ABC</text>
+              <text x="598" y="172" text-anchor="middle" fill="#334155" font-size="12">• 破社交焦慮・棄安全行為</text>
+              <text x="598" y="210" text-anchor="middle" fill="#64748B" font-size="11">從被情緒淹沒轉為駕馭</text>
+              <line x1="704" y1="129" x2="728" y2="129" stroke="#0D9488" stroke-width="2.5" marker-end="url(#b2arr)"/>
 
-              <line x1="466" y1="132" x2="490" y2="132" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arr2)"/>
+              <rect x="730" y="28" width="214" height="202" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
+              <rect x="730" y="28" width="214" height="44" rx="10" fill="#D97706"/>
+              <text x="837" y="55" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">階段四：邊界真我</text>
+              <text x="837" y="96" text-anchor="middle" fill="#B45309" font-size="12" font-weight="700">Ch7–Ch8 關係安全感</text>
+              <text x="837" y="124" text-anchor="middle" fill="#334155" font-size="12">• 斬斷親職化與課題分離</text>
+              <text x="837" y="148" text-anchor="middle" fill="#334155" font-size="12">• 圖7-1 情感吸血鬼五環</text>
+              <text x="837" y="172" text-anchor="middle" fill="#334155" font-size="12">• 撕虛假面具・5分鐘冥想</text>
+              <text x="837" y="210" text-anchor="middle" fill="#B45309" font-size="11" font-weight="700">活出穩定內在安全感</text>
 
-              <rect x="492" y="34" width="212" height="196" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
-              <rect x="492" y="34" width="212" height="44" rx="10" fill="#163042"/>
-              <text x="598" y="61" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">階段三：情緒與社交</text>
-              <text x="598" y="102" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">Ch5–Ch6 認知行為調適</text>
-              <text x="598" y="130" text-anchor="middle" fill="#334155" font-size="12">• 情緒是信使非敵人</text>
-              <text x="598" y="152" text-anchor="middle" fill="#334155" font-size="12">• 情緒 ABC 改寫信念</text>
-              <text x="598" y="174" text-anchor="middle" fill="#334155" font-size="12">• 放棄安全行為破社交焦慮</text>
-              <text x="598" y="210" text-anchor="middle" fill="#64748B" font-size="11">目標：從被情緒淹沒到駕馭</text>
-
-              <line x1="704" y1="132" x2="728" y2="132" stroke="#0D9488" stroke-width="2.5" marker-end="url(#arr2)"/>
-
-              <rect x="730" y="34" width="214" height="196" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
-              <rect x="730" y="34" width="214" height="44" rx="10" fill="#D97706"/>
-              <text x="837" y="61" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">階段四：邊界與真我</text>
-              <text x="837" y="102" text-anchor="middle" fill="#B45309" font-size="12" font-weight="700">Ch7–Ch8 關係與安全感</text>
-              <text x="837" y="130" text-anchor="middle" fill="#334155" font-size="12">• 斬斷親職化與課題分離</text>
-              <text x="837" y="152" text-anchor="middle" fill="#334155" font-size="12">• 遠離情感吸血鬼、勇敢說不</text>
-              <text x="837" y="174" text-anchor="middle" fill="#334155" font-size="12">• 撕虛假面具・每日 5 分鐘冥想</text>
-              <text x="837" y="210" text-anchor="middle" fill="#B45309" font-size="11" font-weight="700">目標：建立穩定內在安全感</text>
-
-              <rect x="16" y="246" width="928" height="32" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
-              <text x="480" y="267" text-anchor="middle" fill="#0F2027" font-size="12.5" font-weight="700">全書核心轉折：先停止與自己的神經系統對抗（Ch1–4），再建立情緒與人際防護網（Ch5–7），最終活出真實自我（Ch8）</text>
+              <rect x="16" y="248" width="928" height="34" rx="8" fill="#0F2027"/>
+              <text x="480" y="270" text-anchor="middle" fill="#5EEAD4" font-size="12.5" font-weight="700">核心邏輯：先停止與神經天性對抗（Ch1–4）→ 再以認知工具調適情緒社交（Ch5–6）→ 終極築起關係邊界與真我（Ch7–8）</text>
             </svg>
           </div>
         </div>
-        <div class="slide-footer"><span>來源：《高敏感人群自救手冊》Ch1–Ch8 目錄綜整</span><span>Slide 2 / 14</span></div>
+        <div class="slide-footer"><span>來源：《高敏感人群自救手冊》Ch1–Ch8 結構</span><span>Slide 2 / 18</span></div>
       </section>
 
-      <!-- SLIDE 3: Ch1 DOES 模型與大腦篩網 (SVG #2) -->
+      <!-- SLIDE 3: Ch1.1 常見標籤氣泡雲 (SVG 2 — 照圖1-1重繪) -->
       <section class="slide"
-        data-conclusion="全球 15%~20% 人口具備先天高敏感神經機制（男女比例相當），核心表現為伊萊恩·阿倫總結的「DOES」四大特質。"
-        data-detail="哈佛心理學家傑羅姆·卡根發現高敏感嬰兒大腦分泌更高水平的去甲腎上腺素與皮質醇；大腦過濾篩網較稀疏，加上控制感受的「腦島」更活躍，導致海量細節湧入中轉站並觸發 DOES 反應。內向者佔人口 1/3，其中 70% 為高敏感者。"
-        data-transition="知道高敏感的生理共性後，下一頁進一步辨識 5 種不同敏感風格，並看它如何化作天賦。">
+        data-conclusion="高敏感者常被外界貼滿「玻璃心、胡思亂想、矯情」等 15 個貶義標籤，但全球有 20% 人口與你感同身受。"
+        data-detail="照原書圖 1-1 重繪：核心大氣泡為「玻璃心」與「胡思亂想」，周圍環繞敏感、多愁善感、矯情、情緒化、內向、孤僻、高冷、多疑、社恐、脆弱、不好相處、害羞、大驚小怪。阿倫博士研究證實全球 15%～20% 人口生來如此，男女皆然。"
+        data-transition="為什麼高敏感者總是「想太多」？下一頁照原書圖 1-2 揭開大腦資訊中轉站的生理差異。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 01 · 認識高敏感的生理與 DOES 機制</div>
-          <h2 class="slide-action-title">全球 15%～20% 人口具備先天高敏感神經機制，核心表現為「DOES」四大特質</h2>
+          <div class="slide-kicker">CHAPTER 01 · 照原書圖 1-1 重繪｜高敏感者常見標籤氣泡雲（SVG 2/16）</div>
+          <h2 class="slide-action-title">你被貼過多少「玻璃心、胡思亂想」標籤？其實全球每 5 人就有 1 人與你相同</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-visual">
-            <div class="svg-box">
-              <svg viewBox="0 0 540 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="DOES 四大特質模型重繪圖">
-                <rect x="14" y="14" width="248" height="134" rx="10" fill="#F8FAFC" stroke="#163042" stroke-width="2"/>
-                <circle cx="46" cy="46" r="18" fill="#163042"/>
-                <text x="46" y="52" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">D</text>
-                <text x="76" y="44" fill="#0F2027" font-size="14" font-weight="800">深度加工信息</text>
-                <text x="76" y="61" fill="#64748B" font-size="10.5">Depth of Processing</text>
-                <text x="28" y="92" fill="#334155" font-size="12">• 腦島更活躍，反覆深思細節</text>
-                <text x="28" y="114" fill="#334155" font-size="12">• 優點：洞察深｜代價：決策慢易累</text>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖1-1重繪高敏感者常見標籤氣泡雲">
+              <!-- Bubble Cloud faithful to page007_img001.jpeg -->
+              <circle cx="315" cy="96" r="76" fill="#163042" opacity="0.92"/>
+              <text x="315" y="104" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="800">玻璃心</text>
 
-                <rect x="278" y="14" width="248" height="134" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
-                <circle cx="310" cy="46" r="18" fill="#D97706"/>
-                <text x="310" y="52" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">O</text>
-                <text x="340" y="44" fill="#92400E" font-size="14" font-weight="800">易受到過度刺激</text>
-                <text x="340" y="61" fill="#B45309" font-size="10.5">Overstimulation</text>
-                <text x="292" y="92" fill="#334155" font-size="12">• 社交嘈雜、聲光氣味、緊張爭吵</text>
-                <text x="292" y="114" fill="#334155" font-size="12">• 資訊中轉站易滿，急需獨處斷電</text>
+              <circle cx="565" cy="196" r="74" fill="#1E425E" opacity="0.88"/>
+              <text x="565" y="204" text-anchor="middle" fill="#FFFFFF" font-size="22" font-weight="800">胡思亂想</text>
 
-                <rect x="14" y="162" width="248" height="134" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
-                <circle cx="46" cy="194" r="18" fill="#0D9488"/>
-                <text x="46" y="200" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">E</text>
-                <text x="76" y="192" fill="#0F766E" font-size="14" font-weight="800">情緒反應強烈／移情</text>
-                <text x="76" y="209" fill="#0D9488" font-size="10.5">Emotional Responsiveness</text>
-                <text x="28" y="240" fill="#334155" font-size="12">• 正負情緒體驗都比常人更劇烈</text>
-                <text x="28" y="262" fill="#334155" font-size="12">• 易感受他人情緒，復原時間較長</text>
+              <circle cx="195" cy="178" r="52" fill="#0D9488" opacity="0.85"/>
+              <text x="195" y="185" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="700">敏感</text>
 
-                <rect x="278" y="162" width="248" height="134" rx="10" fill="#F8FAFC" stroke="#1E425E" stroke-width="2"/>
-                <circle cx="310" cy="194" r="18" fill="#1E425E"/>
-                <text x="310" y="200" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">S</text>
-                <text x="340" y="192" fill="#0F2027" font-size="14" font-weight="800">感知微妙刺激</text>
-                <text x="340" y="209" fill="#64748B" font-size="10.5">Subtle Stimuli Awareness</text>
-                <text x="292" y="240" fill="#334155" font-size="12">• 敏銳捕捉微表情、語氣與環境變化</text>
-                <text x="292" y="262" fill="#334155" font-size="12">• 源自大腦篩網較稀疏的高解析處理</text>
-              </svg>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:14px;">
-              <div class="mck-card">
-                <h4>關鍵科學數據（Ch1.2–1.3）</h4>
-                <ul>
-                  <li><strong>20% 人口</strong>：每 5 人就有 1 人是高敏感者，並非孤立異類。</li>
-                  <li><strong>生理基礎</strong>：大腦分泌較高水平去甲腎上腺素與皮質醇，是進化上的威脅偵測優勢。</li>
-                </ul>
-              </div>
-              <div class="mck-card accent-teal">
-                <h4>破除偏見的核心認知</h4>
-                <p>敏感不是「開或關」的缺陷，而是一段連續光譜。高敏感者透過高對比、高飽和濾鏡看世界——感受更深痛苦的同時，也能體驗更深刻的美好。</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch1.2–1.4（伊萊恩·阿倫 DOES 模型重繪）</span><span>Slide 3 / 14</span></div>
-      </section>
+              <circle cx="368" cy="198" r="52" fill="#64748B" opacity="0.82"/>
+              <text x="368" y="204" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="700">多愁善感</text>
 
-      <!-- SLIDE 4: Ch1.5 & Ch2 五種風格與天賦 (SVG #3) -->
-      <section class="slide"
-        data-conclusion="高敏感者可分為情感、想象、智力、運動、感官 5 種風格；建立正確認知後，敏感將釋放出共情、深度思考與直覺三大天賦。"
-        data-detail="治療師艾莉森·萊夫科維茨提出 5 類敏感風格（多數人為混合型，且約 30% 會尋求高感官刺激）。第 2 章引榮格與丹麥心理學家伊爾斯·桑德指出：高敏感在健康情境下會轉化為非凡創造力、洞察力、深度關係與細膩審美。"
-        data-transition="認清天賦後，現實的第一道難題是現代資訊爆炸。第三章將教你如何為感官裝上防火牆。">
-        <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 01–02 · 五種敏感風格與天賦轉化</div>
-          <h2 class="slide-action-title">辨識 5 種高敏感風格並接納特質後，細膩感知將轉化為共情、深度思考與直覺天賦</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-visual">
-            <div class="svg-box">
-              <svg viewBox="0 0 540 305" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高敏感人群五種類型重繪圖">
-                <circle cx="270" cy="154" r="46" fill="#0F2027"/>
-                <text x="270" y="150" text-anchor="middle" fill="#5EEAD4" font-size="13" font-weight="800">HSP 五型</text>
-                <text x="270" y="168" text-anchor="middle" fill="#FFFFFF" font-size="11">多為混合型</text>
+              <circle cx="585" cy="78" r="50" fill="#D97706" opacity="0.85"/>
+              <text x="585" y="84" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700">矯情</text>
 
-                <!-- 5 Nodes -->
-                <line x1="270" y1="108" x2="270" y2="66" stroke="#94A3B8" stroke-width="2"/>
-                <rect x="180" y="12" width="180" height="54" rx="8" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
-                <text x="270" y="34" text-anchor="middle" fill="#0F766E" font-size="13" font-weight="800">1. 情感型</text>
-                <text x="270" y="53" text-anchor="middle" fill="#334155" font-size="11">高共情｜須防情感吸血鬼</text>
+              <circle cx="132" cy="96" r="42" fill="#475569" opacity="0.85"/>
+              <text x="132" y="102" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="700">情緒化</text>
 
-                <line x1="312" y1="138" x2="365" y2="112" stroke="#94A3B8" stroke-width="2"/>
-                <rect x="366" y="78" width="164" height="58" rx="8" fill="#F8FAFC" stroke="#163042" stroke-width="1.8"/>
-                <text x="448" y="102" text-anchor="middle" fill="#0F2027" font-size="13" font-weight="800">2. 智力型</text>
-                <text x="448" y="122" text-anchor="middle" fill="#334155" font-size="11">愛追問真理｜須限資訊量</text>
+              <circle cx="775" cy="112" r="44" fill="#CBD5E1"/>
+              <text x="775" y="118" text-anchor="middle" fill="#0F2027" font-size="16" font-weight="700">內向</text>
 
-                <line x1="305" y1="184" x2="355" y2="222" stroke="#94A3B8" stroke-width="2"/>
-                <rect x="342" y="220" width="184" height="58" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
-                <text x="434" y="244" text-anchor="middle" fill="#B45309" font-size="13" font-weight="800">3. 感官型</text>
-                <text x="434" y="264" text-anchor="middle" fill="#334155" font-size="11">熱愛音樂美食｜須設暫停與防成癮</text>
+              <circle cx="672" cy="128" r="34" fill="#64748B"/>
+              <text x="672" y="133" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">孤僻</text>
 
-                <line x1="235" y1="184" x2="185" y2="222" stroke="#94A3B8" stroke-width="2"/>
-                <rect x="14" y="220" width="184" height="58" rx="8" fill="#F8FAFC" stroke="#163042" stroke-width="1.8"/>
-                <text x="106" y="244" text-anchor="middle" fill="#0F2027" font-size="13" font-weight="800">4. 運動型</text>
-                <text x="106" y="264" text-anchor="middle" fill="#334155" font-size="11">能量旺好刺激｜須覺察身體極限</text>
+              <circle cx="496" cy="116" r="32" fill="#E2E8F0"/>
+              <text x="496" y="121" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">高冷</text>
 
-                <line x1="228" y1="138" x2="175" y2="112" stroke="#94A3B8" stroke-width="2"/>
-                <rect x="10" y="78" width="164" height="58" rx="8" fill="#F8FAFC" stroke="#163042" stroke-width="1.8"/>
-                <text x="92" y="102" text-anchor="middle" fill="#0F2027" font-size="13" font-weight="800">5. 想象型</text>
-                <text x="92" y="122" text-anchor="middle" fill="#334155" font-size="11">文藝創造力強｜別過度脫離現實</text>
-              </svg>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:14px;">
-              <div class="mck-card accent-teal">
-                <h4>高敏感的 4 項稀缺天賦（Ch2）</h4>
-                <ul>
-                  <li><strong>直抵人心的共情力</strong>：快速建立信任與深度連結。</li>
-                  <li><strong>細膩審美與覺察</strong>：在絕境中仍能看見微光。</li>
-                  <li><strong>稀缺的深度思考力</strong>：洞見問題底層結構。</li>
-                  <li><strong>高準度直覺與深度關係</strong>：撇開膚淺社交，留白給真心摯友。</li>
-                </ul>
-              </div>
-              <div class="quote-strip">榮格：「高度敏感可以極大地豐富我們的人格特點，只有在異常刺激下優勢才會轉為劣勢。」</div>
-            </div>
-          </div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch1.5（圖1-4重繪）與 Ch2.1–2.7</span><span>Slide 4 / 14</span></div>
-      </section>
+              <circle cx="755" cy="186" r="34" fill="#475569"/>
+              <text x="755" y="191" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">社恐</text>
 
-      <!-- SLIDE 5: Ch3 感官減載防火牆 -->
-      <section class="slide"
-        data-conclusion="現代資訊爆炸直接擊穿高敏感者的過濾篩網，必須透過「數位減噪＋物理隔離＋快速復原」三層防火牆保護稀缺精力。"
-        data-detail="第 3 章提出 8 項極具操作性的減載工具：主動阻截無效資訊、少發動態與適時關閉朋友圈、限制負面新聞攝入、精簡手機 App、設定每日或每週「輕斷網窗口期」、隨身備降噪耳機，以及感官過載時立刻抽離並用安靜黑暗空間恢復。"
-        data-transition="擋住外部的感官轟炸後，第四章把鏡頭轉向內部：如何停止自我否定與完美主義消耗。">
-        <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 03 · 怎樣避免過度的感官刺激</div>
-          <h2 class="slide-action-title">資訊過載是高敏感者耗能主因，必須主動建立「數位減噪＋感官抽離」防火牆</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-3">
-            <div class="mck-card">
-              <h4>1. 數位資訊減噪（Ch3.1–3.4）</h4>
-              <ul>
-                <li><strong>阻截無效訊息</strong>：關掉非必要群組提醒，避免被提示音牽著走。</li>
-                <li><strong>關閉社群比較</strong>：少發動態、適時關朋友圈，不會失去真朋友。</li>
-                <li><strong>限制新聞與 App</strong>：減少負面社會新聞與過多 App 造成的注意力碎片化。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-teal">
-              <h4>2. 物理邊界防護（Ch3.5–3.6）</h4>
-              <ul>
-                <li><strong>輕斷網窗口期</strong>：每天或每週固定時段切斷連線，讓大腦中轉站清空。</li>
-                <li><strong>降噪耳機必備</strong>：在通勤、開放式辦公室或吵鬧場合立即降低聽覺刺激。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>3. 過載抽離與恢復（Ch3.7–3.8）</h4>
-              <ul>
-                <li><strong>立刻抽離現場</strong>：一旦出現煩躁、憋悶或頭暈，尊重身體訊號先離開。</li>
-                <li><strong>低刺激充電</strong>：躲進燈光昏暗安靜房間、平躺深呼吸或接觸自然，加速神經復位。</li>
-              </ul>
-            </div>
-          </div>
-          <div class="quote-strip">自救原則：獲取資訊的成本越來越低，但大腦處理上限沒有變；對高敏感者而言，「主動屏蔽」就是最高級的自律。</div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch3.1–3.8</span><span>Slide 5 / 14</span></div>
-      </section>
+              <circle cx="765" cy="48" r="24" fill="#E2E8F0"/>
+              <text x="765" y="53" text-anchor="middle" fill="#334155" font-size="11.5" font-weight="700">多疑</text>
 
-      <!-- SLIDE 6: Ch4 停止精神內耗與完美主義 -->
-      <section class="slide"
-        data-conclusion="明明什麼都沒做卻精疲力竭，元兇不是高敏感本身，而是「對敏感的排斥、偽裝、完美主義與災難化推演」。"
-        data-detail="第 4 章拆解內耗四連擊：越排斥敏感越焦慮；刻意遮掩偽裝耗盡電量；完美主義用苛刻標準吞噬自信；遇到小錯便自動啟動災難化劇本。解方是停止偽裝、允許自己有段「什麼都不做」的空白時間，並主動中斷消極推演。"
-        data-transition="卸下對自己的苛責後，第五章將教你如何面對強烈的情緒浪潮，並運用經典「情緒 ABC 理論」。">
-        <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 04 · 停止自我否定與精神內耗</div>
-          <h2 class="slide-action-title">真正耗盡精力的不是高敏感本身，而是對敏感的排斥、完美主義與災難化思維</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-2">
-            <div class="mck-card accent-amber">
-              <h4>高敏感者的 4 大內耗黑洞</h4>
-              <ul>
-                <li><strong>排斥自身特質（Ch4.2）</strong>：認定自己有問題，與天性長期內戰。</li>
-                <li><strong>過度遮掩偽裝（Ch4.3）</strong>：花力氣裝作大方鈍感，下班後徹底虛脫。</li>
-                <li><strong>完美主義苛責（Ch4.4, 4.6）</strong>：把 1 個小失誤放大成「我一無是處」。</li>
-                <li><strong>災難化思維（Ch4.7）</strong>：從一件小事一路推演到最壞結局。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-teal">
-              <h4>4 步驟中斷內部消耗</h4>
-              <ul>
-                <li><strong>溫柔接納</strong>：承認「我現在確實過載了」，停止自我羞辱。</li>
-                <li><strong>適度坦誠</strong>：向信任的家人同事說明自己的界限與需求，活得更輕鬆。</li>
-                <li><strong>合法留白（Ch4.5）</strong>：每天留出一段「允許自己什麼也不做」的充電窗。</li>
-                <li><strong>喊停推演</strong>：當腦中開始寫恐怖劇本時，區分「客觀事實」與「主觀猜測」。</li>
-              </ul>
-            </div>
-          </div>
-          <div class="quote-strip">一句話總結：與其耗費 90% 力氣偽裝成別人眼中的「強大」，不如把力氣用來接納真實節奏與中斷災難化腦補。</div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch4.1–4.7</span><span>Slide 6 / 14</span></div>
-      </section>
+              <circle cx="715" cy="242" r="36" fill="#CBD5E1"/>
+              <text x="715" y="247" text-anchor="middle" fill="#0F2027" font-size="12.5" font-weight="700">大驚小怪</text>
 
-      <!-- SLIDE 7: Ch5 情緒 ABC 理論 (SVG #4) -->
-      <section class="slide"
-        data-conclusion="情緒不是敵人而是信使；運用埃利斯「情緒 ABC 理論」改寫非理性信念（B），才能從根源終結情緒反撲。"
-        data-detail="第 5 章指出「越想擺脫消極情緒，感覺越糟」，且「情緒無法定義你，你只是在體驗它」。書中以新手諮詢師 Nina 為例：面對線上社群邀約（A），舊信念「我會搞砸」（B1）帶來恐懼逃避（C1）；改寫為「緊張很正常、可準備學習」（B2）後，成功接下挑戰（C2）。"
-        data-transition="學會用 ABC 理論駕馭情緒後，第六章直擊高敏感者在群體中最常見的痛點——社交焦慮。">
-        <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 05 · 駕馭強烈情緒與 ABC 認知療法</div>
-          <h2 class="slide-action-title">情緒是信使而非敵人：運用「情緒 ABC 理論」改寫非理性信念，終結情緒反彈</h2>
-        </div>
-        <div class="slide-body">
-          <div class="svg-box">
-            <svg viewBox="0 0 960 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="情緒ABC理論與信念改寫對照圖">
-              <!-- Event A -->
-              <rect x="20" y="76" width="190" height="112" rx="12" fill="#0F2027"/>
-              <text x="115" y="108" text-anchor="middle" fill="#5EEAD4" font-size="14" font-weight="800">A · 誘發事件</text>
-              <text x="115" y="134" text-anchor="middle" fill="#FFFFFF" font-size="12">客觀發生的事實</text>
-              <text x="115" y="156" text-anchor="middle" fill="#CBD5E1" font-size="11.5">例：受邀主持線上活動</text>
-              <text x="115" y="174" text-anchor="middle" fill="#94A3B8" font-size="10.5">（往往難以改變）</text>
+              <circle cx="272" cy="236" r="30" fill="#E2E8F0"/>
+              <text x="272" y="241" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">脆弱</text>
 
-              <!-- Upper Path: Old Belief -->
-              <path d="M 210 112 L 268 70" stroke="#DC2626" stroke-width="2.5" fill="none"/>
-              <rect x="270" y="22" width="305" height="96" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
-              <text x="422" y="48" text-anchor="middle" fill="#B91C1C" font-size="13.5" font-weight="800">B1 · 非理性慣性信念（原劇本）</text>
-              <text x="422" y="74" text-anchor="middle" fill="#7F1D1D" font-size="12">「我不行、沒能力、一定會搞砸！」</text>
-              <text x="422" y="96" text-anchor="middle" fill="#991B1B" font-size="11">→ 越想壓抑恐懼，反應越劇烈</text>
+              <circle cx="445" cy="242" r="30" fill="#94A3B8"/>
+              <text x="445" y="247" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">害羞</text>
 
-              <line x1="575" y1="70" x2="626" y2="70" stroke="#DC2626" stroke-width="2.5"/>
-              <rect x="628" y="22" width="310" height="96" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.8"/>
-              <text x="783" y="48" text-anchor="middle" fill="#991B1B" font-size="13.5" font-weight="800">C1 · 內耗情緒與逃避行為</text>
-              <text x="783" y="74" text-anchor="middle" fill="#7F1D1D" font-size="12">強烈恐懼、自我懷疑 → 直接拒絕機會</text>
-              <text x="783" y="96" text-anchor="middle" fill="#991B1B" font-size="11">結果：加深「我不行」的無力感</text>
+              <circle cx="135" cy="242" r="34" fill="#E2E8F0"/>
+              <text x="135" y="247" text-anchor="middle" fill="#334155" font-size="11.5" font-weight="700">不好相處</text>
 
-              <!-- Lower Path: New Belief -->
-              <path d="M 210 152 L 268 194" stroke="#0D9488" stroke-width="2.5" fill="none"/>
-              <rect x="270" y="146" width="305" height="98" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
-              <text x="422" y="172" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="800">B2 · 客觀彈性信念（改寫劇本）</text>
-              <text x="422" y="198" text-anchor="middle" fill="#115E59" font-size="12">「面對新挑戰緊張很正常，我可以準備；</text>
-              <text x="422" y="218" text-anchor="middle" fill="#115E59" font-size="12">就算不完美，也是寶貴的學習機會。」</text>
-
-              <line x1="575" y1="194" x2="626" y2="194" stroke="#0D9488" stroke-width="2.5"/>
-              <rect x="628" y="146" width="310" height="98" rx="10" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.2"/>
-              <text x="783" y="172" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="800">C2 · 平穩情緒與行動突破</text>
-              <text x="783" y="198" text-anchor="middle" fill="#115E59" font-size="12">焦慮顯著下降 → 主動回電接受挑戰</text>
-              <text x="783" y="218" text-anchor="middle" fill="#0F766E" font-size="11" font-weight="700">核心：找出觸發點，用同情替代自責</text>
+              <!-- Right Callout Badge -->
+              <rect x="826" y="34" width="122" height="214" rx="12" fill="#0F2027"/>
+              <text x="887" y="88" text-anchor="middle" fill="#FCD34D" font-size="30" font-weight="800">20%</text>
+              <text x="887" y="114" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">全球人口比例</text>
+              <line x1="846" y1="132" x2="928" y2="132" stroke="#334155"/>
+              <text x="887" y="158" text-anchor="middle" fill="#FFFFFF" font-size="12">你不是異類</text>
+              <text x="887" y="180" text-anchor="middle" fill="#CBD5E1" font-size="11">內向者佔 1/3</text>
+              <text x="887" y="200" text-anchor="middle" fill="#CBD5E1" font-size="11">其中 70% 屬</text>
+              <text x="887" y="220" text-anchor="middle" fill="#5EEAD4" font-size="11.5" font-weight="700">高敏感人群</text>
             </svg>
           </div>
-          <div class="quote-strip">核心洞見：直接決定情緒與行為的不是事件 A，而是你對事件的看法 B；改變了信念，就改變了情緒與結果（Ch5.5–5.7）。</div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch5.2–5.7（圖5-4、圖5-5 埃利斯情緒 ABC 重繪）</span><span>Slide 7 / 14</span></div>
-      </section>
-
-      <!-- SLIDE 8: Ch6 上 社交焦慮 vs 社恐 -->
-      <section class="slide"
-        data-conclusion="高敏感者在社交場合的緊張多屬「社交焦慮」而非「社交恐懼症」，別被聚光燈效應高估了自己對他人的影響。"
-        data-detail="第 6.1 節對比：若對方由陰沉轉為微笑，高敏感者便會放鬆；真正的社恐（心理障礙）即使對方微笑仍無法自控地恐懼並伴隨發抖、喘不上氣。第 6.3 節引吉莉恩·巴特勒《無壓力社交》指出，社交焦慮源自生物易感性、早期家庭環境等多重因素。"
-        data-transition="釐清社交焦慮的成因後，下一頁提供可立刻演練的認知與行為解套步驟。">
-        <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 06 · 破解社交焦慮（上）</div>
-          <h2 class="slide-action-title">高敏感社交焦慮不等於社恐，它源於生物、環境與過度自我關注等誘因</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-2">
-            <div class="mck-card accent-teal">
-              <h4>關鍵辨別：社交焦慮 vs 社恐（Ch6.1）</h4>
-              <ul>
-                <li><strong>高敏感社交焦慮（正常反應）</strong>：對語音通話、被突然提問感到緊張；一旦確認對方友善微笑，緊張就會緩解。</li>
-                <li><strong>社交恐懼症（心理障礙）</strong>：無差別觸發、無法自控，伴隨發抖、心跳加速、喘不過氣，即使對方微笑仍極力逃避。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>誘發焦慮的根源（Ch6.3–6.4）</h4>
-              <ul>
-                <li><strong>生物因素</strong>：高敏感神經系統更易處於激發狀態，焦慮易感性亦具遺傳傾向。</li>
-                <li><strong>家庭與環境因素</strong>：童年犯錯是否被接納，塑造了對他人評價的預期。</li>
-                <li><strong>別高估影響力</strong>：別人的注意力大多在自己身上，沒有人一直盯著你的尷尬。</li>
-              </ul>
-            </div>
-          </div>
-          <div class="quote-strip">案例啟示（妮妮例會被提問）：真正擊垮高敏感者的不是沉默的那幾秒，而是事後內心那句「真窩囊，讓人怎麼看你」的自我審判。</div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch6.1–6.4（吉莉恩·巴特勒《無壓力社交》）</span><span>Slide 8 / 14</span></div>
-      </section>
-
-      <!-- SLIDE 9: Ch6 下 放棄安全行為 -->
-      <section class="slide"
-        data-conclusion="打破社交焦慮循環的行動鑰匙：從「過度盯著自己」轉向「關注外部的人事物」，並逐步放棄偽裝防禦的「安全行為」。"
-        data-detail="第 6.5–6.7 節指出，過度關注自己的臉紅、手抖只會加劇焦慮；而過度依賴「安全行為」（如找藉口提前離場、死盯天花板、只敢躲在角落）會剝奪驗證現實的機會。透過四步認知提問識別焦慮想法，並在小場合做行為實驗，就能重建社交自信。"
-        data-transition="解決了一般社交焦慮，第七章將深入最讓高敏感者受傷的戰場——過度共情、親職化與親密關係邊界。">
-        <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 06 · 破解社交焦慮（下）</div>
-          <h2 class="slide-action-title">停止過度關注自我並逐步放棄「安全行為」，是打破社交焦慮循環的行為鑰匙</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-3">
-            <div class="mck-card">
-              <h4>1. 自我肯定打底（Ch6.5）</h4>
-              <p>克服害羞的第一件事不是學話術，而是停止自我貶低，承認緊張也能正常交流。</p>
-            </div>
-            <div class="mck-card accent-teal">
-              <h4>2. 注意力外移（Ch6.7）</h4>
-              <p>把鏡頭從「我臉紅了嗎、我講得蠢嗎」移開，轉去好奇對方正在說什麼、現場氣氛如何。</p>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>3. 放棄安全行為（Ch6.6）</h4>
-              <p>寫下焦慮預測（最糟會怎樣），接著刻意不做逃避動作，親眼驗證「天並沒有塌下來」。</p>
-            </div>
-          </div>
-          <div class="mck-card" style="background:#F8FAFC;">
-            <h4>吉莉恩·巴特勒「識別焦慮四問」練習卡</h4>
-            <p>① 此刻我腦中在想什麼？ ② 當時可能發生的最糟情況是什麼？ ③ 在這件事上我最在意什麼？ ④ 事情結束後，我對自己與他人下了什麼結論？</p>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>卸下羞恥：</strong>高敏感是先天人格維度，不是心理缺陷。</div>
+            <div class="takeaway-item amber"><strong>男女相當：</strong>男性高敏感者同樣佔 1/5，常被誤解為優柔。</div>
+            <div class="takeaway-item"><strong>群體歸屬：</strong>每 5 人就有 1 位同路人與你感同身受。</div>
           </div>
         </div>
-        <div class="slide-footer"><span>來源：Ch6.5–6.7</span><span>Slide 9 / 14</span></div>
+        <div class="slide-footer"><span>來源：Ch1.1–1.2（照原書圖 1-1 重繪）</span><span>Slide 3 / 18</span></div>
       </section>
 
-      <!-- SLIDE 10: Ch7 上 過度共情、親職化與課題分離 -->
+      <!-- SLIDE 4: Ch1.3 外部資訊逐級加工 (SVG 3 — 照圖1-2重繪) -->
       <section class="slide"
-        data-conclusion="高敏感者因高度活躍的鏡像神經元極易成為「情緒接收者」；必須斬斷「親職化」並落實課題分離，停止替他人情緒買單。"
-        data-detail="第 7.1–7.4 節區分「認知共情」（理性理解）與「情緒共情」（被傳染同受痛苦）。許多高敏感者童年經歷過「親職化」（功能性過早操持家務，或情緒性成為父母的情感調解人），導致成年後陷入「全能自戀」，總覺得自己有責任拯救父母或伴侶的痛苦。"
-        data-transition="守住內在課題邊界後，下一頁直面關係中最具殺傷力的角色——四類「情感吸血鬼」。">
+        data-conclusion="高敏感者之所以容易疲憊與反應過度，源於大腦過濾篩網較稀疏，導致「資訊中轉站」湧入遠多於常人的待處理資訊。"
+        data-detail="照原書圖 1-2 重繪：外部資訊分為三路——少數進入意識、多數進入潛意識、剩餘進入「中轉站（待處理）」。一般敏感者中轉站留存較少；高度敏感者留存極多，且會感受到更多事物並將更多資訊歸為重要資訊，一旦滿載即發出過載警訊。"
+        data-transition="這套高解析神經系統會外顯為哪四個具體特徵？下一頁照原書圖 1-3 解析 DOES 公式。">
         <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 07 · 守住共情邊界（上）｜家庭關係核心</div>
-          <h2 class="slide-action-title">鏡像神經元讓高敏感者淪為情緒接收者；必須斬斷「親職化」並分離他人課題</h2>
+          <div class="slide-kicker">CHAPTER 01 · 照原書圖 1-2 重繪｜外部資訊逐級加工樹狀圖（SVG 3/16）</div>
+          <h2 class="slide-action-title">高敏感者大腦過濾篩網較稀疏，「資訊中轉站」迅速滿載才是反應過度與疲憊主因</h2>
         </div>
         <div class="slide-body">
-          <div class="slide-grid-2">
-            <div class="mck-card accent-teal">
-              <h4>沒有界限的共情是災難（Ch7.1–7.2）</h4>
-              <ul>
-                <li><strong>認知共情（健康）</strong>：理解對方想法，但不被對方負面情緒傳染。</li>
-                <li><strong>情緒共情（過載）</strong>：過度活躍的鏡像神經元自動吸收他人痛苦，淪為情緒垃圾桶。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>斬斷「親職化」與全能自戀（Ch7.3–7.4）</h4>
-              <ul>
-                <li><strong>親職化兩種形態</strong>：過早承擔家務（功能性）或成為父母的情感支柱／調解人（情緒性）。</li>
-                <li><strong>課題分離兩步</strong>：① 識別情緒是誰的（父母的焦慮歸父母消化）；② 剋制拯救與取悅的衝動，允許對方為自己的人生負責。</li>
-              </ul>
-            </div>
-          </div>
-          <div class="quote-strip">家庭反思：真正的親密是「表達理解＋留出空間」，而不是把家人的痛苦全攬到自己肩上，導致自己失控消沉。</div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch7.1–7.4</span><span>Slide 10 / 14</span></div>
-      </section>
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖1-2重繪外部資訊的逐級加工圖">
+              <!-- Root -->
+              <rect x="20" y="106" width="124" height="68" rx="10" fill="#0F2027"/>
+              <text x="82" y="136" text-anchor="middle" fill="#FFFFFF" font-size="16" font-weight="800">外部資訊</text>
+              <text x="82" y="158" text-anchor="middle" fill="#5EEAD4" font-size="11">每日數百萬筆</text>
 
-      <!-- SLIDE 11: Ch7 下 情感吸血鬼 (SVG #5) -->
-      <section class="slide"
-        data-conclusion="高敏感者善良且心理籬笆薄弱，極易淪為「情感吸血鬼」的獵物；學會識別 4 種榨取模式並勇敢說「不」是止損底線。"
-        data-detail="第 7.5–7.7 節引精神科醫師朱迪斯·歐洛芙指出，「情感吸血鬼」可能來自朋友（貶低控制型閨蜜 K 案例）甚至親近家人（不斷索取金錢與製造混亂的父母 H 案例），透過剝奪、控制、貶低、賣慘榨乾你的能量。"
-        data-transition="建立好外部人際防線後，最後一章（第 8 章）將帶我們回到自己：撕下虛假面具，學會無愧疚地自我照顧。">
-        <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 07 · 守住共情邊界（下）</div>
-          <h2 class="slide-action-title">勇敢說「不」並識別剝奪、控制、貶低與賣慘四類「情感吸血鬼」，止損關係內耗</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-visual">
-            <div class="svg-box">
-              <svg viewBox="0 0 540 295" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="情感吸血鬼四類模式與心理邊界重繪圖">
-                <circle cx="270" cy="148" r="56" fill="#0F2027" stroke="#0D9488" stroke-width="4" stroke-dasharray="6 4"/>
-                <text x="270" y="142" text-anchor="middle" fill="#5EEAD4" font-size="13" font-weight="800">你的心理籬笆</text>
-                <text x="270" y="162" text-anchor="middle" fill="#FFFFFF" font-size="11">勇敢說「不」</text>
+              <!-- Branches -->
+              <path d="M 144 126 Q 178 48 214 48" fill="none" stroke="#64748B" stroke-width="2.2"/>
+              <path d="M 144 140 L 214 118" fill="none" stroke="#64748B" stroke-width="2.2"/>
+              <path d="M 144 154 Q 178 210 214 210" fill="none" stroke="#D97706" stroke-width="3"/>
 
-                <rect x="16" y="20" width="180" height="90" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
-                <text x="106" y="48" text-anchor="middle" fill="#B91C1C" font-size="14" font-weight="800">① 剝奪型</text>
-                <text x="106" y="72" text-anchor="middle" fill="#7F1D1D" font-size="11.5">不斷索取時間、金錢與</text>
-                <text x="106" y="90" text-anchor="middle" fill="#7F1D1D" font-size="11.5">情緒勞動，從不回饋</text>
+              <rect x="214" y="24" width="236" height="48" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
+              <text x="332" y="53" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">少數資訊 ── 進入意識</text>
 
-                <rect x="344" y="20" width="180" height="90" rx="10" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.8"/>
-                <text x="434" y="48" text-anchor="middle" fill="#B91C1C" font-size="14" font-weight="800">② 控制型</text>
-                <text x="434" y="72" text-anchor="middle" fill="#7F1D1D" font-size="11.5">以「為你好」或情緒勒索</text>
-                <text x="434" y="90" text-anchor="middle" fill="#7F1D1D" font-size="11.5">主導你的選擇與界限</text>
+              <rect x="214" y="94" width="236" height="48" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.8"/>
+              <text x="332" y="123" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">多數資訊 ── 進入潛意識</text>
 
-                <rect x="16" y="184" width="180" height="90" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
-                <text x="106" y="212" text-anchor="middle" fill="#B45309" font-size="14" font-weight="800">③ 貶低型</text>
-                <text x="106" y="236" text-anchor="middle" fill="#92400E" font-size="11.5">持續打壓你的自信與價值</text>
-                <text x="106" y="254" text-anchor="middle" fill="#92400E" font-size="11.5">讓你覺得不配被喜歡</text>
+              <rect x="214" y="182" width="236" height="56" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.5"/>
+              <text x="332" y="207" text-anchor="middle" fill="#92400E" font-size="14" font-weight="800">剩餘資訊 ── 中轉站</text>
+              <text x="332" y="226" text-anchor="middle" fill="#B45309" font-size="11.5">（待大腦深度加工處理）</text>
 
-                <rect x="344" y="184" width="180" height="90" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
-                <text x="434" y="212" text-anchor="middle" fill="#B45309" font-size="14" font-weight="800">④ 賣慘型</text>
-                <text x="434" y="236" text-anchor="middle" fill="#92400E" font-size="11.5">單向傾倒強烈負面情緒</text>
-                <text x="434" y="254" text-anchor="middle" fill="#92400E" font-size="11.5">絲毫不顧聽者的負荷</text>
+              <!-- Split General vs High -->
+              <path d="M 450 200 L 484 200 L 484 156 L 512 156" fill="none" stroke="#64748B" stroke-width="2"/>
+              <path d="M 450 216 L 484 216 L 484 228 L 512 228" fill="none" stroke="#DC2626" stroke-width="2.8"/>
 
-                <line x1="196" y1="88" x2="225" y2="112" stroke="#DC2626" stroke-width="2"/>
-                <line x1="344" y1="88" x2="315" y2="112" stroke="#DC2626" stroke-width="2"/>
-                <line x1="196" y1="205" x2="225" y2="182" stroke="#D97706" stroke-width="2"/>
-                <line x1="344" y1="205" x2="315" y2="182" stroke="#D97706" stroke-width="2"/>
-              </svg>
-            </div>
-            <div style="display:flex;flex-direction:column;gap:14px;">
-              <div class="mck-card">
-                <h4>停止過度自責與討好（Ch7.5–7.6）</h4>
-                <ul>
-                  <li><strong>不把所有錯攬在身上</strong>：關係失衡不是你單方面的責任。</li>
-                  <li><strong>勇敢說「不」</strong>：勉為其難的答應只會累積怨氣，清晰拒絕反而保護真關係。</li>
-                </ul>
-              </div>
-              <div class="mck-card accent-teal">
-                <h4>止損檢核訊號</h4>
-                <p>若每次和某人見面或通話後，你總是感到精神虛脫、心慌抗拒或被迫買單，就是啟動心理籬笆與縮減接觸的明確警訊。</p>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch7.5–7.7（圖7-1 情感吸血鬼重繪）</span><span>Slide 11 / 14</span></div>
-      </section>
+              <rect x="512" y="132" width="110" height="46" rx="8" fill="#F1F5F9" stroke="#94A3B8"/>
+              <text x="567" y="160" text-anchor="middle" fill="#475569" font-size="13.5" font-weight="700">一般敏感</text>
+              <line x1="622" y1="155" x2="652" y2="155" stroke="#64748B" stroke-width="2"/>
+              <rect x="652" y="132" width="76" height="46" rx="8" fill="#F1F5F9" stroke="#94A3B8"/>
+              <text x="690" y="160" text-anchor="middle" fill="#475569" font-size="13.5" font-weight="700">較少</text>
 
-      <!-- SLIDE 12: Ch8 真實自我、自我照顧與冥想 -->
-      <section class="slide"
-        data-conclusion="撕下溫尼科特所說的「虛假自我」面具、破除「自我照顧＝自私」的愧疚，並透過每天 5 分鐘冥想強化前額葉控制力。"
-        data-detail="第 8 章整合三個落地點：① 羅傑斯指出真實自我與理想自我落差過大必生焦慮，須說出內心掙扎、不再委曲求全；② Z 女士連喝杯咖啡都內疚，書中釐清「自我照顧是充電後以更好狀態回到關係中」，絕非自私；③ 每天 5 分鐘盤腿腹式呼吸冥想，可增加前額葉皮質灰質並刺激副交感神經。"
-        data-transition="全書 8 章已完成系統拆解，下一頁我們用一頁串連論證脈絡並鎖定今天就能落地的行動。">
-        <div class="slide-header">
-          <div class="slide-kicker">CHAPTER 08 · 如何活出真實舒適的自我</div>
-          <h2 class="slide-action-title">撕下「虛假自我」面具並破除自我照顧＝自私的愧疚感，每天 5 分鐘冥想重塑前額葉</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-3">
-            <div class="mck-card">
-              <h4>1. 告別虛假自我（Ch8.1–8.3）</h4>
-              <ul>
-                <li>溫尼科特指出「虛假自我」雖曾保護我們，卻會壓抑真實生命力。</li>
-                <li>委曲不能求全，練習向安全對象誠實說出自己的掙扎與需求。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-amber">
-              <h4>2. 自我照顧 ≠ 自私（Ch8.4）</h4>
-              <ul>
-                <li><strong>自私</strong>：只顧索取、無視他人。</li>
-                <li><strong>自我照顧</strong>：關愛他人之餘也定期替自己充電，避免壓抑成「怨」反傷關係。</li>
-              </ul>
-            </div>
-            <div class="mck-card accent-teal">
-              <h4>3. 每天 5 分鐘冥想（Ch8.5）</h4>
-              <ul>
-                <li>安靜盤腿閉眼，專注腹部吸氣外擴→屏氣→緩呼內收→屏氣。</li>
-                <li>科學益處：增加<strong>前額葉皮質灰質</strong>，活化<strong>副交感神經</strong>舒緩壓力。</li>
-              </ul>
-            </div>
-          </div>
-          <div class="quote-strip">案例反思（Z 女士與《小歡喜》宋倩）：沒有原則地犧牲自己，只會內化出「不配得感」，也讓被照顧的家人感到窒息。</div>
-        </div>
-        <div class="slide-footer"><span>來源：Ch8.1–8.5</span><span>Slide 12 / 14</span></div>
-      </section>
+              <rect x="512" y="204" width="110" height="48" rx="8" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+              <text x="567" y="233" text-anchor="middle" fill="#B91C1C" font-size="13.5" font-weight="800">高度敏感</text>
+              <line x1="622" y1="228" x2="652" y2="228" stroke="#DC2626" stroke-width="2.5"/>
+              <rect x="652" y="204" width="76" height="48" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+              <text x="690" y="233" text-anchor="middle" fill="#991B1B" font-size="13.5" font-weight="800">較多</text>
 
-      <!-- SLIDE 13: 章節脈絡與總結 (SVG #6) -->
-      <section class="slide"
-        data-conclusion="全書從「認識先天神經特質」出發，經由感官減載、認知調適、邊界重建，最終走向無愧疚的自我照顧；讀完立刻可做一件事：每天保留 5 分鐘輕斷網＋腹式呼吸冥想。"
-        data-detail="邏輯鏈條環環相扣：不先接納 20% 先天特質（Ch1–2），就會持續自我否定；不先關掉外部資訊過載（Ch3–4），就沒有心智餘裕練情緒 ABC 與社交實驗（Ch5–6）；唯有穩住內在，才有力氣斬斷親職化、遠離吸血鬼並活出真我（Ch7–8）。"
-        data-transition="最後一頁附錄為核心名詞速查表與家庭團隊相處共學題，協助全家人彼此理解、共同降噪。">
-        <div class="slide-header">
-          <div class="slide-kicker">LOGIC CHAIN & EXECUTIVE SUMMARY · 章節脈絡與總結</div>
-          <h2 class="slide-action-title">從接納神經天性到活出邊界與真實，讀完本書今天立刻落地的 1 件事：每日 5 分鐘減噪冥想</h2>
-        </div>
-        <div class="slide-body">
-          <div class="svg-box" style="margin-bottom:4px;">
-            <svg viewBox="0 0 960 112" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高敏感自救手冊因果脈絡圖">
-              <rect x="12" y="22" width="206" height="68" rx="8" fill="#163042"/>
-              <text x="115" y="50" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">① 認知解縛 (Ch1–2)</text>
-              <text x="115" y="72" text-anchor="middle" fill="#FFFFFF" font-size="11.5">DOES 特質・天賦視角</text>
-              <text x="234" y="62" text-anchor="middle" fill="#D97706" font-size="18" font-weight="800">→</text>
+              <!-- Final 2 Outcomes -->
+              <path d="M 728 220 L 752 220 L 752 194 L 772 194" fill="none" stroke="#DC2626" stroke-width="2"/>
+              <path d="M 728 236 L 752 236 L 752 248 L 772 248" fill="none" stroke="#DC2626" stroke-width="2"/>
 
-              <rect x="250" y="22" width="206" height="68" rx="8" fill="#163042"/>
-              <text x="353" y="50" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">② 感官與內耗減載 (Ch3–4)</text>
-              <text x="353" y="72" text-anchor="middle" fill="#FFFFFF" font-size="11.5">輕斷網・戒完美與災難化</text>
-              <text x="472" y="62" text-anchor="middle" fill="#D97706" font-size="18" font-weight="800">→</text>
+              <rect x="772" y="172" width="172" height="42" rx="8" fill="#0F2027"/>
+              <text x="858" y="198" text-anchor="middle" fill="#5EEAD4" font-size="12.5" font-weight="700">感受到的事物更多</text>
+              <rect x="772" y="226" width="172" height="42" rx="8" fill="#0F2027"/>
+              <text x="858" y="252" text-anchor="middle" fill="#FCD34D" font-size="12" font-weight="700">將更多資訊歸為重要</text>
 
-              <rect x="488" y="22" width="206" height="68" rx="8" fill="#163042"/>
-              <text x="591" y="50" text-anchor="middle" fill="#5EEAD4" font-size="12" font-weight="700">③ 情緒與社交調適 (Ch5–6)</text>
-              <text x="591" y="72" text-anchor="middle" fill="#FFFFFF" font-size="11.5">情緒 ABC・放棄安全行為</text>
-              <text x="710" y="62" text-anchor="middle" fill="#D97706" font-size="18" font-weight="800">→</text>
-
-              <rect x="726" y="22" width="222" height="68" rx="8" fill="#D97706"/>
-              <text x="837" y="50" text-anchor="middle" fill="#FFFBEB" font-size="12" font-weight="800">④ 邊界與真實自我 (Ch7–8)</text>
-              <text x="837" y="72" text-anchor="middle" fill="#FFFFFF" font-size="11.5">課題分離・無疚照顧・安全感</text>
+              <!-- Top Right Science Note -->
+              <rect x="512" y="24" width="432" height="84" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+              <text x="728" y="50" text-anchor="middle" fill="#0F766E" font-size="13.5" font-weight="800">哈佛傑羅姆·卡根生物化學研究</text>
+              <text x="728" y="74" text-anchor="middle" fill="#334155" font-size="12">大腦分泌較高水平去甲腎上腺素與皮質醇 → 進化威脅偵測優勢</text>
+              <text x="728" y="95" text-anchor="middle" fill="#0D9488" font-size="12" font-weight="700">代價：中轉站一旦「已滿」，任何噪音都會引發急欲逃離與虛脫</text>
             </svg>
           </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>生理真相：</strong>這是大腦運轉程序決定，非軟弱。</div>
+            <div class="takeaway-item amber"><strong>高對比濾鏡：</strong>看見更多痛苦，也體驗更深刻喜悅。</div>
+            <div class="takeaway-item"><strong>關鍵解方：</strong>主動替中轉站清空間，避免囤積溢位。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch1.3（照原書圖 1-2 重繪）</span><span>Slide 4 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 5: Ch1.4 DOES 四大特質 (SVG 4 — 照圖1-3重繪) -->
+      <section class="slide"
+        data-conclusion="伊萊恩·阿倫總結高敏感人群四大穩定共性為「DOES」公式：深度加工、易過度刺激、強情緒移情、感知微妙刺激。"
+        data-detail="照原書圖 1-3 重繪：D（Depth of Processing 腦島活躍深度加工）、O（Overstimulation 社交／環境／情緒三類過度刺激）、E（Emotional Responsiveness or Empathy 強情緒共情）、S（Subtle Stimuli Awareness 捕捉微表情與環境細節）。"
+        data-transition="同樣具備 DOES 特質，每個人展現的風格卻不同。下一頁照原書圖 1-4 看高敏感人群的 5 種類型。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 01 · 照原書圖 1-3 重繪｜「DOES」四大特質模型（SVG 4/16）</div>
+          <h2 class="slide-action-title">高敏感人群核心共性收斂為「DOES」公式：深度加工、易過載、強移情、察微末</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖1-3重繪DOES四大特質模型">
+              <rect x="18" y="16" width="448" height="118" rx="12" fill="#F8FAFC" stroke="#163042" stroke-width="2.2"/>
+              <circle cx="64" cy="75" r="28" fill="#163042"/>
+              <text x="64" y="84" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="800">D</text>
+              <text x="110" y="54" fill="#0F2027" font-size="16" font-weight="800">深度加工信息（Depth of Processing）</text>
+              <text x="110" y="82" fill="#334155" font-size="12.5">• 控制感受與意識的「腦島」較常人更活躍</text>
+              <text x="110" y="106" fill="#0D9488" font-size="12.5" font-weight="700">• 雙面性：思考深刻具價值，但也易因反覆權衡顯得猶豫</text>
+
+              <rect x="494" y="16" width="448" height="118" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
+              <circle cx="540" cy="75" r="28" fill="#D97706"/>
+              <text x="540" y="84" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="800">O</text>
+              <text x="586" y="54" fill="#92400E" font-size="16" font-weight="800">易受到過度刺激（Overstimulation）</text>
+              <text x="586" y="82" fill="#334155" font-size="12.5">• 三大來源：社交嘈雜、聲光氣味環境、爭吵緊張氛圍</text>
+              <text x="586" y="106" fill="#B45309" font-size="12.5" font-weight="700">• 長期缺少防護易引發焦慮與逃避，反之可充分享受美妙</text>
+
+              <rect x="18" y="148" width="448" height="118" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <circle cx="64" cy="207" r="28" fill="#0D9488"/>
+              <text x="64" y="216" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="800">E</text>
+              <text x="110" y="186" fill="#0F766E" font-size="16" font-weight="800">情緒反應強烈或移情（Empathy）</text>
+              <text x="110" y="214" fill="#334155" font-size="12.5">• 無論喜悅或悲傷體驗都比常人更強烈，易被他人情緒感染</text>
+              <text x="110" y="238" fill="#0F766E" font-size="12.5" font-weight="700">• 克服人生重大困境時，需要比常人更長的消化復原期</text>
+
+              <rect x="494" y="148" width="448" height="118" rx="12" fill="#F8FAFC" stroke="#1E425E" stroke-width="2.2"/>
+              <circle cx="540" cy="207" r="28" fill="#1E425E"/>
+              <text x="540" y="216" text-anchor="middle" fill="#FFFFFF" font-size="24" font-weight="800">S</text>
+              <text x="586" y="186" fill="#0F2027" font-size="16" font-weight="800">感知微妙刺激（Subtle Awareness）</text>
+              <text x="586" y="214" fill="#334155" font-size="12.5">• 敏銳覺察肢體語言、微表情、語氣與光影細節</text>
+              <text x="586" y="238" fill="#1E425E" font-size="12.5" font-weight="700">• 非感官器官特異，而是大腦深度處理細微訊號的能力</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>學術名稱：</strong>「感覺加工過敏」，屬穩定持久特質。</div>
+            <div class="takeaway-item amber"><strong>過載雷區：</strong>同時疊加社交＋噪音＋緊張最易當機。</div>
+            <div class="takeaway-item"><strong>自我定位：</strong>對應 DOES，幫自己設計專屬使用手冊。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch1.4（照原書圖 1-3 重繪）</span><span>Slide 5 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 6: Ch1.5 五種類型花瓣環 (SVG 5 — 照圖1-4重繪) -->
+      <section class="slide"
+        data-conclusion="高敏感者依艾莉森·萊夫科維茨分類呈現 5 種不同風格（多為混合型），且約 30% 會主動尋求高感官刺激。"
+        data-detail="照原書圖 1-4 五環放射圖重繪：中央核心向外放射五個環——情感型（高共情防吸血鬼）、想象型（文藝創作別脫離現實）、智力型（追問真理須限資訊量）、運動型（能量旺須察身體極限）、感官型（愛美食藝術須設暫停防成癮）。"
+        data-transition="認清自己的敏感風格後，第二章照原書圖 2-1 揭示這份特質如何轉化為稀缺天賦。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 01 · 照原書圖 1-4 重繪｜高敏感人群 5 種類型花瓣圖（SVG 5/16）</div>
+          <h2 class="slide-action-title">同樣高敏感卻有 5 種不同風格：辨識自身組合，才能精準對症照顧神經系統</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖1-4重繪高敏感人群五種類型花瓣環">
+              <!-- Center Ring faithful to page018_img001.jpeg -->
+              <circle cx="310" cy="148" r="46" fill="#0F2027" stroke="#0D9488" stroke-width="5"/>
+              <text x="310" y="144" text-anchor="middle" fill="#5EEAD4" font-size="13" font-weight="800">高敏感</text>
+              <text x="310" y="162" text-anchor="middle" fill="#FFFFFF" font-size="11.5">5 種風格</text>
+
+              <!-- 5 Petal Rings -->
+              <circle cx="310" cy="52" r="42" fill="#F0FDFA" stroke="#0D9488" stroke-width="5"/>
+              <text x="310" y="57" text-anchor="middle" fill="#0F766E" font-size="14" font-weight="800">情感型</text>
+
+              <circle cx="408" cy="116" r="42" fill="#F8FAFC" stroke="#1E425E" stroke-width="5"/>
+              <text x="408" y="121" text-anchor="middle" fill="#0F2027" font-size="14" font-weight="800">想象型</text>
+
+              <circle cx="372" cy="228" r="42" fill="#F8FAFC" stroke="#334155" stroke-width="5"/>
+              <text x="372" y="233" text-anchor="middle" fill="#0F2027" font-size="14" font-weight="800">智力型</text>
+
+              <circle cx="248" cy="228" r="42" fill="#FFFBEB" stroke="#D97706" stroke-width="5"/>
+              <text x="248" y="233" text-anchor="middle" fill="#92400E" font-size="14" font-weight="800">運動型</text>
+
+              <circle cx="212" cy="116" r="42" fill="#F0FDFA" stroke="#64748B" stroke-width="5"/>
+              <text x="212" y="121" text-anchor="middle" fill="#334155" font-size="14" font-weight="800">感官型</text>
+
+              <!-- Right Strategy Table -->
+              <rect x="498" y="16" width="444" height="252" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.8"/>
+              <text x="720" y="44" text-anchor="middle" fill="#0F2027" font-size="14.5" font-weight="800">五型核心特徵與專屬防過載處方</text>
+              <text x="520" y="76" fill="#0F766E" font-size="12.5" font-weight="700">① 情感型：</text><text x="596" y="76" fill="#334155" font-size="12.5">極度共情 → 設界限、遠離情感吸血鬼</text>
+              <text x="520" y="112" fill="#1E425E" font-size="12.5" font-weight="700">② 想象型：</text><text x="596" y="112" fill="#334155" font-size="12.5">富文藝夢境 → 避免過度沉溺忽略現實</text>
+              <text x="520" y="148" fill="#0F2027" font-size="12.5" font-weight="700">③ 智力型：</text><text x="596" y="148" fill="#334155" font-size="12.5">善追問真理 → 嚴格限制資訊輸入時長</text>
+              <text x="520" y="184" fill="#B45309" font-size="12.5" font-weight="700">④ 運動型：</text><text x="596" y="184" fill="#334155" font-size="12.5">愛劇烈刺激 → 覺察身體負荷、適時休息</text>
+              <text x="520" y="220" fill="#475569" font-size="12.5" font-weight="700">⑤ 感官型：</text><text x="596" y="220" fill="#334155" font-size="12.5">迷戀音樂美食 → 設感官暫停、警惕成癮</text>
+              <rect x="520" y="236" width="400" height="24" rx="6" fill="#FEF3C7"/>
+              <text x="720" y="252" text-anchor="middle" fill="#92400E" font-size="11.5" font-weight="700">註：多數人為混合型，且約 30% 會主動尋求高感官新奇體驗</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>混合常態：</strong>你可能同時是「情感＋智力」混合型。</div>
+            <div class="takeaway-item amber"><strong>破除刻板：</strong>高敏感不等於只愛靜坐，也有運動型！</div>
+            <div class="takeaway-item"><strong>精準降噪：</strong>依自己的類型選擇最有效的充電法。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch1.5（照原書圖 1-4 重繪）</span><span>Slide 6 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 7: Ch2 洞察力三樹冠與天賦 (SVG 6 — 照圖2-1重繪) -->
+      <section class="slide"
+        data-conclusion="當你正確理解並接納高敏感，細膩觸角將開出「觀察力、分析判斷能力、想象力」三大洞察樹冠與深度關係天賦。"
+        data-detail="照原書圖 2-1「洞察力的 3 個部分」樹冠圖重繪：觀察力（覺人所未覺、發現細微資訊）、分析判斷能力（甄別真假、追溯本質結論）、想象力（基於新資訊進行邏輯推演）。輔以榮格與伊爾斯·桑德天賦論述。"
+        data-transition="看見天賦後，第三章照原書圖 3-1～3-5 打造五感降噪與輕斷網防火牆。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 02 · 照原書圖 2-1 重繪｜洞察力三樹冠與天賦轉化（SVG 6/16）</div>
+          <h2 class="slide-action-title">高敏感是未被打開的禮物：觀察力、分析判斷與想象力共築稀缺洞察與共情天賦</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖2-1重繪洞察力三樹冠圖">
+              <!-- Tree Trunk faithful to page033_img001.jpeg -->
+              <path d="M 190 258 L 204 162 L 154 134 L 164 126 L 206 148 L 210 112 L 224 112 L 228 150 L 266 130 L 274 140 L 230 166 L 242 258 Z" fill="#475569"/>
+              <!-- 3 Canopies -->
+              <circle cx="216" cy="76" r="56" fill="#0F2027" opacity="0.92"/>
+              <text x="216" y="72" text-anchor="middle" fill="#FFFFFF" font-size="14" font-weight="800">分析判斷</text>
+              <text x="216" y="92" text-anchor="middle" fill="#5EEAD4" font-size="14" font-weight="800">能力</text>
+
+              <circle cx="128" cy="144" r="48" fill="#0D9488" opacity="0.9"/>
+              <text x="128" y="150" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">觀察力</text>
+
+              <circle cx="292" cy="148" r="42" fill="#D97706" opacity="0.92"/>
+              <text x="292" y="154" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">想象力</text>
+
+              <!-- Right Descriptions faithful to page033_img001.jpeg -->
+              <rect x="386" y="18" width="554" height="68" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="1.8"/>
+              <rect x="400" y="34" width="94" height="34" rx="6" fill="#0D9488"/>
+              <text x="447" y="56" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">觀察力</text>
+              <text x="510" y="46" fill="#0F2027" font-size="12.5" font-weight="700">覺他人所未覺，見他人所未見</text>
+              <text x="510" y="68" fill="#475569" font-size="12">在別人忽略的細微處發現資訊，提供準確全面保障。</text>
+
+              <rect x="386" y="100" width="554" height="76" rx="10" fill="#F8FAFC" stroke="#163042" stroke-width="1.8"/>
+              <rect x="400" y="118" width="94" height="40" rx="6" fill="#163042"/>
+              <text x="447" y="136" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="800">分析判斷</text>
+              <text x="447" y="152" text-anchor="middle" fill="#5EEAD4" font-size="11" font-weight="700">能力</text>
+              <text x="510" y="130" fill="#0F2027" font-size="12.5" font-weight="700">甄別篩選真假，挖掘潛在規律</text>
+              <text x="510" y="154" fill="#475569" font-size="12">透過表面資訊追溯原因與原理，得出本質性結論。</text>
+
+              <rect x="386" y="190" width="554" height="68" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="1.8"/>
+              <rect x="400" y="206" width="94" height="34" rx="6" fill="#D97706"/>
+              <text x="447" y="228" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">想象力</text>
+              <text x="510" y="218" fill="#0F2027" font-size="12.5" font-weight="700">以觀察與分析的新資訊為基礎</text>
+              <text x="510" y="240" fill="#475569" font-size="12">進行前瞻性邏輯推演與創造性直覺連結（Ch2.5–2.6）。</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>榮格肯定：</strong>高度敏感極大豐富人格，僅在異常刺激轉劣。</div>
+            <div class="takeaway-item amber"><strong>直抵人心：</strong>共情是建立深度信任的萬能鑰匙（Ch2.3）。</div>
+            <div class="takeaway-item"><strong>為深度留白：</strong>撇開膚淺社交，經營高品質摯友（Ch2.7）。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch2.1–2.7（照原書圖 2-1 重繪）</span><span>Slide 7 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 8: Ch3 五感減載與數位防火牆 (SVG 7 — 照圖3-1~3-5整合重繪) -->
+      <section class="slide"
+        data-conclusion="高敏感者防感官過載須雙軌並進：外部落實「輕斷網＋精簡 App」，物理落實原書「視覺與五感減載樹」。"
+        data-detail="照原書圖 3-1（視覺：戴眼罩、拉窗簾遮電源光、調低燈光／開小燈、臥室留空床不放雜物）與圖 3-2~3-5（聽覺降噪耳機、觸嗅味覺減刺激）整合重繪，並結合 Ch3.1–3.7 關閉朋友圈與立刻抽離原則。"
+        data-transition="擋住外部感官轟炸後，第四章照原書圖 4-1 教你用「3P 調適法」停止完美主義與內部消耗。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 03 · 照原書圖 3-1～3-5 重繪｜五感減載與數位防火牆（SVG 7/16）</div>
+          <h2 class="slide-action-title">主動屏蔽無效資訊並啟動「五感減載樹」，在感官過載瞬間立刻抽離恢復</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖3-1重繪視覺減載樹與五感防火牆">
+              <!-- Left: Visual Reduction Tree faithful to page054_img001.jpeg -->
+              <rect x="16" y="14" width="522" height="252" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <text x="277" y="40" text-anchor="middle" fill="#0F2027" font-size="14" font-weight="800">原書圖 3-1 重繪：減少視覺刺激方法樹</text>
+
+              <rect x="30" y="122" width="76" height="48" rx="8" fill="#0F2027"/>
+              <text x="68" y="151" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">視覺</text>
+
+              <path d="M 106 134 Q 134 74 156 74" fill="none" stroke="#0D9488" stroke-width="2"/>
+              <path d="M 106 142 L 156 122" fill="none" stroke="#0D9488" stroke-width="2"/>
+              <path d="M 106 150 L 156 176" fill="none" stroke="#0D9488" stroke-width="2"/>
+              <path d="M 106 158 Q 134 232 156 232" fill="none" stroke="#0D9488" stroke-width="2"/>
+
+              <rect x="156" y="56" width="128" height="34" rx="6" fill="#F0FDFA" stroke="#0D9488"/>
+              <text x="220" y="78" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="700">佩戴眼罩</text>
+
+              <rect x="156" y="104" width="128" height="34" rx="6" fill="#F0FDFA" stroke="#0D9488"/>
+              <text x="220" y="126" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="700">遮擋光源</text>
+              <line x1="284" y1="121" x2="314" y2="108" stroke="#64748B"/><line x1="284" y1="121" x2="314" y2="134" stroke="#64748B"/>
+              <rect x="314" y="94" width="206" height="24" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+              <text x="417" y="110" text-anchor="middle" fill="#334155" font-size="11.5">拉上窗簾・遮擋電源鍵微光</text>
+
+              <rect x="156" y="158" width="128" height="34" rx="6" fill="#F0FDFA" stroke="#0D9488"/>
+              <text x="220" y="180" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="700">調節燈光亮度</text>
+              <line x1="284" y1="175" x2="314" y2="175" stroke="#64748B"/>
+              <rect x="314" y="158" width="206" height="34" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+              <text x="417" y="179" text-anchor="middle" fill="#334155" font-size="11.5">只開小燈・調低亮度・使用蠟燭</text>
+
+              <rect x="156" y="214" width="128" height="34" rx="6" fill="#F0FDFA" stroke="#0D9488"/>
+              <text x="220" y="236" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="700">減少物品</text>
+              <line x1="284" y1="231" x2="314" y2="231" stroke="#64748B"/>
+              <rect x="314" y="214" width="206" height="34" rx="5" fill="#F8FAFC" stroke="#CBD5E1"/>
+              <text x="417" y="235" text-anchor="middle" fill="#334155" font-size="11.5">臥室留有空間・床不放雜物</text>
+
+              <!-- Right: Other 4 Senses + Digital Shield -->
+              <rect x="556" y="14" width="388" height="118" rx="12" fill="#0F2027"/>
+              <text x="750" y="42" text-anchor="middle" fill="#5EEAD4" font-size="14" font-weight="800">數位減噪防火牆（Ch3.1–3.5）</text>
+              <text x="580" y="70" fill="#FFFFFF" font-size="12">• 關掉非必要群組通知與朋友圈比較</text>
+              <text x="580" y="92" fill="#FFFFFF" font-size="12">• 限制負面社會新聞與精簡手機 App</text>
+              <text x="580" y="114" fill="#FCD34D" font-size="12" font-weight="700">• 每日／每週固定「輕斷網窗口期」</text>
+
+              <rect x="556" y="146" width="388" height="120" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <text x="750" y="174" text-anchor="middle" fill="#B45309" font-size="14" font-weight="800">聽／觸／嗅／味覺減載（圖 3-2～3-5）</text>
+              <text x="580" y="200" fill="#334155" font-size="12">• 聽覺：隨身攜帶「降噪耳機」隔絕嘈雜</text>
+              <text x="580" y="222" fill="#334155" font-size="12">• 觸嗅味：穿柔順衣物、遠離刺鼻氣味與過量咖啡因</text>
+              <text x="580" y="246" fill="#B45309" font-size="12" font-weight="700">• 鐵律：身體出現憋悶煩躁時，立刻抽離現場！</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>降噪神器：</strong>通勤與開放辦公必備降噪耳機（Ch3.6）。</div>
+            <div class="takeaway-item amber"><strong>快速復原：</strong>昏暗安靜獨處＋平躺深呼吸最有效（Ch3.8）。</div>
+            <div class="takeaway-item"><strong>不失友誼：</strong>關閉朋友圈並不會讓你失去真正的朋友。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch3.1–3.8（照原書圖 3-1～3-5 整合重繪）</span><span>Slide 8 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 9: Ch4 3P 調適法 (SVG 8 — 照圖4-1重繪) -->
+      <section class="slide"
+        data-conclusion="明明什麼都沒幹卻精疲力竭，主因是排斥高敏感與完美主義；運用原書「3P 調適法」打破自我苛責與災難化思維。"
+        data-detail="照原書圖 4-1「3P 調試法」三等分圓環重繪：Permission（允許自己不完美與什麼都不做）、Positive（積極看見微小進展與優點）、Perspective（拉遠視角中斷災難化消極推演）。"
+        data-transition="卸下對自己的苛刻評判後，第五章照原書圖 5-1 魚骨圖剖析高敏感者情緒反應劇烈的六大成因。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 04 · 照原書圖 4-1 重繪｜3P 調適法破除完美主義內耗（SVG 8/16）</div>
+          <h2 class="slide-action-title">消耗你的是對敏感的排斥與完美主義：用「3P 調適法」允許留白、中斷災難化</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖4-1重繪3P調適法三等分圓環">
+              <!-- 3-Sector Donut faithful to page069_img001.jpeg -->
+              <g transform="translate(260,142)">
+                <!-- Permission (Top-Left) -->
+                <path d="M 0,-112 A 112,112 0 0,0 -97,56 L -48,28 A 56,56 0 0,1 0,-56 Z" fill="#163042"/>
+                <!-- Positive (Top-Right) -->
+                <path d="M 0,-112 A 112,112 0 0,1 97,56 L 48,28 A 56,56 0 0,0 0,-56 Z" fill="#0D9488"/>
+                <!-- Perspective (Bottom) -->
+                <path d="M 97,56 A 112,112 0 0,1 -97,56 L -48,28 A 56,56 0 0,0 48,28 Z" fill="#D97706"/>
+                <circle cx="0" cy="0" r="54" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+                <text x="0" y="6" text-anchor="middle" fill="#0F2027" font-size="16" font-weight="800">3P 調適法</text>
+
+                <text x="-60" y="-26" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" transform="rotate(-48 -60 -26)">Permission</text>
+                <text x="60" y="-26" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" transform="rotate(48 60 -26)">Positive</text>
+                <text x="0" y="88" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="800">Perspective</text>
+
+                <text x="-138" y="-34" text-anchor="middle" fill="#163042" font-size="15" font-weight="800">允許</text>
+                <text x="138" y="-34" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">積極</text>
+                <text x="0" y="132" text-anchor="middle" fill="#B45309" font-size="15" font-weight="800">視角切換</text>
+              </g>
+
+              <!-- Right 3 Action Cards -->
+              <rect x="468" y="18" width="472" height="74" rx="10" fill="#F8FAFC" stroke="#163042" stroke-width="2"/>
+              <text x="490" y="44" fill="#163042" font-size="14" font-weight="800">P1 · Permission（允許）</text>
+              <text x="490" y="70" fill="#334155" font-size="12.5">允許自己犯錯、允許高敏感存在，並每天留白「什麼也不做」（Ch4.5）。</text>
+
+              <rect x="468" y="104" width="472" height="74" rx="10" fill="#F0FDFA" stroke="#0D9488" stroke-width="2"/>
+              <text x="490" y="130" fill="#0F766E" font-size="14" font-weight="800">P2 · Positive（積極）</text>
+              <text x="490" y="156" fill="#334155" font-size="12.5">停止用苛刻標準評判自己，把焦點轉向已完成與微小進步（Ch4.4, 4.6）。</text>
+
+              <rect x="468" y="190" width="472" height="74" rx="10" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <text x="490" y="216" fill="#B45309" font-size="14" font-weight="800">P3 · Perspective（視角）</text>
+              <text x="490" y="242" fill="#334155" font-size="12.5">災難化思維出現時拉遠視角，中斷「小失誤→世界末日」的消極推演（Ch4.7）。</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>停止遮掩：</strong>不再拼命偽裝鈍感，立刻省下大量電量。</div>
+            <div class="takeaway-item amber"><strong>完美陷阱：</strong>你心心念念的完美，正在吞噬你的自信。</div>
+            <div class="takeaway-item"><strong>合法放空：</strong>無罪惡感地休息，是高敏感的剛性需求。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch4.1–4.7（照原書圖 4-1 重繪）</span><span>Slide 9 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 10: Ch5.1 情緒反應強烈魚骨圖 (SVG 9 — 照圖5-1重繪) -->
+      <section class="slide"
+        data-conclusion="高敏感者之所以情緒反應強烈，是「外部線索觸發 → 展開負面聯想 → 過度自我懷疑」六根因果魚骨疊加的結果。"
+        data-detail="照原書圖 5-1 魚骨圖精準重繪：上三骨（反應過度：氛圍壓抑 → 深度思考：公司出事了？ → 過度內省：我算有創意嗎？）；下三骨（情緒敏感：老闆臉色難看 → 多思多慮：客戶投訴／財務危機／裁員？ → 自我懷疑：老闆認可我嗎？）共同匯聚為「強烈的情緒反應」。"
+        data-transition="看見情緒風暴的成因後，下一頁拆解為何「越想擺脫負面情緒，反而越糟」。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 05 · 照原書圖 5-1 重繪｜高敏感情緒反應強烈魚骨圖（SVG 9/16）</div>
+          <h2 class="slide-action-title">為何一點小事就情緒潰堤？六根因果魚骨將外部微訊號放大為自我懷疑風暴</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖5-1重繪高敏感者情緒反應強烈魚骨圖">
+              <defs><marker id="fbArr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,1 L9,5 L0,9 Z" fill="#0F2027"/></marker></defs>
+              <!-- Main Spine faithful to page080_img001.jpeg -->
+              <line x1="36" y1="142" x2="764" y2="142" stroke="#0F2027" stroke-width="5" marker-end="url(#fbArr)"/>
+              <rect x="774" y="110" width="170" height="64" rx="10" fill="#DC2626"/>
+              <text x="859" y="138" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="800">強烈的情緒反應</text>
+              <text x="859" y="160" text-anchor="middle" fill="#FEE2E2" font-size="11">焦慮・自責・崩潰</text>
+
+              <!-- Upper 3 Bones -->
+              <line x1="210" y1="42" x2="290" y2="142" stroke="#1E425E" stroke-width="2.5"/>
+              <rect x="132" y="12" width="120" height="28" rx="6" fill="#163042"/>
+              <text x="192" y="31" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">反應過度</text>
+              <rect x="44" y="54" width="154" height="58" rx="14" fill="#F8FAFC" stroke="#94A3B8"/>
+              <text x="121" y="76" text-anchor="middle" fill="#0F2027" font-size="11.5" font-weight="700">外部環境</text>
+              <text x="121" y="98" text-anchor="middle" fill="#475569" font-size="11">「今天氛圍好壓抑」</text>
+
+              <line x1="430" y1="42" x2="510" y2="142" stroke="#1E425E" stroke-width="2.5"/>
+              <rect x="352" y="12" width="120" height="28" rx="6" fill="#163042"/>
+              <text x="412" y="31" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">深度思考</text>
+              <rect x="278" y="54" width="146" height="58" rx="14" fill="#F8FAFC" stroke="#94A3B8"/>
+              <text x="351" y="76" text-anchor="middle" fill="#0F2027" font-size="11.5" font-weight="700">展開聯想</text>
+              <text x="351" y="98" text-anchor="middle" fill="#475569" font-size="11">「公司出事了？」</text>
+
+              <line x1="646" y1="42" x2="726" y2="142" stroke="#1E425E" stroke-width="2.5"/>
+              <rect x="568" y="12" width="120" height="28" rx="6" fill="#163042"/>
+              <text x="628" y="31" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">過度內省</text>
+              <rect x="498" y="54" width="146" height="58" rx="14" fill="#F8FAFC" stroke="#94A3B8"/>
+              <text x="571" y="76" text-anchor="middle" fill="#0F2027" font-size="11.5" font-weight="700">自我反思</text>
+              <text x="571" y="98" text-anchor="middle" fill="#475569" font-size="11">「我算夠優秀嗎？」</text>
+
+              <!-- Lower 3 Bones -->
+              <line x1="210" y1="242" x2="290" y2="142" stroke="#D97706" stroke-width="2.5"/>
+              <rect x="132" y="244" width="120" height="28" rx="6" fill="#D97706"/>
+              <text x="192" y="263" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">情緒敏感</text>
+              <rect x="44" y="172" width="154" height="58" rx="14" fill="#FFFBEB" stroke="#F59E0B"/>
+              <text x="121" y="194" text-anchor="middle" fill="#92400E" font-size="11.5" font-weight="700">他人情緒</text>
+              <text x="121" y="216" text-anchor="middle" fill="#78350F" font-size="11">「老闆臉色很難看」</text>
+
+              <line x1="430" y1="242" x2="510" y2="142" stroke="#D97706" stroke-width="2.5"/>
+              <rect x="352" y="244" width="120" height="28" rx="6" fill="#D97706"/>
+              <text x="412" y="263" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">多思多慮</text>
+              <rect x="270" y="168" width="160" height="66" rx="14" fill="#FFFBEB" stroke="#F59E0B"/>
+              <text x="350" y="187" text-anchor="middle" fill="#92400E" font-size="11" font-weight="700">展開聯想</text>
+              <text x="350" y="205" text-anchor="middle" fill="#78350F" font-size="10.5">「客戶投訴？財務危機？」</text>
+              <text x="350" y="222" text-anchor="middle" fill="#78350F" font-size="10.5">「公司要裁員優化？」</text>
+
+              <line x1="646" y1="242" x2="726" y2="142" stroke="#D97706" stroke-width="2.5"/>
+              <rect x="568" y="244" width="120" height="28" rx="6" fill="#D97706"/>
+              <text x="628" y="263" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">自我懷疑</text>
+              <rect x="498" y="172" width="146" height="58" rx="14" fill="#FFFBEB" stroke="#F59E0B"/>
+              <text x="571" y="194" text-anchor="middle" fill="#92400E" font-size="11.5" font-weight="700">自我反思</text>
+              <text x="571" y="216" text-anchor="middle" fill="#78350F" font-size="11">「老闆認可我嗎？」</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>斬斷中段：</strong>在「展開聯想」階段就要查證事實。</div>
+            <div class="takeaway-item amber"><strong>大腦三層（圖5-2）：</strong>先安撫情緒腦，再啟動理性皮質。</div>
+            <div class="takeaway-item"><strong>別對號入座：</strong>別人的壞臉色多半與你無關。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch5.1（照原書圖 5-1 魚骨圖精準重繪）</span><span>Slide 10 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 11: Ch5.2–5.4 消極情緒循環 vs 情緒信使 (SVG 10 — 對應圖5-3) -->
+      <section class="slide"
+        data-conclusion="越想用力消滅消極情緒，反而會啟動「抗拒→放大→自責」的惡性循環；把情緒當作信使並與自我分離才能解套。"
+        data-detail="對應原書圖 5-3 重繪：消極情緒升起時，高敏感者若評斷「我不該這樣」並強行壓抑，反而加劇焦慮與無力感。正確做法是記住「你的情緒無法定義你，你只是在體驗它」，讀懂信使傳遞的需求。"
+        data-transition="接納情緒信使之後，下一頁照原書圖 5-4 與圖 5-5 實戰演練經典「情緒 ABC 理論」。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 05 · 對應原書圖 5-3 重繪｜消極情緒惡性循環 vs 信使模式（SVG 10/16）</div>
+          <h2 class="slide-action-title">越想擺脫消極情緒感覺越糟：承認「情緒只是信使、無法定義你」即可打破循環</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="消極情緒惡性循環對照情緒信使模式圖">
+              <!-- Left Loop -->
+              <rect x="20" y="16" width="440" height="248" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+              <text x="240" y="46" text-anchor="middle" fill="#B91C1C" font-size="15" font-weight="800">✕ 消極情緒惡性循環（越壓越爆）</text>
+              <circle cx="240" cy="154" r="76" fill="none" stroke="#DC2626" stroke-width="3" stroke-dasharray="6 4"/>
+              <rect x="172" y="64" width="136" height="32" rx="8" fill="#DC2626"/>
+              <text x="240" y="85" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">① 觸發負面情緒</text>
+              <rect x="302" y="138" width="136" height="32" rx="8" fill="#B91C1C"/>
+              <text x="370" y="159" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">② 排斥壓抑抗拒</text>
+              <rect x="172" y="216" width="136" height="32" rx="8" fill="#991B1B"/>
+              <text x="240" y="237" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">③ 情緒反彈放大</text>
+              <rect x="42" y="138" width="136" height="32" rx="8" fill="#7F1D1D"/>
+              <text x="110" y="159" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">④ 自責「我真糟」</text>
+
+              <!-- Right Messenger Flow -->
+              <rect x="500" y="16" width="440" height="248" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <text x="720" y="46" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">✓ 情緒信使三步解套（Ch5.2–5.4）</text>
+              <rect x="530" y="68" width="380" height="48" rx="8" fill="#FFFFFF" stroke="#0D9488"/>
+              <text x="720" y="90" text-anchor="middle" fill="#0F766E" font-size="13" font-weight="800">Step 1 · 命名而不評斷</text>
+              <text x="720" y="108" text-anchor="middle" fill="#475569" font-size="11.5">把「我很脆弱」改為「我正體驗到焦慮」（抽離自我）</text>
+
+              <rect x="530" y="132" width="380" height="48" rx="8" fill="#FFFFFF" stroke="#0D9488"/>
+              <text x="720" y="154" text-anchor="middle" fill="#0F766E" font-size="13" font-weight="800">Step 2 · 讀懂信使訊息</text>
+              <text x="720" y="172" text-anchor="middle" fill="#475569" font-size="11.5">憤怒＝界限被侵犯；恐懼＝提醒準備；悲傷＝需要安慰</text>
+
+              <rect x="530" y="196" width="380" height="48" rx="8" fill="#CCFBF1" stroke="#0D9488"/>
+              <text x="720" y="218" text-anchor="middle" fill="#115E59" font-size="13" font-weight="800">Step 3 · 用同情替代自責（Ch5.6）</text>
+              <text x="720" y="236" text-anchor="middle" fill="#115E59" font-size="11.5">找出觸發點，以駕馭取代逃避恐懼（Ch5.7）</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>雲朵比喻：</strong>你是天空，情緒只是飄過的雲，無法定義你。</div>
+            <div class="takeaway-item amber"><strong>反彈效應：</strong>強逼自己「不要想」，大腦反而想得更用力。</div>
+            <div class="takeaway-item"><strong>信使價值：</strong>每份情緒都在守護你的需求與安全界限。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch5.2–5.4、5.6–5.7（對應原書圖 5-3）</span><span>Slide 11 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 12: Ch5.5 情緒 ABC 理論與 Nina 案例 (SVG 11 — 照圖5-4 & 圖5-5重繪) -->
+      <section class="slide"
+        data-conclusion="決定情緒與行為結果（C）的不是誘發事件（A），而是你的信念（B）；改變信念即可徹底扭轉內耗與逃避。"
+        data-detail="照原書圖 5-4 與圖 5-5 重繪：以新手諮詢師 Nina 受邀主持線上社群活動（A）為例，舊信念「我做不到」（B1）導致迴避退縮（C1）；改寫信念為「每個人都會緊張，我可以試試」（B2）後，成功積極應對挑戰（C2）。"
+        data-transition="掌握情緒 ABC 武器後，第六章進入高敏感者在群體中最常遭遇的關卡——社交焦慮。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 05 · 照原書圖 5-4 &amp; 圖 5-5 重繪｜情緒 ABC 與信念改寫（SVG 11/16）</div>
+          <h2 class="slide-action-title">事件 A 難以改變，但改寫信念 B 就能扭轉情緒與行為結果 C（Nina 實戰對照）</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖5-4與5-5重繪情緒ABC理論與Nina案例">
+              <!-- Top Principle Banner (Fig 5-4) -->
+              <rect x="20" y="14" width="920" height="58" rx="10" fill="#0F2027"/>
+              <text x="150" y="49" text-anchor="middle" fill="#5EEAD4" font-size="14" font-weight="800">情緒 ABC 理論</text>
+              <text x="410" y="49" text-anchor="middle" fill="#FCA5A5" font-size="12.5" font-weight="700">✕ 不是誘發事件(A)決定結果(C)</text>
+              <text x="745" y="49" text-anchor="middle" fill="#FCD34D" font-size="12.5" font-weight="800">✓ 對事件的看法/信念(B)決定情緒與行為(C)</text>
+
+              <!-- Nina Diagram faithful to page091_img001.jpeg -->
+              <rect x="26" y="96" width="186" height="82" rx="12" fill="#F8FAFC" stroke="#163042" stroke-width="2.5"/>
+              <text x="119" y="132" text-anchor="middle" fill="#0F2027" font-size="30" font-weight="800">A</text>
+              <text x="119" y="162" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">做線上社群活動</text>
+
+              <!-- Upper Path: Old B -> C -->
+              <line x1="212" y1="130" x2="296" y2="130" stroke="#DC2626" stroke-width="3"/>
+              <polygon points="296,124 308,130 296,136" fill="#DC2626"/>
+              <rect x="312" y="88" width="248" height="78" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+              <text x="436" y="122" text-anchor="middle" fill="#B91C1C" font-size="26" font-weight="800">B1</text>
+              <text x="436" y="150" text-anchor="middle" fill="#7F1D1D" font-size="13" font-weight="700">「我做不到、會搞砸」</text>
+
+              <line x1="560" y1="130" x2="646" y2="130" stroke="#DC2626" stroke-width="3"/>
+              <polygon points="646,124 658,130 646,136" fill="#DC2626"/>
+              <rect x="662" y="88" width="274" height="78" rx="12" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+              <text x="799" y="122" text-anchor="middle" fill="#991B1B" font-size="26" font-weight="800">C1</text>
+              <text x="799" y="150" text-anchor="middle" fill="#7F1D1D" font-size="13" font-weight="700">恐懼、自我懷疑 → 迴避退縮</text>
+
+              <!-- Lower Path: Reframed B -> C -->
+              <path d="M 119 178 L 119 224 L 296 224" fill="none" stroke="#0D9488" stroke-width="3"/>
+              <polygon points="296,218 308,224 296,230" fill="#0D9488"/>
+              <text x="206" y="214" text-anchor="middle" fill="#0F766E" font-size="12.5" font-weight="800">改變信念</text>
+
+              <rect x="312" y="182" width="248" height="84" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.5"/>
+              <text x="436" y="214" text-anchor="middle" fill="#0F766E" font-size="26" font-weight="800">B2</text>
+              <text x="436" y="238" text-anchor="middle" fill="#115E59" font-size="12.5" font-weight="700">「每個人都會緊張，我可以試試」</text>
+              <text x="436" y="256" text-anchor="middle" fill="#0D9488" font-size="11">多做準備・不完美也是學習</text>
+
+              <line x1="560" y1="224" x2="646" y2="224" stroke="#0D9488" stroke-width="3"/>
+              <polygon points="646,218 658,224 646,230" fill="#0D9488"/>
+              <rect x="662" y="182" width="274" height="84" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.5"/>
+              <text x="799" y="214" text-anchor="middle" fill="#0F766E" font-size="26" font-weight="800">C2</text>
+              <text x="799" y="242" text-anchor="middle" fill="#115E59" font-size="13" font-weight="800">恐懼下降 → 積極應對挑戰</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>警惕慣性：</strong>「我不行」「一定會失敗」多屬自動化舊信念。</div>
+            <div class="takeaway-item amber"><strong>認知檢驗（圖5-6）：</strong>區分客觀事實與大腦主觀詮釋。</div>
+            <div class="takeaway-item"><strong>家庭練習：</strong>情緒上頭時一起寫下 A、B、C 三格。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch5.5（照原書圖 5-4 與圖 5-5 重繪）</span><span>Slide 12 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 13: Ch6 上 社交焦慮 vs 社恐 (SVG 12) -->
+      <section class="slide"
+        data-conclusion="高敏感者在人群中緊張多屬「社交焦慮」而非「社恐」；理解生物與環境誘因並破除聚光燈效應，就能大幅鬆綁。"
+        data-detail="Ch6.1 對比：對方露出微笑時高敏感者會放鬆，而社恐患者即使對方微笑仍無法自控地恐懼發抖。Ch6.3 引吉莉恩·巴特勒《無壓力社交》解析誘因；Ch6.4 提醒別高估自己對他人的真實影響。"
+        data-transition="辨明社交焦慮後，下一頁用行為實驗圖拆解如何「放棄安全行為、把注意力移向外部」。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 06 · 社交焦慮解析（上）｜社交焦慮 vs 社恐對比圖（SVG 12/16）</div>
+          <h2 class="slide-action-title">高敏感社交焦慮不等於社恐，別被聚光燈效應高估了自己對他人的影響</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高敏感社交焦慮與社交恐懼症對比圖">
+              <rect x="20" y="18" width="440" height="162" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <text x="240" y="48" text-anchor="middle" fill="#0F766E" font-size="15.5" font-weight="800">高敏感社交焦慮（正常情緒反應）</text>
+              <text x="48" y="80" fill="#334155" font-size="12.5">• 觸發情境：突然來語音通話、被例會點名</text>
+              <text x="48" y="106" fill="#334155" font-size="12.5">• 關鍵檢驗：若對方鬆眉微笑 → 立刻感到放鬆愉悅</text>
+              <text x="48" y="134" fill="#0D9488" font-size="12.5" font-weight="700">✓ 可透過認知調整與行為練習顯著改善</text>
+
+              <rect x="500" y="18" width="440" height="162" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+              <text x="720" y="48" text-anchor="middle" fill="#B91C1C" font-size="15.5" font-weight="800">社交恐懼症 / 社恐（心理障礙）</text>
+              <text x="528" y="80" fill="#334155" font-size="12.5">• 觸發特性：無差別觸發、無法自控、極力迴避</text>
+              <text x="528" y="106" fill="#334155" font-size="12.5">• 生理反應：發抖、心跳加速、喘不過氣、噁心</text>
+              <text x="528" y="134" fill="#B91C1C" font-size="12.5" font-weight="700">✕ 即使對方友善微笑，仍高度焦慮不安</text>
+
+              <rect x="20" y="196" width="920" height="68" rx="10" fill="#0F2027"/>
+              <text x="480" y="222" text-anchor="middle" fill="#FCD34D" font-size="13.5" font-weight="800">誘發社交焦慮關鍵根源（吉莉恩·巴特勒《無壓力社交》）</text>
+              <text x="480" y="248" text-anchor="middle" fill="#FFFFFF" font-size="12.5">① 生物因素（高敏感神經易激發／遺傳）  ＋  ② 環境因素（早期家庭對犯錯的接納度）  ＋  ③ 聚光燈錯覺（高估他人關注）</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>別亂貼病名：</strong>大多數高敏感者只是緊張，並非社恐。</div>
+            <div class="takeaway-item amber"><strong>妮妮案例：</strong>擊垮她的不是答不出，而是事後的自我羞辱。</div>
+            <div class="takeaway-item"><strong>現實真相：</strong>旁人多半在想自己的事，沒人盯著你。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch6.1–6.4</span><span>Slide 13 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 14: Ch6 下 放棄安全行為循環 (SVG 13) -->
+      <section class="slide"
+        data-conclusion="打破社交焦慮的行為關鍵：從「盯著自己＋依賴安全行為」切換為「注意力外移＋小步行為實驗」。"
+        data-detail="Ch6.5–6.7 指出過度關注自我（臉紅、結巴）會放大焦慮，而安全行為（找藉口早退、低頭看手機、躲角落）會讓你永遠無法驗證「其實沒事」。先用四問識別焦慮想法，再逐步放棄安全行為。"
+        data-transition="走出社交焦慮後，第七章切入最深層的關係痛點：過度共情、親職化與課題分離。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 06 · 社交焦慮破局（下）｜放棄安全行為轉換圖（SVG 13/16）</div>
+          <h2 class="slide-action-title">把鏡頭從自己移向外部人事物，逐步放棄「安全行為」，親眼驗證天不會塌</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="放棄安全行為打破社交焦慮循環圖">
+              <rect x="20" y="20" width="286" height="240" rx="12" fill="#FEF2F2" stroke="#DC2626" stroke-width="2"/>
+              <text x="163" y="52" text-anchor="middle" fill="#B91C1C" font-size="14.5" font-weight="800">焦慮維持陷阱</text>
+              <text x="163" y="90" text-anchor="middle" fill="#334155" font-size="12.5">① 鏡頭對內：死盯臉紅與聲音抖</text>
+              <text x="163" y="122" text-anchor="middle" fill="#334155" font-size="12.5">② 啟動安全行為：躲角落／藉口離場</text>
+              <text x="163" y="154" text-anchor="middle" fill="#334155" font-size="12.5">③ 錯失驗證：誤以為靠逃避才沒出醜</text>
+              <rect x="46" y="188" width="234" height="46" rx="8" fill="#FEE2E2"/>
+              <text x="163" y="216" text-anchor="middle" fill="#991B1B" font-size="12.5" font-weight="700">結果：下次社交更害怕</text>
+
+              <rect x="334" y="20" width="292" height="240" rx="12" fill="#0F2027"/>
+              <text x="480" y="52" text-anchor="middle" fill="#5EEAD4" font-size="14.5" font-weight="800">識別焦慮想法四問（Ch6.6）</text>
+              <text x="356" y="88" fill="#FFFFFF" font-size="12">1. 焦慮時我腦裡在想什麼？</text>
+              <text x="356" y="122" fill="#FFFFFF" font-size="12">2. 當時最糟糕的情況是什麼？</text>
+              <text x="356" y="156" fill="#FFFFFF" font-size="12">3. 這件事上我最在意什麼？</text>
+              <text x="356" y="190" fill="#FCD34D" font-size="12" font-weight="700">4. 結束後我對自己下了什麼結論？</text>
+              <text x="480" y="234" text-anchor="middle" fill="#94A3B8" font-size="11">寫出恐懼預測 ＝ 準備做現實實驗</text>
+
+              <rect x="654" y="20" width="286" height="240" rx="12" fill="#F0FDFA" stroke="#0D9488" stroke-width="2.2"/>
+              <text x="797" y="52" text-anchor="middle" fill="#0F766E" font-size="14.5" font-weight="800">自信重建正循環</text>
+              <text x="797" y="90" text-anchor="middle" fill="#334155" font-size="12.5">① 自我肯定打底（Ch6.5）</text>
+              <text x="797" y="122" text-anchor="middle" fill="#334155" font-size="12.5">② 注意力外移：好奇對方說什麼</text>
+              <text x="797" y="154" text-anchor="middle" fill="#334155" font-size="12.5">③ 放棄 1 個安全行為做小實驗</text>
+              <rect x="680" y="188" width="234" height="46" rx="8" fill="#CCFBF1"/>
+              <text x="797" y="216" text-anchor="middle" fill="#115E59" font-size="12.5" font-weight="700">結果：驗證安全・焦慮自然退散</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>克服害羞第一步：</strong>不是學社交技巧，而是自我肯定。</div>
+            <div class="takeaway-item amber"><strong>外移練習：</strong>專注聽對方講 3 句話，焦慮瞬間減半。</div>
+            <div class="takeaway-item"><strong>漸進脫敏：</strong>每次聚會只挑戰放棄 1 個安全行為。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch6.5–6.7</span><span>Slide 14 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 15: Ch7 上 鏡像神經元、親職化與課題分離 (SVG 14) -->
+      <section class="slide"
+        data-conclusion="高敏感者因鏡像神經元高度活躍易淪為「情緒接收者」；唯有斬斷「親職化」並分離他人課題，共情才不會變成災難。"
+        data-detail="Ch7.1 區分認知共情（理解不傳染）與情緒共情（身臨其境同受苦）；Ch7.3 拆解「功能性親職化」與「情緒性親職化」（孩子被迫當父母的情緒支柱）；Ch7.4 佳敏案例示範放棄全能自戀，把父母的情緒還給父母。"
+        data-transition="守住內在課題邊界後，下一頁照原書圖 7-1 精準辨識五類榨乾能量的「情感吸血鬼」。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 07 · 共情邊界（上）｜親職化與課題分離圖（SVG 14/16）</div>
+          <h2 class="slide-action-title">鏡像神經元讓你淪為情緒接收者：必須斬斷「親職化」並分離自己與他人的課題</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="過度共情、親職化與課題分離邊界圖">
+              <!-- Left: Empathy Boundary -->
+              <rect x="20" y="18" width="440" height="244" rx="12" fill="#FFFFFF" stroke="#163042" stroke-width="2"/>
+              <text x="240" y="46" text-anchor="middle" fill="#0F2027" font-size="14.5" font-weight="800">共情邊界切分（Ch7.1 &amp; 7.4）</text>
+              <circle cx="136" cy="144" r="64" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+              <text x="136" y="136" text-anchor="middle" fill="#991B1B" font-size="13" font-weight="800">他人的課題</text>
+              <text x="136" y="156" text-anchor="middle" fill="#7F1D1D" font-size="11">父母爭吵・對方煩悶</text>
+
+              <line x1="238" y1="68" x2="238" y2="226" stroke="#0D9488" stroke-width="4" stroke-dasharray="7 4"/>
+              <rect x="196" y="226" width="84" height="24" rx="5" fill="#0D9488"/>
+              <text x="238" y="242" text-anchor="middle" fill="#FFFFFF" font-size="11" font-weight="800">清晰邊界</text>
+
+              <circle cx="342" cy="144" r="64" fill="#CCFBF1" stroke="#0D9488" stroke-width="2"/>
+              <text x="342" y="136" text-anchor="middle" fill="#0F766E" font-size="13" font-weight="800">自己的課題</text>
+              <text x="342" y="156" text-anchor="middle" fill="#115E59" font-size="11">表達理解・留出空間</text>
+
+              <!-- Right: Parentification -->
+              <rect x="500" y="18" width="440" height="244" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <text x="720" y="46" text-anchor="middle" fill="#B45309" font-size="14.5" font-weight="800">斬斷「親職化」角色顛倒（Ch7.3）</text>
+              <rect x="526" y="66" width="388" height="58" rx="8" fill="#FFFFFF" stroke="#F59E0B"/>
+              <text x="720" y="90" text-anchor="middle" fill="#92400E" font-size="13" font-weight="800">① 功能性親職化</text>
+              <text x="720" y="110" text-anchor="middle" fill="#475569" font-size="11.5">孩子過早承擔家務、獨自看病等本屬父母的責任</text>
+
+              <rect x="526" y="134" width="388" height="58" rx="8" fill="#FFFFFF" stroke="#F59E0B"/>
+              <text x="720" y="158" text-anchor="middle" fill="#92400E" font-size="13" font-weight="800">② 情緒性親職化</text>
+              <text x="720" y="178" text-anchor="middle" fill="#475569" font-size="11.5">被迫當父母的知己、情感照料者或家庭調解人</text>
+
+              <rect x="526" y="204" width="388" height="44" rx="8" fill="#0F2027"/>
+              <text x="720" y="231" text-anchor="middle" fill="#5EEAD4" font-size="12.5" font-weight="700">解方：識別情緒是誰的 ＋ 放棄全能自戀 ＋ 剋制取悅</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>認知共情優先：</strong>理性理解對方，不讓情緒無控傳染。</div>
+            <div class="takeaway-item amber"><strong>還回責任：</strong>我們無法拯救他人命運，每人須對自己負責。</div>
+            <div class="takeaway-item"><strong>親子警醒：</strong>避免讓下一代成為大人的情緒垃圾桶。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch7.1–7.4</span><span>Slide 15 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 16: Ch7 下 情感吸血鬼五環圖 (SVG 15 — 照圖7-1精準五扇環重繪) -->
+      <section class="slide"
+        data-conclusion="朱迪斯·歐洛芙指出高敏感者最易成為「情感吸血鬼」獵物；辨識原書五大特徵並勇敢說「不」是關係止損底線。"
+        data-detail="照原書圖 7-1 五等分環形圖精準重繪：偽善賣慘、貶低打壓、過度索取、情感剝奪、操控慾強。無論對方是閨蜜（K 案例）或家人（H 案例），一旦每次互動皆感虛脫抗拒，就須築起心理籬笆並拒絕當替罪羊。"
+        data-transition="建立好對外人際防線後，最後一章回到自己：撕下虛假面具，無愧疚地自我照顧。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 07 · 照原書圖 7-1 精準重繪｜情感吸血鬼五扇環形圖（SVG 15/16）</div>
+          <h2 class="slide-action-title">辨識「偽善賣慘、貶低、索取、剝奪、操控」五類情感吸血鬼，勇敢說不止損</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 285" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="照原書圖7-1精準重繪情感吸血鬼五扇環形圖">
+              <!-- 5-Sector Donut faithful to page138_img001.jpeg -->
+              <g transform="translate(275,146)">
+                <!-- Top: 偽善賣慘 (-126° to -54°) -->
+                <path d="M -66,-91 A 112,112 0 0,1 66,-91 L 34,-47 A 58,58 0 0,0 -34,-47 Z" fill="#163042"/>
+                <text x="0" y="-76" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800">偽善賣慘</text>
+                <!-- Right-Top: 貶低打壓 (-50° to 18°) -->
+                <path d="M 72,-86 A 112,112 0 0,1 107,35 L 55,18 A 58,58 0 0,0 37,-44 Z" fill="#1E425E"/>
+                <text x="80" y="-14" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" transform="rotate(64 80 -14)">貶低打壓</text>
+                <!-- Right-Bottom: 過度索取 (22° to 90°) -->
+                <path d="M 104,42 A 112,112 0 0,1 2,112 L 1,58 A 58,58 0 0,0 54,22 Z" fill="#D97706"/>
+                <text x="52" y="72" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" transform="rotate(-34 52 72)">過度索取</text>
+                <!-- Left-Bottom: 情感剝奪 (94° to 162°) -->
+                <path d="M -8,112 A 112,112 0 0,1 -107,35 L -55,18 A 58,58 0 0,0 -4,58 Z" fill="#DC2626"/>
+                <text x="-54" y="70" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" transform="rotate(34 -54 70)">情感剝奪</text>
+                <!-- Left-Top: 操控慾強 (166° to 230°) -->
+                <path d="M -108,27 A 112,112 0 0,1 -72,-86 L -37,-44 A 58,58 0 0,0 -56,14 Z" fill="#475569"/>
+                <text x="-80" y="-16" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" transform="rotate(-64 -80 -16)">操控慾強</text>
+
+                <circle cx="0" cy="0" r="54" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+                <text x="0" y="6" text-anchor="middle" fill="#0F2027" font-size="16" font-weight="800">情感吸血鬼</text>
+              </g>
+
+              <!-- Right Defense Strategy -->
+              <rect x="488" y="20" width="452" height="244" rx="12" fill="#FFFFFF" stroke="#0D9488" stroke-width="2"/>
+              <text x="714" y="50" text-anchor="middle" fill="#0F766E" font-size="15" font-weight="800">高敏感者心理籬笆防禦三步驟（Ch7.5–7.7）</text>
+              <rect x="512" y="68" width="404" height="52" rx="8" fill="#FEF2F2"/>
+              <text x="530" y="90" fill="#B91C1C" font-size="13" font-weight="800">① 識別警訊（K 與 H 案例）</text>
+              <text x="530" y="110" fill="#7F1D1D" font-size="11.5">見面通話後總覺虛脫、心慌抗拒、單向買單，即屬吸血關係。</text>
+
+              <rect x="512" y="130" width="404" height="52" rx="8" fill="#F0FDFA"/>
+              <text x="530" y="152" fill="#0F766E" font-size="13" font-weight="800">② 拒絕攬責與勇敢說「不」（Ch7.5–7.6）</text>
+              <text x="530" y="172" fill="#115E59" font-size="11.5">不把他人問題攬到自己身上；與其勉為其難生怨，不如清晰拒絕。</text>
+
+              <rect x="512" y="192" width="404" height="52" rx="8" fill="#FFFBEB"/>
+              <text x="530" y="214" fill="#B45309" font-size="13" font-weight="800">③ 物理與心理雙重止損</text>
+              <text x="530" y="234" fill="#92400E" font-size="11.5">縮減接觸頻率、不當單向情緒垃圾桶，必要時果斷遠離。</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>不只外人：</strong>情感吸血鬼有時也出現在親近家人中。</div>
+            <div class="takeaway-item amber"><strong>善良要有鋒芒：</strong>沒有籬笆的善良會讓自己成為獵物。</div>
+            <div class="takeaway-item"><strong>勇敢說不：</strong>清晰界限反而保護真正健康的關係。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch7.5–7.7（照原書圖 7-1 五扇環精準重繪）</span><span>Slide 16 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 17: Ch8 真實自我與每日 5 分鐘冥想 (SVG 16) -->
+      <section class="slide"
+        data-conclusion="撕下溫尼科特「虛假自我」面具、破除「自我照顧＝自私」內疚感，並透過每天 5 分鐘盤腿腹式呼吸冥想增厚前額葉。"
+        data-detail="Ch8.1 引羅傑斯與溫尼科特指出：過度維護禮儀型「虛假自我」會壓抑真實生命力；Ch8.4 以 Z 女士與《小歡喜》宋倩案例釐清自我照顧與自私之別；Ch8.5 詳列 6 步盤腿腹式呼吸冥想法，可增加前額葉皮質灰質並活化副交感神經。"
+        data-transition="最後一頁匯總全書四階因果鏈、今天立刻落地的 1 件事與家庭共學對話題。">
+        <div class="slide-header">
+          <div class="slide-kicker">CHAPTER 08 · 真實自我與自我照顧｜5 分鐘冥想呼吸循環圖（SVG 16/16）</div>
+          <h2 class="slide-action-title">撕下虛假面具、無愧疚地自我照顧，每天 5 分鐘腹式呼吸冥想重塑大腦前額葉</h2>
+        </div>
+        <div class="slide-body">
+          <div class="svg-hero">
+            <svg viewBox="0 0 960 280" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="真實自我與每日5分鐘腹式呼吸冥想循環圖">
+              <!-- Left: True Self vs False Self & Self-Care -->
+              <rect x="18" y="16" width="442" height="118" rx="12" fill="#F8FAFC" stroke="#163042" stroke-width="2"/>
+              <text x="239" y="44" text-anchor="middle" fill="#0F2027" font-size="14.5" font-weight="800">撕下「虛假自我」面具（Ch8.1–8.3）</text>
+              <text x="40" y="72" fill="#334155" font-size="12">• 羅傑斯：真實自我與理想自我落差過大必生焦慮</text>
+              <text x="40" y="94" fill="#334155" font-size="12">• 溫尼科特：禮儀型虛假自我長期壓抑會令人沉悶厭己</text>
+              <text x="40" y="118" fill="#0D9488" font-size="12" font-weight="700">✓ 委曲不能求全：誠實說出內心掙扎，世界不會坍塌</text>
+
+              <rect x="18" y="148" width="442" height="118" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+              <text x="239" y="176" text-anchor="middle" fill="#B45309" font-size="14.5" font-weight="800">自我照顧 ≠ 自私（Ch8.4）</text>
+              <text x="40" y="204" fill="#B91C1C" font-size="12">✕ 自私：只顧索取佔有、無視他人需求</text>
+              <text x="40" y="226" fill="#0F766E" font-size="12" font-weight="700">✓ 自我照顧：適時替自己充電，才能以更好狀態愛家人</text>
+              <text x="40" y="248" fill="#475569" font-size="11.5">（無原則犧牲只會累積成「怨」與不配得感）</text>
+
+              <!-- Right: 6-Step Meditation Cycle -->
+              <rect x="488" y="16" width="454" height="250" rx="12" fill="#0F2027"/>
+              <text x="715" y="46" text-anchor="middle" fill="#5EEAD4" font-size="15" font-weight="800">每日 5 分鐘盤腿靜坐冥想（Ch8.5）</text>
+              <circle cx="715" cy="144" r="68" fill="none" stroke="#0D9488" stroke-width="3" stroke-dasharray="6 4"/>
+              <text x="715" y="138" text-anchor="middle" fill="#FCD34D" font-size="14" font-weight="800">前額葉灰質↑</text>
+              <text x="715" y="158" text-anchor="middle" fill="#FFFFFF" font-size="11.5">副交感神經活化</text>
+
+              <rect x="640" y="60" width="150" height="26" rx="6" fill="#163042" stroke="#5EEAD4"/>
+              <text x="715" y="77" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700">① 安靜盤腿閉眼</text>
+
+              <rect x="786" y="106" width="142" height="28" rx="6" fill="#0D9488"/>
+              <text x="857" y="124" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700">② 腹部深吸外擴</text>
+
+              <rect x="786" y="162" width="142" height="28" rx="6" fill="#D97706"/>
+              <text x="857" y="180" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700">③ 吸滿短暫屏氣</text>
+
+              <rect x="640" y="216" width="150" height="26" rx="6" fill="#163042" stroke="#5EEAD4"/>
+              <text x="715" y="233" text-anchor="middle" fill="#FFFFFF" font-size="11.5" font-weight="700">④ 緩緩呼氣內收</text>
+
+              <rect x="504" y="134" width="136" height="28" rx="6" fill="#1E425E" stroke="#F59E0B"/>
+              <text x="572" y="152" text-anchor="middle" fill="#FCD34D" font-size="11.5" font-weight="700">⑤ 呼盡屏氣循環</text>
+            </svg>
+          </div>
+          <div class="takeaway-strip">
+            <div class="takeaway-item"><strong>Z 女士反思：</strong>連喝杯咖啡都內疚，終將透支反傷親子。</div>
+            <div class="takeaway-item amber"><strong>科學實證：</strong>長期冥想能增厚理性決策的前額葉皮質。</div>
+            <div class="takeaway-item"><strong>只需 5 分鐘：</strong>讓思緒回當下，平復體能與情緒。</div>
+          </div>
+        </div>
+        <div class="slide-footer"><span>來源：Ch8.1–8.5</span><span>Slide 17 / 18</span></div>
+      </section>
+
+      <!-- SLIDE 18: 總結與家庭共學行動卡 -->
+      <section class="slide"
+        data-conclusion="從接納 20% 先天神經特質出發，經由五感減載、3P 調適、情緒 ABC、課題分離到每日 5 分鐘冥想，高敏感將成為溫柔且強大的天賦。"
+        data-detail="讀完今天立刻落地的 1 件事：每天保留 5 分鐘「輕斷網＋腹式呼吸冥想」，並約定家庭成員的「感官過載暫停暗號」，讓家成為高敏感與非高敏感者都能安心充電的港灣。"
+        data-transition="本份 15 分鐘書圖重繪 SVG 導讀到此結束，歡迎返回首頁使用關鍵字搜尋或與 BK01《人間鬆弛課》合參！">
+        <div class="slide-header">
+          <div class="slide-kicker">EXECUTIVE SUMMARY & FAMILY ACTION · 全書總結與家庭共學卡</div>
+          <h2 class="slide-action-title">今天立刻落地的 1 件事：每日 5 分鐘「輕斷網＋腹式呼吸冥想」＋ 家庭共學 3 問</h2>
+        </div>
+        <div class="slide-body">
           <div class="slide-grid-2">
-            <div class="mck-card accent-teal">
-              <h4>全書 4 大精華濃縮</h4>
-              <ul>
-                <li><strong>先接納再調整</strong>：20% 先天神經結構無需羞恥，停止強迫鈍感。</li>
-                <li><strong>保護稀缺精力</strong>：用降噪、輕斷網與獨處，替大腦中轉站留空間。</li>
-                <li><strong>改寫信念止損</strong>：用情緒 ABC 與注意力外移化解情緒與焦慮。</li>
-                <li><strong>築起心理籬笆</strong>：區分認知/情緒共情，斬斷親職化與吸血鬼。</li>
-              </ul>
-            </div>
             <div class="mck-card accent-amber">
               <h4>今天立刻可做的 1 件事（Action Now）</h4>
-              <p style="margin-bottom:8px;"><strong>啟動「每日 5 分鐘輕斷網＋腹式呼吸冥想」（Ch3.5, 8.5）：</strong></p>
+              <p style="margin-bottom:8px;"><strong>啟動「每日 5 分鐘減噪充電儀式」（Ch3.5, 4.5, 8.5）：</strong></p>
               <ul>
-                <li>① 手機開飛航 5 分鐘，給自己合法「什麼都不做」的空白。</li>
-                <li>② 執行腹式深呼吸（吸→屏→緩呼→屏），啟動副交感神經。</li>
-                <li>③ 問自己：「今天哪個情緒其實屬於別人？」做一次課題分離。</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-        <div class="slide-footer"><span>來源：全書 Ch1–Ch8 脈絡綜整</span><span>Slide 13 / 14</span></div>
-      </section>
-
-      <!-- SLIDE 14: 附錄 -->
-      <section class="slide"
-        data-conclusion="附錄收錄本書核心心理學名詞速查表，以及幫助高敏感與非高敏感家人彼此理解的共學對話題。"
-        data-detail="家庭成員中往往同時存在高敏感與非高敏感者；透過了解「感官過載需要獨處不是冷漠」、「自我照顧不是自私」，能大幅降低家庭日常摩擦。歡迎在下方留下家庭共學筆記！"
-        data-transition="本份 10 分鐘導讀簡報到此結束，可返回首頁進行全站關鍵字搜尋，或對照閱讀《人間鬆弛課》。">
-        <div class="slide-header">
-          <div class="slide-kicker">APPENDIX · 附錄：核心名詞速查與家庭團隊共學對話卡</div>
-          <h2 class="slide-action-title">《高敏感人群自救手冊》核心心理學名詞與家庭相處指南</h2>
-        </div>
-        <div class="slide-body">
-          <div class="slide-grid-2">
-            <div class="mck-card">
-              <h4>核心心理學名詞速查</h4>
-              <ul>
-                <li><strong>HSP / DOES 模型（Ch1）</strong>：深度加工、易過度刺激、強情緒移情、敏銳感知。</li>
-                <li><strong>情緒 ABC 理論（Ch5）</strong>：事件 A 經由信念 B 產生情緒結果 C。</li>
-                <li><strong>安全行為（Ch6）</strong>：表面安撫焦慮、實則強化恐懼的迴避習慣。</li>
-                <li><strong>親職化（Ch7）</strong>：親子角色顛倒，孩子過早承擔父母責任。</li>
-                <li><strong>情感吸血鬼（Ch7）</strong>：以剝奪、控制、貶低、賣慘消耗他人者。</li>
-                <li><strong>虛假自我（Ch8）</strong>：為避免受傷而壓抑真實自我的禮儀型防禦。</li>
+                <li>① 手機開飛航 5 分鐘，合法允許自己<strong>「什麼也不做」</strong>。</li>
+                <li>② 做 5 輪盤腿腹式深呼吸（深吸外擴→屏氣→緩呼內收→屏氣）。</li>
+                <li>③ 問自己：「今天哪份焦慮其實屬於別人？」做一次溫柔的<strong>課題分離</strong>。</li>
               </ul>
             </div>
             <div class="mck-card accent-teal">
               <h4>家庭團隊 3 道共學對話題</h4>
               <ul>
-                <li><strong>風格認識</strong>：在「情感、想象、智力、運動、感官」五型中，我與家人最靠近哪一型？</li>
-                <li><strong>安全信號</strong>：當家裡有人感官過載需要安靜獨處時，我們可以約定哪一句「不傷感情的暫停暗號」？</li>
-                <li><strong>課題邊界</strong>：最近我是否替家人扛了不屬於我的情緒？怎麼表達理解又保持健康界限？</li>
+                <li><strong>五型對照</strong>：在「情感、想象、智力、運動、感官」五型中，我與家人最靠近哪一型？</li>
+                <li><strong>安全暗號</strong>：當家裡有人感官過載需要安靜獨處時，約定哪一句「不傷感情的暫停暗號」？</li>
+                <li><strong>無疚照顧</strong>：本週我要幫自己排哪一段不帶罪惡感的自我充電時光？</li>
               </ul>
             </div>
           </div>
           <div style="display:flex;justify-content:space-between;align-items:center;padding-top:6px;">
-            <span style="font-size:13px;color:var(--slate-600);">雙書合參：結合 <strong>BK01《人間鬆弛課》</strong>「風來疏竹＋五分哲學」，打造東西合璧的反內耗心法。</span>
+            <span style="font-size:13px;color:var(--slate-600);">東西雙軌合參：搭配 <strong>BK01《人間鬆弛課》</strong>（15 分鐘 SVG 版），將神經自我照顧與東方處世鬆弛融為一體。</span>
             <a href="bk01-renjian-songchi.html" class="btn btn-primary btn-sm">回顧上一本：BK01《人間鬆弛課》→</a>
           </div>
         </div>
-        <div class="slide-footer"><span>來源：BK02 全書附錄與雙書合參</span><span>Slide 14 / 14</span></div>
+        <div class="slide-footer"><span>來源：BK02 全書總結與家庭共學</span><span>Slide 18 / 18</span></div>
       </section>
 
-      <!-- 導覽控制列 -->
       <nav class="deck-nav" aria-label="簡報換頁控制">
         <button type="button" id="btn-prev" class="btn btn-ghost-light">← 上一頁</button>
         <div class="deck-progress"><div id="deck-progress-bar" class="deck-progress-bar"></div></div>
-        <span id="slide-counter" style="font-size:13px;font-weight:700;min-width:68px;text-align:center;">1 / 14</span>
+        <span id="slide-counter" style="font-size:13px;font-weight:700;min-width:68px;text-align:center;">1 / 18</span>
         <button type="button" id="btn-next" class="btn btn-accent">下一頁 →</button>
       </nav>
     </main>
 
-    <!-- 麥肯錫三段式講稿 & Supabase 家庭共學筆記抽屜 -->
     <section class="deck-drawer">
       <div class="drawer-tabs">
         <button type="button" class="drawer-tab active" data-tab="speaker">麥肯錫三段式講稿備忘錄</button>

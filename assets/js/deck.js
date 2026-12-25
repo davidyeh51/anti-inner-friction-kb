@@ -7,7 +7,7 @@
   let currentIndex = 0;
   let bookId = "";
   let timerId = null;
-  let remainSec = 600;
+  let remainSec = 900;
   let bookmarks = new Set();
 
   const esc = (s) => window.AIFKB_AUTH.escapeHtml(s);
@@ -62,10 +62,10 @@
     if (timerId) {
       clearInterval(timerId);
       timerId = null;
-      if (pill) pill.title = "點擊開始 10 分鐘導讀計時";
+      if (pill) pill.title = "點擊開始 15 分鐘導讀計時";
       return;
     }
-    if (remainSec <= 0) remainSec = 600;
+    if (remainSec <= 0) remainSec = 900;
     timerId = setInterval(() => {
       remainSec = Math.max(0, remainSec - 1);
       if (pill) pill.textContent = `⏱ ${formatTime(remainSec)}`;
